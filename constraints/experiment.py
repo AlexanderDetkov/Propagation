@@ -202,11 +202,11 @@ def plot():
             r = [res[m, c, i] for i in k]
             x.fill_between(k, [100 * v[1] for v in r], [100 * v[2] for v in r], color=col[c], alpha=0.13, lw=0, zorder=2)
             for j in range(3):
-                x.plot(k, [100 * v[3][j] for v in r], color=col[c], lw=0.9, alpha=0.5, zorder=3)
-            x.plot(k, [100 * v[0] for v in r], color=col[c], lw=2, marker=mark[c], ms=8, mec='white', mew=1.5, solid_capstyle='round', label=c, zorder=4)
+                x.plot((0, *k), [100] + [100 * v[3][j] for v in r], color=col[c], lw=0.9, alpha=0.5, zorder=3)
+            x.plot((0, *k), [100] + [100 * v[0] for v in r], color=col[c], lw=2, marker=mark[c], markevery=slice(1, None), ms=8, mec='white', mew=1.5, solid_capstyle='round', label=c, zorder=4)
         x.set_title({'deepseek': 'DeepSeek V4.1 Flash', 'kimi': 'Kimi K3', 'hy4': 'HY4 Flash'}[m], loc='left', color=ink, fontsize=13, fontweight='bold')
         x.set_xlabel('Number of hops', color=soft)
-        x.set_xlim(0, 7.25)
+        x.set_xlim(-0.1, 7.25)
         x.set_ylim(35, 103)
         x.set_xticks(range(8))
         x.grid(axis='y', color='#e6e6e6', lw=1)
@@ -265,10 +265,10 @@ def average():
     x.text(0.05, 49, 'Chance, 50%', ha='left', va='top', color=soft, fontsize=10)
     for c, (n, col, mk) in enumerate(zip(cons, ('#257de0', '#f47230', '#00b894'), 'osD')):
         x.fill_between(ks, 100 * lo[c], 100 * hi[c], color=col, alpha=0.15, lw=0, zorder=2)
-        x.plot(ks, 100 * avg[c], color=col, lw=2, marker=mk, ms=8, mec='white', mew=1.5, label=n, zorder=4)
+        x.plot((0, *ks), [100, *(100 * avg[c])], color=col, lw=2, marker=mk, markevery=slice(1, None), ms=8, mec='white', mew=1.5, label=n, zorder=4)
     x.set_xlabel('Number of hops', color=soft)
     x.set_ylabel('Correct answers (%)', color=soft)
-    x.set_xlim(0, 7.25)
+    x.set_xlim(-0.1, 7.25)
     x.set_ylim(35, 103)
     x.set_xticks(range(8))
     x.grid(axis='y', color='#e6e6e6', lw=1)
