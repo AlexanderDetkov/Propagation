@@ -196,7 +196,7 @@ def plot():
     fig, ax = plt.subplots(1, len(ms), figsize=(5.0 * len(ms), 4.9), sharey=True, squeeze=False)
     for x, m in zip(ax[0], ms):
         x.axhline(50, color=soft, lw=1.5, dashes=(6, 4), zorder=1)
-        x.text(0.8, 49, 'Chance, 50%', ha='left', va='top', color=soft, fontsize=10)
+        x.text(0.05, 49, 'Chance, 50%', ha='left', va='top', color=soft, fontsize=10)
         for c in WORDS:
             k = FACTS[c]
             r = [res[m, c, i] for i in k]
@@ -205,10 +205,10 @@ def plot():
                 x.plot(k, [100 * v[3][j] for v in r], color=col[c], lw=0.9, alpha=0.5, zorder=3)
             x.plot(k, [100 * v[0] for v in r], color=col[c], lw=2, marker=mark[c], ms=8, mec='white', mew=1.5, solid_capstyle='round', label=c, zorder=4)
         x.set_title({'deepseek': 'DeepSeek V4.1 Flash', 'kimi': 'Kimi K3', 'hy4': 'HY4 Flash'}[m], loc='left', color=ink, fontsize=13, fontweight='bold')
-        x.set_xlabel('Target path length (facts)', color=soft)
-        x.set_xlim(0.75, 7.25)
+        x.set_xlabel('Number of hops', color=soft)
+        x.set_xlim(0, 7.25)
         x.set_ylim(35, 103)
-        x.set_xticks(range(1, 8))
+        x.set_xticks(range(8))
         x.grid(axis='y', color='#e6e6e6', lw=1)
         x.set_axisbelow(True)
         x.tick_params(colors=soft, length=0)
@@ -262,15 +262,15 @@ def average():
     ink, soft = ('#191919', '#666666')
     fig, x = plt.subplots(figsize=(7.2, 5.2))
     x.axhline(50, color=soft, lw=1.5, dashes=(6, 4), zorder=1)
-    x.text(0.8, 49, 'Chance, 50%', ha='left', va='top', color=soft, fontsize=10)
+    x.text(0.05, 49, 'Chance, 50%', ha='left', va='top', color=soft, fontsize=10)
     for c, (n, col, mk) in enumerate(zip(cons, ('#257de0', '#f47230', '#00b894'), 'osD')):
         x.fill_between(ks, 100 * lo[c], 100 * hi[c], color=col, alpha=0.15, lw=0, zorder=2)
         x.plot(ks, 100 * avg[c], color=col, lw=2, marker=mk, ms=8, mec='white', mew=1.5, label=n, zorder=4)
-    x.set_xlabel('Target path length (facts)', color=soft)
+    x.set_xlabel('Number of hops', color=soft)
     x.set_ylabel('Correct answers (%)', color=soft)
-    x.set_xlim(0.75, 7.25)
+    x.set_xlim(0, 7.25)
     x.set_ylim(35, 103)
-    x.set_xticks(range(1, 8))
+    x.set_xticks(range(8))
     x.grid(axis='y', color='#e6e6e6', lw=1)
     x.set_axisbelow(True)
     x.tick_params(colors=soft, length=0)

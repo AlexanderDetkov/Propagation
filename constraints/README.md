@@ -8,9 +8,9 @@ We give the model 38 shuffled facts about 40 people arranged in two chains. It c
 | Strict order | Leo is older than Finn. | Who is older, Leo or Paul? |
 | Successor | Finn finished one place behind Leo. | Who finished three places behind Leo, Paul or Kate? |
 
-![Accuracy versus target path length by constraint](results/accuracy-average.png)
+![Accuracy by number of hops and constraint](results/accuracy-average.png)
 
-| Target path length | 1 | 2 | 3 | 4 | 5 | 7 |
+| Hops in the target path | 1 | 2 | 3 | 4 | 5 | 7 |
 |---|---:|---:|---:|---:|---:|---:|
 | Binary depth of the path relation | 0 | 1 | 2 | 2 | 3 | 3 |
 | Equivalence | 99.7% | 94.1% | 75.5% | 60.8% | 53.6% | 51.1% |
