@@ -4,6 +4,8 @@ How far can a language model follow the consequences of facts it knows?
 
 If Ada is older than Ben and Ben is older than Cleo, can the model tell who is older, Ada or Cleo? We measure how accuracy changes as the chain of facts grows.
 
+![Accuracy approaches chance as chains grow longer for strict order, equivalence and successor relations.](constraints/results/accuracy-average.png)
+
 - [Constraints](constraints/) compares equivalence, strict order and successor relations.
 - [Sources](sources/) compares facts recalled from memory, supplied in the prompt, or both.
 - [Reasoning](reasoning/) compares direct answers, repeated attempts and written proofs.
