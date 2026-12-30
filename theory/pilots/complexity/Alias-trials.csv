@@ -1,0 +1,6601 @@
+name,family,pattern,size,depth,inputs,support,gold,prompt,answer,finish,reasoning,total,input,model,rid,ok
+DeepSeek,0,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = Y + C
+What is the value of P? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-8a2d14e2,0
+DeepSeek,0,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = R + C
+What is the value of P? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-48fc49fb,0
+DeepSeek,1,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = L + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-955f6456,1
+DeepSeek,1,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = O + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-613591dd,1
+DeepSeek,2,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + Z
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7d4f1fc1,1
+DeepSeek,2,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + V
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b2a1d495,1
+DeepSeek,3,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + N
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b24b489f,1
+DeepSeek,3,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + T
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2d7e22d3,0
+DeepSeek,4,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + P
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-10a81182,0
+DeepSeek,4,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + U
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4ab2d356,0
+DeepSeek,5,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = W + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2a6ffb57,0
+DeepSeek,5,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = Y + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-bbc381e1,0
+DeepSeek,6,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + E
+What is the value of O? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-df9feaf8,0
+DeepSeek,6,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + D
+What is the value of O? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f6b98847,0
+DeepSeek,7,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = U + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-90b5ff50,0
+DeepSeek,7,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = F + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2f25f983,0
+DeepSeek,8,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Z + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ab751c63,0
+DeepSeek,8,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Y + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-45303740,0
+DeepSeek,9,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = F + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-8da8c8b4,0
+DeepSeek,9,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = W + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-fc9b898a,0
+DeepSeek,10,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = U + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6f9efc80,1
+DeepSeek,10,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = X + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",9,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7f273748,0
+DeepSeek,11,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + Q
+What is the value of K? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-5f51f511,0
+DeepSeek,11,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + T
+What is the value of K? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2a5dc6a4,0
+DeepSeek,12,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + E
+L = 3
+What is the value of P? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c63185b7,0
+DeepSeek,12,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + D
+L = 3
+What is the value of P? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c79b678e,0
+DeepSeek,13,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = V + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d69d057f,0
+DeepSeek,13,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = P + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2051ce0a,0
+DeepSeek,14,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + Y
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d16a75e6,1
+DeepSeek,14,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + S
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-cddc6b2e,0
+DeepSeek,15,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = O + T
+What is the value of J? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ca246ab7,1
+DeepSeek,15,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = I + T
+What is the value of J? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f09ebce0,1
+DeepSeek,16,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = G + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d317c309,0
+DeepSeek,16,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = U + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-617ad461,0
+DeepSeek,17,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + W
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1e9ed093,0
+DeepSeek,17,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + V
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6fd47933,1
+DeepSeek,18,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = G + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7c9136dd,0
+DeepSeek,18,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = Q + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-cf026917,0
+DeepSeek,19,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+L = T + E
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b8d3d20c,0
+DeepSeek,19,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+L = T + B
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c5a979db,0
+DeepSeek,20,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = Y + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-10c5a7ec,0
+DeepSeek,20,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = F + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a3bbd065,0
+DeepSeek,21,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + F
+What is the value of X? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-42b01543,0
+DeepSeek,21,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + C
+What is the value of X? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-bb73f19f,1
+DeepSeek,22,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + G
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ddbf18cf,0
+DeepSeek,22,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + P
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-765dea8a,0
+DeepSeek,23,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + C
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-273b2858,0
+DeepSeek,23,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + U
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",13,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b752dfb1,0
+DeepSeek,24,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + D
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-fe9e4c1b,0
+DeepSeek,24,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + V
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6a76eecf,0
+DeepSeek,25,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + K
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ccb3a332,1
+DeepSeek,25,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + Q
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c070e696,1
+DeepSeek,26,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + J
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f5b91d6d,0
+DeepSeek,26,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + H
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",29,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0efd7a2f,0
+DeepSeek,27,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = A + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-cb851e35,1
+DeepSeek,27,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = H + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-15ade359,0
+DeepSeek,28,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + L
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c42bae03,1
+DeepSeek,28,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + U
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7e6cd1e4,1
+DeepSeek,29,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + X
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c0c9d333,1
+DeepSeek,29,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + G
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-5c9b66de,1
+DeepSeek,30,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = L + E
+A = 1
+What is the value of W? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f7aa1eca,0
+DeepSeek,30,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = C + E
+A = 1
+What is the value of W? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-3780eac1,0
+DeepSeek,31,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = K + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-3f7945b1,0
+DeepSeek,31,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = Y + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6c10ec34,0
+DeepSeek,32,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = A + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-94174cc3,1
+DeepSeek,32,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = I + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b5626ce9,0
+DeepSeek,33,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = W + M
+K = 8
+What is the value of D? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4ce91689,0
+DeepSeek,33,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = K + M
+K = 8
+What is the value of D? Answer with only the number.",30,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-e5d4582f,0
+DeepSeek,34,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = I + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0ce24fd0,1
+DeepSeek,34,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = X + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2a34a795,1
+DeepSeek,35,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = T + V
+M = Q + B
+What is the value of H? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ae875632,0
+DeepSeek,35,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = I + V
+M = Q + B
+What is the value of H? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ba67ee57,0
+DeepSeek,36,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = Q + P
+What is the value of G? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-66644e55,1
+DeepSeek,36,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = V + P
+What is the value of G? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0780c29b,1
+DeepSeek,37,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + F
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f5ee1d81,0
+DeepSeek,37,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + A
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-cbc5af4b,0
+DeepSeek,38,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + X
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-9f3d5641,0
+DeepSeek,38,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + N
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6e5396a5,0
+DeepSeek,39,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = G + K
+What is the value of I? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6572a97f,1
+DeepSeek,39,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = C + K
+What is the value of I? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-eca17e1b,1
+DeepSeek,40,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + L
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-07cc541b,0
+DeepSeek,40,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + T
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-991bf1ef,0
+DeepSeek,41,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = Y + P
+A = 4
+What is the value of W? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f775efdf,0
+DeepSeek,41,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = A + P
+A = 4
+What is the value of W? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1d4c1b72,0
+DeepSeek,42,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + Q
+What is the value of T? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1501dd5b,1
+DeepSeek,42,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + W
+What is the value of T? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1f9be5fd,0
+DeepSeek,43,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+P = C + N
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b05e6b85,0
+DeepSeek,43,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+P = C + F
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0d7cc7fd,0
+DeepSeek,44,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+U = C + E
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-26fc5cec,0
+DeepSeek,44,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+U = C + D
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6f8a5b76,0
+DeepSeek,45,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + N
+V = S + R
+What is the value of Y? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-51ff1348,0
+DeepSeek,45,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + X
+V = S + R
+What is the value of Y? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d09779ce,1
+DeepSeek,46,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + F
+What is the value of L? Answer with only the number.",26,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c1e54094,0
+DeepSeek,46,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + S
+What is the value of L? Answer with only the number.",26,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4f74a0a8,0
+DeepSeek,47,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + X
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-8cb6ac50,0
+DeepSeek,47,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + D
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f07f43c7,0
+DeepSeek,48,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + C
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2ac30149,0
+DeepSeek,48,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + L
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",23,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6b568589,1
+DeepSeek,49,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = W + I
+X = 6
+What is the value of G? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-98fa4045,0
+DeepSeek,49,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = Z + I
+X = 6
+What is the value of G? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d73dd630,0
+DeepSeek,50,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + A
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a0b88fdd,0
+DeepSeek,50,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + W
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a1b1cfce,0
+DeepSeek,51,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = D + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f26d8e71,0
+DeepSeek,51,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = E + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-784acc20,0
+DeepSeek,52,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + O
+What is the value of Q? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ba957f97,1
+DeepSeek,52,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + F
+What is the value of Q? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a27ea656,1
+DeepSeek,53,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = I + Z
+What is the value of C? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1881ed46,0
+DeepSeek,53,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = T + Z
+What is the value of C? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-603ff380,0
+DeepSeek,54,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + M
+C = 7
+What is the value of Q? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7563e649,1
+DeepSeek,54,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + K
+C = 7
+What is the value of Q? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-9badb033,0
+DeepSeek,55,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = B + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1da0d252,1
+DeepSeek,55,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = K + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7bc44b1b,0
+DeepSeek,56,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = A + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6d81fbdd,0
+DeepSeek,56,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = Z + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ab2a6d2e,0
+DeepSeek,57,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = D + X
+What is the value of N? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a0498650,1
+DeepSeek,57,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = Z + X
+What is the value of N? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4b1c0ab7,1
+DeepSeek,58,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = U + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-5a7d2a6a,0
+DeepSeek,58,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = X + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-48fc9ce6,0
+DeepSeek,59,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + W
+E = R + M
+What is the value of X? Answer with only the number.",25,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a751ab1f,0
+DeepSeek,59,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + L
+E = R + M
+What is the value of X? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7c44eb6a,0
+DeepSeek,60,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + E
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-54da7ef3,0
+DeepSeek,60,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + O
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d6005f6b,0
+DeepSeek,61,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + D
+M = C + D
+What is the value of N? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d2c753bf,1
+DeepSeek,61,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + Z
+M = C + D
+What is the value of N? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4f932399,0
+DeepSeek,62,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + L
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",9,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-18c0c9fb,0
+DeepSeek,62,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + F
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-3580f8e6,1
+DeepSeek,63,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + I
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-522dc459,0
+DeepSeek,63,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + W
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-eddde522,0
+DeepSeek,64,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+D = N + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-aabfffca,0
+DeepSeek,64,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+D = Z + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0699605c,0
+DeepSeek,65,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + F
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a52f91a1,1
+DeepSeek,65,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + J
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b9b3e401,0
+DeepSeek,66,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = X + U
+X = 9
+What is the value of J? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-988f1fac,0
+DeepSeek,66,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = G + U
+X = 9
+What is the value of J? Answer with only the number.",30,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-79363686,0
+DeepSeek,67,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = W + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f4d1c5ff,1
+DeepSeek,67,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = G + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-3d3085c8,1
+DeepSeek,68,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = V + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4ec0572c,0
+DeepSeek,68,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = R + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ed22a168,0
+DeepSeek,69,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + V
+What is the value of H? Answer with only the number.",31,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-62938960,0
+DeepSeek,69,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + Y
+What is the value of H? Answer with only the number.",31,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-46959715,0
+DeepSeek,70,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = Q + O
+Q = 3
+What is the value of J? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d0ffb01a,0
+DeepSeek,70,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = K + O
+Q = 3
+What is the value of J? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-23ca59f8,1
+DeepSeek,71,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + E
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",10,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-96236f55,0
+DeepSeek,71,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + W
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2ef07260,0
+DeepSeek,72,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + G
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7c5ad65d,0
+DeepSeek,72,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + F
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-fe137a36,0
+DeepSeek,73,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + D
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",10,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-58a98a2e,0
+DeepSeek,73,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + U
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d551b1f9,0
+DeepSeek,74,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + S
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",10,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f3126bcb,0
+DeepSeek,74,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + G
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-0bd42c85,0
+DeepSeek,75,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = W + P
+P = W + K
+What is the value of N? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-083ff5a6,0
+DeepSeek,75,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = A + P
+P = W + K
+What is the value of N? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-691de01e,0
+DeepSeek,76,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + T
+T = 9
+What is the value of B? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-1e7cfd42,0
+DeepSeek,76,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + K
+T = 9
+What is the value of B? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-8edca29e,0
+DeepSeek,77,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = M + S
+What is the value of F? Answer with only the number.",31,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-3aa3264f,0
+DeepSeek,77,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = J + S
+What is the value of F? Answer with only the number.",31,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c5812437,0
+DeepSeek,78,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + J
+What is the value of N? Answer with only the number.",29,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-cf8873a2,0
+DeepSeek,78,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + R
+What is the value of N? Answer with only the number.",31,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6fea8776,0
+DeepSeek,79,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + N
+What is the value of G? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6ec6b9ce,0
+DeepSeek,79,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + V
+What is the value of G? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-da13d868,0
+DeepSeek,80,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = G + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-46b7038c,0
+DeepSeek,80,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = C + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-5a74aaf7,0
+DeepSeek,81,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = F + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a60f3dc2,1
+DeepSeek,81,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = W + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a8a65e49,0
+DeepSeek,82,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+N = G + Q
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",10,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b5f8fc1b,0
+DeepSeek,82,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+N = G + I
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-5a7e635b,1
+DeepSeek,83,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = O + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",12,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-9331e380,0
+DeepSeek,83,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = L + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-53464274,0
+DeepSeek,84,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + J
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b60f9da7,0
+DeepSeek,84,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + W
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b5e1dd92,0
+DeepSeek,85,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = H + R
+What is the value of Q? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2ec7c6ca,0
+DeepSeek,85,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = E + R
+What is the value of Q? Answer with only the number.",21,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a466fdb2,0
+DeepSeek,86,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + J
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-6955e3c4,0
+DeepSeek,86,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + R
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4779258e,0
+DeepSeek,87,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = N + S
+I = 4
+What is the value of G? Answer with only the number.",13,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-26fd7c2a,0
+DeepSeek,87,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = F + S
+I = 4
+What is the value of G? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-d220eb09,1
+DeepSeek,88,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + D
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ec9834b2,0
+DeepSeek,88,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + H
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-526fccf8,0
+DeepSeek,89,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + Z
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",15,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-eb50cf0c,0
+DeepSeek,89,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + T
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-708e1b54,0
+DeepSeek,90,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + D
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-b0e48346,0
+DeepSeek,90,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + W
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",17,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-630fd802,0
+DeepSeek,91,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + V
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",11,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-c00e663f,0
+DeepSeek,91,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + J
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-37bfb4fc,1
+DeepSeek,92,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = J + C
+What is the value of U? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-84f8f8f8,0
+DeepSeek,92,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = S + C
+What is the value of U? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-09d368cc,0
+DeepSeek,93,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + K
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",22,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f1ed3c16,0
+DeepSeek,93,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + X
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",24,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7f5ab544,0
+DeepSeek,94,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + P
+What is the value of U? Answer with only the number.",19,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ed3f8bf6,1
+DeepSeek,94,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + D
+What is the value of U? Answer with only the number.",25,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-f6d1a749,0
+DeepSeek,95,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+V = W + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-31a4cef6,1
+DeepSeek,95,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+V = C + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-8a03a5b3,0
+DeepSeek,96,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = B + M
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-a2b8970b,0
+DeepSeek,96,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = B + X
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",16,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-7c577f18,0
+DeepSeek,97,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + W
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",27,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ddba3218,0
+DeepSeek,97,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + J
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",32,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-2f0f5a89,0
+DeepSeek,98,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + U
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",14,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-ba76275b,0
+DeepSeek,98,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + E
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",20,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-22ee58c0,0
+DeepSeek,99,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = U + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-4d9701c0,0
+DeepSeek,99,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = V + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",18,stop,0,2,77,accounts/fireworks/models/deepseek-v4p1-flash-1214,chatcmpl-e789e9f5,0
+Qwen,0,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = Y + C
+What is the value of P? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f40a3a8019864fc1a13bd44955715f2f,0
+Qwen,0,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = R + C
+What is the value of P? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7c8e51cd9e9c4ad2b39a32a2a0602601,0
+Qwen,1,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = L + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6e2252f0dd214f20bc1adabb6cc1f677,1
+Qwen,1,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = O + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c03b4893d36942d2be2e1ead9727e50d,1
+Qwen,2,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + Z
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-450ca2a1d77e4433bc91dcc980d0ffcd,1
+Qwen,2,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + V
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b3363bec76a74fcb8be2bc95ab99c96a,0
+Qwen,3,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + N
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6638930ee59b4e9db6e34db94b623628,1
+Qwen,3,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + T
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b491380783b44fbda3faa1c091edef16,1
+Qwen,4,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + P
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-99e49da146d54db7acc7d3129443ec4c,1
+Qwen,4,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + U
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8b21dfa67eda4b0bbfaddce3f48b12b4,1
+Qwen,5,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = W + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d4279489b0704462bdb4566b57a9dbd5,0
+Qwen,5,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = Y + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-fa8572e27b9a444c84cc285ae318552a,0
+Qwen,6,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + E
+What is the value of O? Answer with only the number.",26,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f751df05a5634993aff4642a2a02a8a3,0
+Qwen,6,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + D
+What is the value of O? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e88900e66390442ba34108c5ce81ef07,0
+Qwen,7,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = U + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-57ba055eb6c1482f8859c00afb6cee9a,0
+Qwen,7,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = F + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-bf1af2c4fb01410392bd7b680ae874e9,1
+Qwen,8,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Z + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-47fe3a990713466b862c01538253758a,1
+Qwen,8,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Y + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8a07155b6e574b978d562853f876de7b,1
+Qwen,9,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = F + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e6e88920350d43d2b5bb540875edf0b9,0
+Qwen,9,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = W + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",33,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-18ad7ef928374073a44be576c4e73535,0
+Qwen,10,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = U + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e2a3750ad1304010a1b554437929d7bc,1
+Qwen,10,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = X + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8c46ab54e81242ce9c68e0851c846d59,1
+Qwen,11,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + Q
+What is the value of K? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7df7a0d2fa9e463a94955738ad2ae939,0
+Qwen,11,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + T
+What is the value of K? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8554793549b34c80aa74c2c995733ad9,0
+Qwen,12,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + E
+L = 3
+What is the value of P? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-2e0d02aa238e4337984b043d830d612f,1
+Qwen,12,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + D
+L = 3
+What is the value of P? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-3725d2de24de455594024832f35fe06d,1
+Qwen,13,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = V + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4c823ec344c24f298c012b873dac30df,1
+Qwen,13,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = P + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-9ec2aae9686d4ccdae8e5a9557c9af35,1
+Qwen,14,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + Y
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-527b892eede545c2a6eba7d0e9612eb4,1
+Qwen,14,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + S
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-2600255f00ac4620980f297c94829ceb,1
+Qwen,15,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = O + T
+What is the value of J? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-422968fee8b641bc908834198e825b5c,1
+Qwen,15,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = I + T
+What is the value of J? Answer with only the number.",26,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7d6ae04f16a24e2abca7f1254ee10f95,0
+Qwen,16,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = G + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-850e18729b734cb590d8a480e3a4d8a7,1
+Qwen,16,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = U + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-15dff0967bdc4c758c25f9043ec82cb8,1
+Qwen,17,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + W
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5735a4e0471547fb851188a2f8069b10,1
+Qwen,17,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + V
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b453583f77984e4fae842a0ff01c20ce,1
+Qwen,18,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = G + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7dedd51e811e40c8a9da334425efb800,1
+Qwen,18,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = Q + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-181d819b51c647569f59652f8fa8ea55,1
+Qwen,19,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+L = T + E
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-db97a264063f4357906a5c0ee6071c38,1
+Qwen,19,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+L = T + B
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-823cc32e29c046bfa34a51c0af6ae427,0
+Qwen,20,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = Y + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-fac022f9f8e3413a96306014b8de15ac,1
+Qwen,20,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = F + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4bd980749ca2408b82af87444f15b5fe,1
+Qwen,21,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + F
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-cbf8286af9a04fc29ba0b58435b51cc3,1
+Qwen,21,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + C
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-dcb733a4e5a74d02af217faaad7df270,1
+Qwen,22,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + G
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5080bb471bc04e2181f3c007443ca523,1
+Qwen,22,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + P
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ad7e600e3dc6403890ca2f11a23da2b5,0
+Qwen,23,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + C
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4b28e995d95d46d69bc87a9cabfa92a5,1
+Qwen,23,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + U
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-54b1b17051f440898d012f0b88ae91a7,1
+Qwen,24,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + D
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-facc1c1342074d479d3d4c7dde154162,1
+Qwen,24,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + V
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-286809d810574c268e2e94e1b5d239ad,1
+Qwen,25,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + K
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-70481b681db04afaa7f862061525b39f,1
+Qwen,25,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + Q
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-62fd234943c345f1b17c03ce4a71a55a,1
+Qwen,26,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + J
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-13d933af17814b78a8ff5d656c783e6f,0
+Qwen,26,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + H
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b3d3efe5dcdf40c3af2245ee0d7a1768,0
+Qwen,27,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = A + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-3992b7fd558b4c28accfe7f8da5d88d7,1
+Qwen,27,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = H + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",26,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-62287e7ac8344aafa912968778a7a28a,0
+Qwen,28,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + L
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-59c09f5e2a344b4caa9c9f9fcd33428a,1
+Qwen,28,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + U
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-37310941fe0e41359c963ce6471d6c92,1
+Qwen,29,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + X
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-76e50e94c25844f68a49fdedfd565cd8,1
+Qwen,29,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + G
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-17c0865898ed4e908b9388203ee0f506,0
+Qwen,30,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = L + E
+A = 1
+What is the value of W? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8e6747fd332d4836b3ed3d1f1f305a1a,1
+Qwen,30,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = C + E
+A = 1
+What is the value of W? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e9379db422ae4ed4a9e49873d9aa6212,0
+Qwen,31,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = K + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1bb94cb54ba04e9195c78b1adae3198e,0
+Qwen,31,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = Y + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d713805acc3348a59619619a283d4720,0
+Qwen,32,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = A + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",25,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-56836938e5f24c02a9fb3d43a6905018,0
+Qwen,32,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = I + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c5c45440ed2949dd8fa64b6b2172e7c2,1
+Qwen,33,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = W + M
+K = 8
+What is the value of D? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-17cc0be7af3b441496e4bc6c5d5b6b4d,1
+Qwen,33,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = K + M
+K = 8
+What is the value of D? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-178071d4355b42938d850c5e0d1a64db,1
+Qwen,34,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = I + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-271cf344ec364b2bac3acb902dd67c8d,0
+Qwen,34,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = X + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0e187ad69ea74bc9a1f404b1a91826f8,1
+Qwen,35,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = T + V
+M = Q + B
+What is the value of H? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ec35a59ae0ca4a8eb758011c1f365d84,1
+Qwen,35,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = I + V
+M = Q + B
+What is the value of H? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6dfa2ab0833b4d0390b24f209942c847,1
+Qwen,36,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = Q + P
+What is the value of G? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e952f3f7546444fe9e6f4ea35083e13e,1
+Qwen,36,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = V + P
+What is the value of G? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-cebce6b9673c46e795d8272af0e32702,1
+Qwen,37,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + F
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0996632805ab4c7c9cffab9c83dff07f,1
+Qwen,37,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + A
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c930a44419ea41118c1a330b0b867749,1
+Qwen,38,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + X
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c71bec280c3146569e1c39494fed5c8a,1
+Qwen,38,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + N
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-57d109f68e244170975209606b03cde7,1
+Qwen,39,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = G + K
+What is the value of I? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-64004e08f64c451cb2a95886fc7aba3a,1
+Qwen,39,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = C + K
+What is the value of I? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f66709bac13a4008b0225eee714576fa,1
+Qwen,40,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + L
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-9a0eabda86244cd08769fde4d4f5afdf,1
+Qwen,40,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + T
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a89bf69ff98144e5af3dec159dd5133e,0
+Qwen,41,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = Y + P
+A = 4
+What is the value of W? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a4b3a48686ba420e9f891bedf975432e,0
+Qwen,41,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = A + P
+A = 4
+What is the value of W? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5a85f2cb4be2491ea6f4d3e0b14d34ff,0
+Qwen,42,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + Q
+What is the value of T? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6a99f37612a2414880b6e0d9a0849c36,0
+Qwen,42,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + W
+What is the value of T? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f3e6192f5fb44c918db6787875bf5b3c,0
+Qwen,43,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+P = C + N
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",13,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-be3ecb0e60734544beba91fc4b996100,0
+Qwen,43,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+P = C + F
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1209cda8b9b44ee4a5db923b274e1d94,1
+Qwen,44,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+U = C + E
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",14,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-cb5c0cab470247f2896239b659667c75,0
+Qwen,44,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+U = C + D
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-711960f31c59461baa522b4912329c45,1
+Qwen,45,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + N
+V = S + R
+What is the value of Y? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1e05bf703148482ca81b2529205014e9,1
+Qwen,45,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + X
+V = S + R
+What is the value of Y? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7f599901b0a744c8946ef18a6ac50436,1
+Qwen,46,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + F
+What is the value of L? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1f7794fc705344af8b759cf55a0092d6,1
+Qwen,46,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + S
+What is the value of L? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f3553e7d5a2741fab21447a2b3b8d123,1
+Qwen,47,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + X
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0f89ebe2008e42c8bfe220a205544c90,0
+Qwen,47,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + D
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d111e07dc0184b3fae8485d1d430cd39,1
+Qwen,48,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + C
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a3c40c7ebdff454fa1454dd3a1089c64,0
+Qwen,48,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + L
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b3a70735522d4fceae7976278d9819bc,1
+Qwen,49,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = W + I
+X = 6
+What is the value of G? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0679c1121ca646b0b71016bc8f2236b8,1
+Qwen,49,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = Z + I
+X = 6
+What is the value of G? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-16b83478472a440188df14948c7fb435,1
+Qwen,50,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + A
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",26,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1ad5203efb9c4c61977ac7868839a5ef,0
+Qwen,50,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + W
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-51adc1d060ae414fabc7c4faf6a365d0,1
+Qwen,51,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = D + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ec8258a5f2f8484cb8e2e3370a5f9448,0
+Qwen,51,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = E + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c6f8f856eeec47509b3d64ebdd924fda,0
+Qwen,52,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + O
+What is the value of Q? Answer with only the number.",25,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ba642b6901734c829a27b82d3cfa196c,0
+Qwen,52,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + F
+What is the value of Q? Answer with only the number.",25,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-429dc0090e7244ce900ff7b7c3066923,0
+Qwen,53,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = I + Z
+What is the value of C? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e39c16b8a3a9428f888c07807d00356c,0
+Qwen,53,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = T + Z
+What is the value of C? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-89d6f4f2131946cebb87424644f988c9,0
+Qwen,54,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + M
+C = 7
+What is the value of Q? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-41095c44e4634c97ae1547b3cfaed765,1
+Qwen,54,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + K
+C = 7
+What is the value of Q? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-9aaa8336799843089ab72c20197dc11a,1
+Qwen,55,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = B + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-67681ed22b5d4de09582c527d035f3f1,0
+Qwen,55,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = K + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-fb4e613dd47249cfb7afe5f357fa312a,1
+Qwen,56,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = A + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-cdd887a2efae4765b9d6656dbbdde185,1
+Qwen,56,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = Z + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-864a541d68734f5b94b10cfb6fb3083d,1
+Qwen,57,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = D + X
+What is the value of N? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a95cfd5e361c497280b8abcbd06d0e05,1
+Qwen,57,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = Z + X
+What is the value of N? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-055d20327aee457c8001e15527227573,1
+Qwen,58,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = U + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b527321e4f824e32be0350c54f8f3ea7,1
+Qwen,58,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = X + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-de2690b71b8e4df9a989811b14084535,1
+Qwen,59,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + W
+E = R + M
+What is the value of X? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8b5d42b556e7487c8e3d761e8443a955,1
+Qwen,59,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + L
+E = R + M
+What is the value of X? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-38513b34414049238eb93642b2417f89,1
+Qwen,60,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + E
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e73125e949c54079bc30afe6afe272cf,1
+Qwen,60,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + O
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ce0960bbb4c4476d869fb0550b54dfa9,1
+Qwen,61,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + D
+M = C + D
+What is the value of N? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b0d32da1621443f9aa442478b663f06c,1
+Qwen,61,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + Z
+M = C + D
+What is the value of N? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-48463d06476d408292dbad6eba9d38c4,1
+Qwen,62,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + L
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-056c32b5f62d44139ef103e9e8d66e1d,1
+Qwen,62,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + F
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-becf522c4dec425e9737fed7e663e4b4,1
+Qwen,63,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + I
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6a591d605abf43409a64e48623e73ac1,1
+Qwen,63,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + W
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-7e813c5188e64a8cb49575b5f0c1af53,0
+Qwen,64,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+D = N + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0e866dad3e8e41f6a0868c7c182334a9,1
+Qwen,64,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+D = Z + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",14,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-314e43cd8d544c068e916f7a6d7a7f7b,0
+Qwen,65,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + F
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-89f308a303504c7481479f46a2de89e3,1
+Qwen,65,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + J
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d9708a4a124f4338b00e2db1cc8de198,1
+Qwen,66,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = X + U
+X = 9
+What is the value of J? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6974eaac4a714b10b21f6e8a75bac2dd,0
+Qwen,66,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = G + U
+X = 9
+What is the value of J? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-31c7b4bc12ea488d8cefe89c9d029459,0
+Qwen,67,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = W + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ab1e6e203b614496ac033914ffc2d295,0
+Qwen,67,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = G + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-3f18d39a92244bfbaa83cf97c873a562,1
+Qwen,68,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = V + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-43ec89481a1b4055a39b6060c5919e81,0
+Qwen,68,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = R + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ce20e165e6d24510bd68e87a7e8a57e1,1
+Qwen,69,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + V
+What is the value of H? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b6c9d6f274414fb08993313ccaea9d62,1
+Qwen,69,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + Y
+What is the value of H? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d563d11c2221463a824a6e41c1648c5c,1
+Qwen,70,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = Q + O
+Q = 3
+What is the value of J? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f1dcd7455c5c43bc96a8735204921164,1
+Qwen,70,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = K + O
+Q = 3
+What is the value of J? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-bf2533fbfc44403fbcba751a7ad20b41,1
+Qwen,71,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + E
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4397b35c65fb47e0a3f782f8399a128f,1
+Qwen,71,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + W
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-30d8175862de42ca9f314e685cadc7a9,1
+Qwen,72,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + G
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-633db1eaabe44b0facbdfaa836a04076,1
+Qwen,72,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + F
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-19550e44b84a4b7bbde953b4b6206641,1
+Qwen,73,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + D
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-048cd7d1e1b94a6f9491e3864679e2cb,1
+Qwen,73,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + U
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-fa6c49a79bf04e568f70c8f807176419,1
+Qwen,74,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + S
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-82d09b5253014a8e9613d3feafa05841,1
+Qwen,74,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + G
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-05ec7985be254f10a0689f32c525861d,1
+Qwen,75,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = W + P
+P = W + K
+What is the value of N? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-d9129d848f63481fb8231d3bf082eb6d,1
+Qwen,75,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = A + P
+P = W + K
+What is the value of N? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b2ca276a494a43d887368507e908bff1,1
+Qwen,76,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + T
+T = 9
+What is the value of B? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-37fc6fef4a5d419a809b362d5e3db0ad,1
+Qwen,76,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + K
+T = 9
+What is the value of B? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-83abcbc26cec4febbc59702fe3d725c2,1
+Qwen,77,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = M + S
+What is the value of F? Answer with only the number.",29,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-06c01fb447d04b58a15be5f58a0643e4,0
+Qwen,77,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = J + S
+What is the value of F? Answer with only the number.",29,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-e6ea475efa94486790d8d21dcea2768c,0
+Qwen,78,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + J
+What is the value of N? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f49ea78dbdee4ed58fce05af86dcb28f,1
+Qwen,78,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + R
+What is the value of N? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6a1bd1e73bc94c46af6eb78742f37db1,1
+Qwen,79,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + N
+What is the value of G? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c46de1f6efb448dfb3c4822ac97c789b,1
+Qwen,79,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + V
+What is the value of G? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-8768430ffd2b49cf9b4deb83ade96ecd,1
+Qwen,80,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = G + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-90c007f089d1435185b2e4597d4cebd2,1
+Qwen,80,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = C + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",27,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-c13a070dfaad414d9f7d531b132c6103,0
+Qwen,81,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = F + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b9552312e4b14fc6abd513852973f559,1
+Qwen,81,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = W + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-22067a7f128a4b939ae2c610c45a5118,1
+Qwen,82,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+N = G + Q
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0179283d58fd4649b1b9f5d534abc7ea,1
+Qwen,82,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+N = G + I
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-b4adc437a9d44a5993163e1533ec4bf2,1
+Qwen,83,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = O + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-413525e323e743a39f3130f154e11552,1
+Qwen,83,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = L + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",18,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0413e84eac8c467a8dd430ab1657cf9a,1
+Qwen,84,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + J
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-453fa805a0f94db3b426623fc2b90063,1
+Qwen,84,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + W
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f66eee71ccd841319148aa6b71147f9c,1
+Qwen,85,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = H + R
+What is the value of Q? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-34b9c865c64545d788297b5613fabef9,1
+Qwen,85,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = E + R
+What is the value of Q? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5cc25c0827384158b249c36c49745168,1
+Qwen,86,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + J
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5d62d72b9c6f4f7d82845406a4b51f25,1
+Qwen,86,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + R
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",21,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-3adfa30b989c4206be0d02cd66f6a5ce,1
+Qwen,87,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = N + S
+I = 4
+What is the value of G? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-074efa84995141bf9775676a37eb4f0e,1
+Qwen,87,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = F + S
+I = 4
+What is the value of G? Answer with only the number.",22,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-14fe7100fa0147d7bfcd982828b04907,1
+Qwen,88,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + D
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-dfea151181ed436ea0f1745948446d39,1
+Qwen,88,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + H
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a7707b9dfa2141a1ab51f61c00e63fe7,1
+Qwen,89,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + Z
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-5fe13db940c9466e9db866dc576469db,1
+Qwen,89,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + T
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4cd9765b3a7a48ff97f89576b9113d76,1
+Qwen,90,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + D
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-089a77f4403a49ea99f0aa38e484a6e9,1
+Qwen,90,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + W
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-61e6e73fead8447296a82bb5eb868112,1
+Qwen,91,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + V
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-40ef4176f3984e3a82f6b91291a79b49,1
+Qwen,91,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + J
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",16,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ec189da35c374fc28083baf522ec7e48,1
+Qwen,92,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = J + C
+What is the value of U? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-6425399d8fe44c4ca2363fbb1c6dc826,1
+Qwen,92,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = S + C
+What is the value of U? Answer with only the number.",17,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f5776ec828ab429796ab097ea8adcf33,1
+Qwen,93,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + K
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-39493b403a76423186e6998deb3eb59f,0
+Qwen,93,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + X
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",26,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-78d14678f1d34668982914b4516b9b19,0
+Qwen,94,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + P
+What is the value of U? Answer with only the number.",19,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-bf0e19a2be2c4a069e258ffbc44d572a,1
+Qwen,94,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + D
+What is the value of U? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-59f5ee9e9594477aaae7de9c86a8465e,0
+Qwen,95,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+V = W + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-4a454407b3c64dde9e2108da7d54e3e6,1
+Qwen,95,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+V = C + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",20,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-0a24429c3099498bbf8081eac78fce84,1
+Qwen,96,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = B + M
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",15,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-3206ea35f3dc4080bcc745be2ecd2cb1,0
+Qwen,96,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = B + X
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-ebcdd04ae3df4f5780d2fd0b22751241,0
+Qwen,97,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + W
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",28,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-f4d9a829175b44c893679fc24ba8dcee,0
+Qwen,97,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + J
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",30,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-038f3fb4e883481a8abaa4a1c7aab5d2,0
+Qwen,98,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + U
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-a9452fb8201f42c39cdf25399d92433f,1
+Qwen,98,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + E
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",23,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-1dbcaf5c302e42b6a1f47868a87d1c68,1
+Qwen,99,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = U + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-dda77aadd588416fb05971b5485647e2,1
+Qwen,99,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = V + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",24,stop,0,3,84,accounts/fireworks/models/qwen4-max,chatcmpl-96e493677e144c9e96f0771d56a5f1d1,1
+Kimi,0,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = Y + C
+What is the value of P? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-7724a3d1,0
+Kimi,0,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+C = Y + B
+R = 4
+F = 6
+U = 3
+Y = 4
+T = F + B
+B = 7
+V = U + F
+P = R + C
+What is the value of P? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fa472906,0
+Kimi,1,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = L + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-e062a1a5,1
+Kimi,1,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+O = 4
+F = 1
+K = D + L
+C = 2
+X = O + K
+L = 4
+E = D + F
+T = F + C
+D = 8
+What is the value of X? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fc1fea65,1
+Kimi,2,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + Z
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-33b8d185,0
+Kimi,2,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+E = P + Z
+Z = 5
+V = 5
+W = D + P
+N = E + V
+X = D + B
+P = 7
+D = 9
+B = 4
+What is the value of N? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1168597d,1
+Kimi,3,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + N
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-907c8460,1
+Kimi,3,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = N + M
+N = 8
+M = 2
+J = V + F
+T = 8
+V = 3
+R = E + T
+F = 5
+S = M + V
+What is the value of R? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-ba6db2a2,0
+Kimi,4,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + P
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2aee6b68,0
+Kimi,4,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+G = 9
+B = P + G
+R = B + U
+U = 5
+D = C + Z
+E = G + Z
+P = 5
+C = 3
+Z = 2
+What is the value of R? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9a04df5b,0
+Kimi,5,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = W + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-db23f05d,0
+Kimi,5,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+C = V + G
+U = 4
+V = 7
+F = U + W
+B = U + G
+Y = 8
+E = Y + F
+G = 2
+W = 8
+What is the value of E? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1591dbe8,0
+Kimi,6,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + E
+What is the value of O? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-60073d5e,0
+Kimi,6,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = 8
+L = 6
+W = U + E
+E = 8
+Z = 7
+J = Z + L
+B = L + U
+U = 5
+O = W + D
+What is the value of O? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-338ba2f8,1
+Kimi,7,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = U + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6d03e8a9,0
+Kimi,7,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = P + B
+D = F + Z
+U = 7
+Z = U + Q
+P = 3
+B = 2
+F = 7
+T = B + Q
+Q = 8
+What is the value of D? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-3dacd426,0
+Kimi,8,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Z + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a2cddeaf,0
+Kimi,8,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+V = H + C
+G = I + H
+Z = 8
+Y = 8
+T = Y + S
+C = 7
+S = Z + C
+H = 4
+I = 5
+What is the value of T? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-96730a72,0
+Kimi,9,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = F + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c4a1a064,0
+Kimi,9,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+V = L + F
+A = 2
+F = 9
+D = A + S
+N = W + V
+Q = L + S
+L = 6
+W = 9
+S = 5
+What is the value of N? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4533938b,0
+Kimi,10,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = U + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a7c6efcf,1
+Kimi,10,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 8
+U = 7
+R = 1
+Q = X + F
+F = R + U
+V = E + O
+E = 2
+X = 7
+Z = O + R
+What is the value of Q? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-abe54102,1
+Kimi,11,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + Q
+What is the value of K? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1df6541a,1
+Kimi,11,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+A = 8
+L = D + V
+D = 5
+S = Q + A
+T = 4
+V = 3
+Y = A + D
+Q = 4
+K = S + T
+What is the value of K? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0a6d2bb6,1
+Kimi,12,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + E
+L = 3
+What is the value of P? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fc6072b7,1
+Kimi,12,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+I = 5
+V = J + L
+J = 2
+X = E + I
+D = 6
+E = 6
+U = J + I
+P = X + D
+L = 3
+What is the value of P? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-efe68a83,1
+Kimi,13,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = V + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-e373e1ec,1
+Kimi,13,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+D = B + V
+R = P + D
+F = 5
+P = 7
+X = B + M
+B = 4
+V = 7
+J = F + M
+M = 1
+What is the value of R? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-3159a073,0
+Kimi,14,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + Y
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-efee21ce,1
+Kimi,14,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+B = K + G
+S = 9
+W = K + Y
+G = 6
+R = D + G
+I = W + S
+D = 2
+Y = 9
+K = 1
+What is the value of I? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-40a2de84,0
+Kimi,15,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = O + T
+What is the value of J? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a04225b0,1
+Kimi,15,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+Z = E + F
+F = 5
+E = 2
+I = 7
+V = 6
+W = E + V
+T = O + V
+O = 7
+J = I + T
+What is the value of J? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-045b6ce0,1
+Kimi,16,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = G + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-14255995,0
+Kimi,16,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = G + A
+V = U + Y
+K = 4
+P = K + W
+X = A + W
+A = 9
+G = 6
+U = 6
+W = 2
+What is the value of V? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-66541506,0
+Kimi,17,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + W
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-00f0aed4,0
+Kimi,17,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+E = G + N
+W = 7
+Y = N + W
+G = 5
+Z = G + T
+N = 8
+U = Y + V
+T = 2
+V = 7
+What is the value of U? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c5346e0c,1
+Kimi,18,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = G + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8a7f29b8,1
+Kimi,18,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = A + F
+E = Q + P
+G = 9
+P = G + M
+M = 5
+F = 2
+A = 8
+K = A + M
+Q = 9
+What is the value of E? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1947612a,0
+Kimi,19,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+L = T + E
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-595581dd,0
+Kimi,19,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+L = T + B
+T = E + I
+I = 6
+F = 5
+E = 9
+M = I + F
+B = 9
+G = F + K
+K = 3
+What is the value of L? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-43e8c69d,0
+Kimi,20,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = Y + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-66062874,0
+Kimi,20,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+Y = 4
+P = 9
+M = 2
+F = 4
+C = 7
+W = F + Q
+Q = Y + C
+D = C + P
+Z = P + M
+What is the value of W? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-eb4c1a0d,1
+Kimi,21,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + F
+What is the value of X? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-eb6f0f11,0
+Kimi,21,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+L = R + F
+V = D + W
+C = 7
+R = 2
+D = 8
+O = R + D
+W = 5
+F = 7
+X = L + C
+What is the value of X? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1aa1ff30,0
+Kimi,22,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + G
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-698857db,0
+Kimi,22,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = G + A
+E = A + D
+A = 3
+G = 7
+B = 9
+P = 7
+C = K + P
+Z = D + B
+D = 6
+What is the value of C? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0f0b4206,0
+Kimi,23,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + C
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",11,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-e95f00a4,0
+Kimi,23,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+E = G + V
+C = 7
+T = A + U
+U = 7
+H = 3
+V = 2
+G = 4
+A = G + C
+Z = H + V
+What is the value of T? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fd41b152,0
+Kimi,24,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + D
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1b133d57,1
+Kimi,24,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+L = 1
+V = 8
+D = 8
+I = 2
+B = D + W
+G = B + V
+W = 3
+O = I + L
+X = L + W
+What is the value of G? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-aff9f6ed,0
+Kimi,25,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + K
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-58b2dd51,0
+Kimi,25,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+N = K + X
+Z = J + W
+E = N + Q
+K = 7
+J = 1
+X = 6
+W = 9
+O = X + J
+Q = 7
+What is the value of E? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-551ea620,1
+Kimi,26,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + J
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a1c57dcc,0
+Kimi,26,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+X = K + Y
+Z = J + G
+G = 3
+C = Y + G
+M = Z + H
+H = 9
+Y = 8
+J = 9
+K = 4
+What is the value of M? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8f0445ca,0
+Kimi,27,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = A + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-447be752,1
+Kimi,27,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+A = 9
+J = A + W
+Q = H + J
+H = 9
+Z = M + W
+D = M + E
+M = 5
+W = 4
+E = 3
+What is the value of Q? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-3c44079b,1
+Kimi,28,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + L
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-75af8532,1
+Kimi,28,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+L = 9
+Z = W + N
+A = L + M
+U = 9
+Q = W + M
+W = 8
+K = A + U
+M = 5
+N = 1
+What is the value of K? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-11655aa6,1
+Kimi,29,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + X
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-302add15,1
+Kimi,29,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = T + Q
+G = 9
+W = T + I
+I = 7
+Q = 6
+R = Q + X
+K = R + G
+X = 9
+T = 2
+What is the value of K? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6b4a491a,1
+Kimi,30,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = L + E
+A = 1
+What is the value of W? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a1c77a5e,0
+Kimi,30,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+N = Q + F
+L = 3
+K = F + A
+E = L + Q
+C = 3
+F = 6
+Q = 9
+W = C + E
+A = 1
+What is the value of W? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8da9bd4f,0
+Kimi,31,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = K + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0771b13c,1
+Kimi,31,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = L + T
+T = 1
+A = 8
+K = 4
+M = Y + J
+Y = 4
+G = A + L
+J = K + A
+L = 3
+What is the value of M? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a704d0c0,1
+Kimi,32,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = A + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-041860a3,1
+Kimi,32,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+V = 9
+U = L + V
+L = 8
+H = L + X
+I = 4
+T = I + R
+X = 2
+R = V + A
+A = 4
+What is the value of T? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-28358ae7,1
+Kimi,33,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = W + M
+K = 8
+What is the value of D? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-257a23e0,0
+Kimi,33,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+M = J + W
+W = 8
+X = I + Q
+Q = 4
+J = 2
+I = 6
+H = Q + J
+D = K + M
+K = 8
+What is the value of D? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-528bfc8d,1
+Kimi,34,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = I + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c2a94ba8,1
+Kimi,34,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+Z = I + S
+L = 4
+S = 1
+J = 2
+X = 9
+K = S + L
+R = X + Z
+I = 9
+D = J + L
+What is the value of R? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-546a7ca4,0
+Kimi,35,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = T + V
+M = Q + B
+What is the value of H? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d66d2c9b,1
+Kimi,35,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+B = 4
+I = 6
+V = T + Q
+Q = 8
+X = B + G
+G = 5
+T = 6
+H = I + V
+M = Q + B
+What is the value of H? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8d85b537,1
+Kimi,36,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = Q + P
+What is the value of G? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-bf74e420,1
+Kimi,36,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = 5
+E = H + Y
+P = Y + Q
+V = 8
+Q = 8
+H = 1
+D = 3
+S = D + H
+G = V + P
+What is the value of G? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0075ef22,1
+Kimi,37,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + F
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d57953e0,1
+Kimi,37,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+H = V + O
+X = I + A
+O = 8
+F = 9
+M = 4
+V = 3
+A = 9
+I = M + F
+J = M + O
+What is the value of X? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-b9bdb408,0
+Kimi,38,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + X
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4e16c215,1
+Kimi,38,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+X = 8
+U = 9
+J = 7
+O = J + X
+M = B + J
+F = B + U
+C = O + N
+N = 8
+B = 3
+What is the value of C? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9692f81f,1
+Kimi,39,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = G + K
+What is the value of I? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2ccc1249,1
+Kimi,39,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = 5
+V = 6
+L = F + T
+O = F + V
+F = 4
+G = 9
+K = V + G
+C = 9
+I = C + K
+What is the value of I? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-881fa8be,1
+Kimi,40,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + L
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8c3a2393,1
+Kimi,40,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+S = Y + L
+B = Y + E
+O = E + A
+T = 3
+E = 5
+V = S + T
+Y = 9
+A = 1
+L = 3
+What is the value of V? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-07988428,0
+Kimi,41,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = Y + P
+A = 4
+What is the value of W? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-900124c9,1
+Kimi,41,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+C = 8
+I = R + C
+R = 5
+P = Y + C
+Y = 4
+E = S + R
+S = 3
+W = A + P
+A = 4
+What is the value of W? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-dc6cfbe0,0
+Kimi,42,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + Q
+What is the value of T? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d6d2d23d,1
+Kimi,42,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Y = Q + X
+G = 1
+I = G + R
+Q = 6
+X = 5
+W = 6
+R = 3
+B = X + G
+T = Y + W
+What is the value of T? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6e85d9b2,1
+Kimi,43,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+P = C + N
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-356ab25a,0
+Kimi,43,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+P = C + F
+M = R + B
+H = Y + B
+R = 9
+C = N + Y
+F = 5
+Y = 8
+B = 6
+N = 5
+What is the value of P? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-723465b7,1
+Kimi,44,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+U = C + E
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",11,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6cf2476d,0
+Kimi,44,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+U = C + D
+D = 8
+E = 8
+F = 3
+Z = 2
+C = E + F
+T = 9
+L = F + Z
+N = Z + T
+What is the value of U? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4e65f2d4,1
+Kimi,45,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + N
+V = S + R
+What is the value of Y? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8d418fee,0
+Kimi,45,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = S + N
+S = 2
+X = 9
+N = 9
+U = 1
+P = U + R
+R = 3
+Y = K + X
+V = S + R
+What is the value of Y? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-30184b2e,1
+Kimi,46,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + F
+What is the value of L? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-e8e84bed,0
+Kimi,46,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = G + Z
+V = G + P
+P = 1
+Z = 9
+U = F + Z
+S = 6
+F = 6
+G = 5
+L = U + S
+What is the value of L? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9996ade0,0
+Kimi,47,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + X
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6ee9efa4,1
+Kimi,47,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+N = 5
+L = 8
+K = Z + D
+F = U + N
+D = 7
+X = 7
+U = 3
+Z = X + L
+Y = N + L
+What is the value of K? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-12d549ea,0
+Kimi,48,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + C
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6bdb625b,0
+Kimi,48,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+K = W + L
+C = 8
+W = C + R
+E = 1
+I = R + E
+P = 4
+X = P + E
+L = 8
+What is the value of K? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-5837cac8,0
+Kimi,49,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = W + I
+X = 6
+What is the value of G? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-bae89e60,0
+Kimi,49,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+H = X + U
+I = X + W
+W = 9
+Z = 9
+U = 2
+L = U + T
+T = 4
+G = Z + I
+X = 6
+What is the value of G? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-808c4f69,0
+Kimi,50,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + A
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2f460fbd,0
+Kimi,50,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+E = H + I
+S = L + W
+W = 3
+L = I + A
+A = 3
+I = 9
+B = H + U
+U = 7
+H = 5
+What is the value of S? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-145aeb2c,0
+Kimi,51,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = D + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-707d7f33,0
+Kimi,51,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Y = H + Q
+X = D + Q
+D = 4
+H = 6
+Z = 1
+C = E + X
+E = 4
+V = Z + H
+Q = 8
+What is the value of C? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4e11bb3b,1
+Kimi,52,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + O
+What is the value of Q? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c424d1c0,1
+Kimi,52,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+K = 9
+F = 8
+U = 1
+O = 8
+V = J + K
+J = 2
+G = J + U
+T = U + O
+Q = T + F
+What is the value of Q? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1ac56c87,1
+Kimi,53,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = I + Z
+What is the value of C? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c2ba90f4,0
+Kimi,53,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+V = 1
+P = V + E
+I = 5
+E = 7
+G = H + V
+T = 5
+Z = I + H
+H = 8
+C = T + Z
+What is the value of C? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-5e9ce17a,0
+Kimi,54,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + M
+C = 7
+What is the value of Q? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-52e9a8cf,1
+Kimi,54,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+X = 9
+H = 4
+F = X + C
+M = 6
+K = 6
+O = M + C
+B = H + X
+Q = O + K
+C = 7
+What is the value of Q? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-61838975,1
+Kimi,55,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = B + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-7d7a424d,1
+Kimi,55,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 6
+C = 7
+G = B + Z
+B = 6
+J = K + G
+Z = 8
+W = A + C
+A = 3
+O = C + Z
+What is the value of J? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-617977c5,1
+Kimi,56,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = A + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6de0b987,0
+Kimi,56,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+O = B + H
+G = Z + F
+A = 6
+F = I + A
+B = 8
+M = B + I
+I = 9
+H = 2
+Z = 6
+What is the value of G? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-242473c3,0
+Kimi,57,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = D + X
+What is the value of N? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-7ba81886,1
+Kimi,57,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 8
+D = 7
+W = V + Q
+Z = 7
+V = 3
+X = Q + D
+R = 2
+C = V + R
+N = Z + X
+What is the value of N? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d953dd03,1
+Kimi,58,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = U + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c542f56c,0
+Kimi,58,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+E = 5
+C = X + W
+X = 8
+K = 7
+A = V + K
+Z = V + E
+V = 3
+W = U + K
+U = 8
+What is the value of C? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-42279364,0
+Kimi,59,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + W
+E = R + M
+What is the value of X? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-77266180,0
+Kimi,59,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+T = J + R
+M = 5
+L = 9
+J = 6
+C = J + W
+R = 2
+W = 9
+X = C + L
+E = R + M
+What is the value of X? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-29b68a25,0
+Kimi,60,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + E
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-28318d9c,1
+Kimi,60,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+O = 6
+E = 6
+X = 3
+R = X + A
+D = V + O
+V = X + E
+F = 4
+Q = A + F
+A = 9
+What is the value of D? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-79bce3fb,1
+Kimi,61,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + D
+M = C + D
+What is the value of N? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-710aca80,1
+Kimi,61,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+Z = 4
+G = K + I
+K = 1
+Q = K + C
+I = 9
+C = 8
+D = 4
+N = M + Z
+M = C + D
+What is the value of N? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4f12f90d,1
+Kimi,62,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + L
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",99,stop,0,3,95,accounts/fireworks/models/kimi-k3,chatcmpl-777f62cc,0
+Kimi,62,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+L = 8
+F = 8
+S = 1
+G = 4
+C = E + F
+K = S + P
+P = 5
+E = S + L
+B = G + P
+What is the value of C? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-69372caa,1
+Kimi,63,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + I
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4b3ff47d,0
+Kimi,63,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+R = 3
+I = 5
+F = 1
+N = I + Q
+H = Q + R
+C = N + W
+W = 5
+Q = 8
+S = F + R
+What is the value of C? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-eb152fac,0
+Kimi,64,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+D = N + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d7f50b19,1
+Kimi,64,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+D = Z + Q
+M = E + L
+N = 8
+S = 1
+L = 3
+E = 4
+Z = 8
+A = E + S
+Q = N + L
+What is the value of D? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4f8ae253,1
+Kimi,65,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + F
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6a8137f9,1
+Kimi,65,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+J = 6
+N = T + G
+T = 7
+E = G + F
+G = 8
+C = U + T
+X = E + J
+U = 3
+F = 6
+What is the value of X? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-ddca24ad,1
+Kimi,66,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = X + U
+X = 9
+What is the value of J? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9ffff016,0
+Kimi,66,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+G = 9
+R = F + B
+B = 6
+L = 2
+U = X + F
+F = 3
+A = B + L
+J = G + U
+X = 9
+What is the value of J? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-5381ccd5,1
+Kimi,67,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = W + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-f8d74f69,0
+Kimi,67,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = W + A
+Q = G + S
+G = 7
+W = 7
+T = D + Y
+D = 2
+L = A + D
+Y = 6
+A = 8
+What is the value of Q? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-e8b72523,1
+Kimi,68,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = V + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-66679e44,1
+Kimi,68,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Q = 5
+M = R + X
+F = 8
+V = 9
+E = 7
+R = 9
+J = E + Q
+X = V + Q
+W = E + F
+What is the value of M? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9db13e99,1
+Kimi,69,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + V
+What is the value of H? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-3fa9827c,0
+Kimi,69,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = 9
+U = 6
+A = X + U
+M = 1
+X = 7
+G = X + M
+J = V + U
+V = 9
+H = J + Y
+What is the value of H? Answer with only the number.",25,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-1f113881,0
+Kimi,70,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = Q + O
+Q = 3
+What is the value of J? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0d2a17af,1
+Kimi,70,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+M = 5
+A = X + M
+X = 1
+Y = W + X
+K = 3
+O = W + Q
+W = 9
+J = K + O
+Q = 3
+What is the value of J? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6fb68b3d,1
+Kimi,71,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + E
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-40d6a355,0
+Kimi,71,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+D = 7
+X = B + W
+N = 4
+K = J + N
+B = E + N
+L = J + D
+J = 9
+E = 6
+W = 6
+What is the value of X? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a8f59a71,0
+Kimi,72,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + G
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",17,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-6643a959,1
+Kimi,72,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+A = Q + W
+L = G + Q
+F = 8
+G = 8
+Q = 1
+X = L + F
+Z = U + W
+U = 2
+W = 3
+What is the value of X? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-344e72d0,0
+Kimi,73,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + D
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",10,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0ced18f8,0
+Kimi,73,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+N = 6
+A = B + U
+B = P + D
+D = 8
+U = 8
+P = 2
+S = N + P
+R = 3
+F = R + N
+What is the value of A? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-56a6633f,0
+Kimi,74,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + S
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-74effa49,1
+Kimi,74,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+F = 6
+I = 2
+S = 9
+G = 9
+K = E + G
+Q = 1
+T = I + Q
+B = I + F
+E = Q + S
+What is the value of K? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-178d8ee3,1
+Kimi,75,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = W + P
+P = W + K
+What is the value of N? Answer with only the number.",11,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-233abb5a,0
+Kimi,75,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+K = 2
+S = 6
+W = 9
+L = G + K
+A = 9
+B = S + G
+G = 5
+N = A + P
+P = W + K
+What is the value of N? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8c721bcd,1
+Kimi,76,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + T
+T = 9
+What is the value of B? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4a656235,0
+Kimi,76,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+V = 5
+A = I + T
+S = R + I
+K = 9
+R = 7
+I = 3
+Y = R + V
+B = A + K
+T = 9
+What is the value of B? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2ede701a,1
+Kimi,77,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = M + S
+What is the value of F? Answer with only the number.",22,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-f11958f1,1
+Kimi,77,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+Q = 9
+J = 7
+C = 1
+R = 8
+P = C + Q
+M = 7
+S = R + M
+N = R + C
+F = J + S
+What is the value of F? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-0a07e79e,0
+Kimi,78,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + J
+What is the value of N? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-14406f8a,1
+Kimi,78,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+R = 7
+M = 6
+H = 9
+P = 2
+G = J + H
+J = 7
+Y = H + M
+W = M + P
+N = G + R
+What is the value of N? Answer with only the number.",25,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-5f8489a9,0
+Kimi,79,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + N
+What is the value of G? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-7216cdae,1
+Kimi,79,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+N = 9
+P = N + E
+C = Z + X
+Y = X + E
+V = 9
+E = 6
+Z = 3
+X = 1
+G = P + V
+What is the value of G? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8d0fcbfa,1
+Kimi,80,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = G + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-56ee0257,0
+Kimi,80,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+F = X + M
+C = 6
+A = M + O
+T = X + G
+X = 3
+I = C + T
+O = 2
+G = 6
+M = 9
+What is the value of I? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a06b421c,0
+Kimi,81,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = F + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-ff64eb37,0
+Kimi,81,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+J = 4
+S = J + F
+F = 6
+H = 7
+U = W + S
+Z = J + O
+W = 6
+C = H + O
+O = 3
+What is the value of U? Answer with only the number.",13,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-279451ae,0
+Kimi,82,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+N = G + Q
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",10,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-edaaf63f,0
+Kimi,82,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+N = G + I
+C = 9
+Q = 7
+G = Q + D
+H = A + D
+D = 3
+W = A + C
+A = 5
+I = 7
+What is the value of N? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-47dc2222,0
+Kimi,83,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = O + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-544d7947,0
+Kimi,83,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+Z = 2
+A = L + E
+E = Z + O
+R = Z + G
+W = G + K
+L = 8
+K = 4
+G = 9
+O = 8
+What is the value of A? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-8448544f,0
+Kimi,84,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + J
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",10,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-40a22a1b,0
+Kimi,84,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+W = 9
+O = I + W
+A = 1
+I = J + A
+V = N + A
+R = C + N
+N = 5
+J = 9
+C = 2
+What is the value of O? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-20dc6ab3,0
+Kimi,85,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = H + R
+What is the value of Q? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-bbbcc662,1
+Kimi,85,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+A = Z + N
+H = 6
+X = 8
+K = Z + X
+N = 3
+R = H + X
+E = 6
+Z = 1
+Q = E + R
+What is the value of Q? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2a26b402,1
+Kimi,86,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + J
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-307402bd,0
+Kimi,86,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+D = C + I
+C = 3
+I = 1
+W = S + R
+R = 8
+V = F + I
+F = 5
+S = F + J
+J = 8
+What is the value of W? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fd5344f8,0
+Kimi,87,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = N + S
+I = 4
+What is the value of G? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2029293c,0
+Kimi,87,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+S = I + N
+U = 8
+A = I + E
+J = U + E
+E = 7
+N = 9
+F = 9
+G = F + S
+I = 4
+What is the value of G? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-9f862c64,0
+Kimi,88,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + D
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",14,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-512885b5,0
+Kimi,88,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+Z = 8
+F = E + H
+N = 1
+G = N + I
+E = I + D
+H = 9
+I = 5
+W = Z + N
+D = 9
+What is the value of F? Answer with only the number.",14,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-f2167e76,0
+Kimi,89,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + Z
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-538e8eb5,0
+Kimi,89,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+C = E + K
+K = 1
+Y = J + T
+J = Z + R
+R = 6
+Z = 9
+S = R + E
+E = 5
+T = 9
+What is the value of Y? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fe7667cb,0
+Kimi,90,0,2,2,2,4,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + D
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",18,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-ec5f9bc4,0
+Kimi,90,1,2,2,3,5,15,"Each letter has a value. The equations are shuffled.
+T = Z + F
+Q = C + W
+F = 8
+R = F + J
+Z = 7
+C = D + Z
+W = 4
+D = 4
+J = 2
+What is the value of Q? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-af4ca3fa,0
+Kimi,91,0,2,2,2,4,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + V
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-fb961cd9,1
+Kimi,91,1,2,2,3,5,16,"Each letter has a value. The equations are shuffled.
+V = 5
+D = 6
+T = 9
+J = 5
+X = V + D
+N = X + J
+L = D + T
+R = E + T
+E = 1
+What is the value of N? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-4dac41c7,1
+Kimi,92,0,2,2,2,4,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = J + C
+What is the value of U? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-88d16d35,0
+Kimi,92,1,2,2,3,5,17,"Each letter has a value. The equations are shuffled.
+Q = Z + E
+J = 8
+B = Z + O
+E = 2
+S = 8
+C = J + O
+Z = 7
+O = 1
+U = S + C
+What is the value of U? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-7c5e94fe,0
+Kimi,93,0,2,2,2,4,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + K
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-eb170d3f,0
+Kimi,93,1,2,2,3,5,18,"Each letter has a value. The equations are shuffled.
+U = 2
+T = 6
+X = 8
+O = R + U
+W = K + U
+H = W + X
+K = 8
+R = 7
+N = T + R
+What is the value of H? Answer with only the number.",16,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-674e2b4e,0
+Kimi,94,0,2,2,2,4,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + P
+What is the value of U? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-aaf254d5,1
+Kimi,94,1,2,2,3,5,19,"Each letter has a value. The equations are shuffled.
+M = 1
+Q = M + Y
+G = Y + F
+Y = 4
+D = 9
+P = 9
+F = 6
+E = P + M
+U = E + D
+What is the value of U? Answer with only the number.",19,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-c3bfaaea,1
+Kimi,95,0,2,2,2,4,20,"Each letter has a value. The equations are shuffled.
+V = W + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",14,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-91f167c5,0
+Kimi,95,1,2,2,3,5,20,"Each letter has a value. The equations are shuffled.
+V = C + E
+E = A + W
+Y = 4
+K = P + Y
+P = 7
+A = 8
+S = P + A
+W = 6
+C = 6
+What is the value of V? Answer with only the number.",14,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-02a8a4ec,0
+Kimi,96,0,2,2,2,4,21,"Each letter has a value. The equations are shuffled.
+Y = B + M
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",12,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-55e3fa0a,0
+Kimi,96,1,2,2,3,5,21,"Each letter has a value. The equations are shuffled.
+Y = B + X
+G = J + P
+X = 9
+F = I + P
+B = M + I
+I = 3
+P = 1
+M = 9
+J = 4
+What is the value of Y? Answer with only the number.",21,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-120c6000,1
+Kimi,97,0,2,2,2,4,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + W
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-d6c28868,0
+Kimi,97,1,2,2,3,5,22,"Each letter has a value. The equations are shuffled.
+K = D + F
+V = O + W
+W = 8
+L = O + F
+U = V + J
+O = 6
+J = 8
+D = 3
+F = 9
+What is the value of U? Answer with only the number.",23,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-48e6e8a7,0
+Kimi,98,0,2,2,2,4,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + U
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",15,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-a05494d4,0
+Kimi,98,1,2,2,3,5,23,"Each letter has a value. The equations are shuffled.
+C = Z + B
+Y = D + B
+U = 9
+K = Q + E
+Q = D + U
+E = 9
+B = 1
+D = 5
+Z = 6
+What is the value of K? Answer with only the number.",20,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-2b53ae89,0
+Kimi,99,0,2,2,2,4,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = U + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-dbd67086,1
+Kimi,99,1,2,2,3,5,24,"Each letter has a value. The equations are shuffled.
+Y = S + U
+V = 9
+S = 6
+K = 1
+U = 9
+I = V + Y
+M = Z + S
+Z = 3
+J = Z + K
+What is the value of I? Answer with only the number.",24,stop,0,2,95,accounts/fireworks/models/kimi-k3,chatcmpl-feeaa3f0,1

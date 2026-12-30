@@ -1,0 +1,19 @@
+model,predictor,brier
+DeepSeek,constant,0.1637738
+DeepSeek,depth,0.1367498
+DeepSeek,order,0.1560345
+DeepSeek,backward links,0.1414802
+DeepSeek,depth + backward links,0.1250774
+DeepSeek,depth + order,0.1259234
+Qwen,constant,0.0976124
+Qwen,depth,0.0900476
+Qwen,order,0.0925234
+Qwen,backward links,0.0826856
+Qwen,depth + backward links,0.0835836
+Qwen,depth + order,0.0833115
+Kimi,constant,0.21668
+Kimi,depth,0.1703352
+Kimi,order,0.1979434
+Kimi,backward links,0.1673222
+Kimi,depth + backward links,0.1457509
+Kimi,depth + order,0.1440021

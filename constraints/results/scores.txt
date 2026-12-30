@@ -1,0 +1,72 @@
+
+deepseek: 43200 answers, 400 worlds, reasoning tokens 0, input tokens 12809400, cached 5970726
+  Strict order      1 facts   94.8  [93, 96]  age 96  height 95  arrival 93   picks first-named 52%
+  Strict order      2 facts   81.5  [79, 84]  age 83  height 82  arrival 79   picks first-named 56%
+  Strict order      3 facts   62.8  [60, 66]  age 65  height 64  arrival 60   picks first-named 65%
+  Strict order      4 facts   52.3  [49, 55]  age 54  height 52  arrival 51   picks first-named 70%
+  Strict order      5 facts   50.8  [48, 54]  age 52  height 50  arrival 50   picks first-named 71%
+  Strict order      7 facts   48.9  [46, 52]  age 50  height 49  arrival 48   picks first-named 71%
+  Equivalence       1 facts   99.4  [99, 100]  class 100  team 99  bus 99   picks first-named 50%
+  Equivalence       2 facts   90.1  [88, 92]  class 92  team 88  bus 90   picks first-named 56%
+  Equivalence       3 facts   67.7  [64, 71]  class 69  team 66  bus 68   picks first-named 63%
+  Equivalence       4 facts   55.2  [52, 59]  class 55  team 55  bus 56   picks first-named 65%
+  Equivalence       5 facts   49.8  [46, 53]  class 49  team 50  bus 51   picks first-named 65%
+  Equivalence       7 facts   50.9  [47, 54]  class 51  team 50  bus 51   picks first-named 64%
+  Successor         1 facts   83.9  [82, 86]  race 88  floors 78  birthdays 86   picks first-named 61%
+  Successor         2 facts   75.5  [72, 78]  race 76  floors 73  birthdays 77   picks first-named 54%
+  Successor         3 facts   50.6  [47, 54]  race 50  floors 53  birthdays 49   picks first-named 57%
+  Successor         4 facts   48.3  [45, 52]  race 50  floors 49  birthdays 45   picks first-named 55%
+  Successor         5 facts   52.5  [49, 56]  race 54  floors 51  birthdays 52   picks first-named 58%
+  Successor         7 facts   47.0  [44, 51]  race 45  floors 46  birthdays 50   picks first-named 53%
+  Strict order minus Equivalence: 1 facts -5 [-6, -3], 2 facts -9 [-12, -5], 3 facts -5 [-9, -1], 4 facts -3 [-7, 2], 5 facts +1 [-4, 6], 7 facts -2 [-7, 3]
+  Strict order minus Successor: 1 facts +11 [8, 14], 2 facts +6 [2, 10], 3 facts +12 [8, 17], 4 facts +4 [-0, 8], 5 facts -2 [-6, 3], 7 facts +2 [-3, 7]
+  Equivalence minus Successor: 1 facts +16 [13, 18], 2 facts +15 [11, 18], 3 facts +17 [12, 22], 4 facts +7 [2, 12], 5 facts -3 [-8, 2], 7 facts +4 [-1, 9]
+  average gap in points at (1, 2, 3, 4, 5, 7) facts: between constraints [np.float64(10.3), np.float64(9.7), np.float64(11.4), np.float64(4.6), np.float64(1.8), np.float64(2.6)] | between wordings of one constraint [np.float64(2.9), np.float64(2.6), np.float64(2.5), np.float64(1.9), np.float64(1.6), np.float64(1.7)]
+
+kimi: 21600 answers, 200 worlds, reasoning tokens 0, input tokens 6775176, cached 0
+  Strict order      1 facts   93.8  [92, 96]  age 92  height 90  arrival 99   picks first-named 54%
+  Strict order      2 facts   79.9  [76, 84]  age 78  height 76  arrival 85   picks first-named 52%
+  Strict order      3 facts   65.9  [61, 70]  age 65  height 66  arrival 67   picks first-named 48%
+  Strict order      4 facts   54.0  [49, 59]  age 54  height 56  arrival 52   picks first-named 46%
+  Strict order      5 facts   55.1  [50, 60]  age 55  height 58  arrival 52   picks first-named 45%
+  Strict order      7 facts   55.6  [51, 60]  age 57  height 57  arrival 53   picks first-named 46%
+  Equivalence       1 facts   99.8  [100, 100]  class 100  team 100  bus 100   picks first-named 50%
+  Equivalence       2 facts   98.9  [98, 100]  class 100  team 99  bus 98   picks first-named 51%
+  Equivalence       3 facts   89.2  [86, 92]  class 92  team 90  bus 85   picks first-named 58%
+  Equivalence       4 facts   74.6  [70, 79]  class 77  team 76  bus 70   picks first-named 64%
+  Equivalence       5 facts   60.4  [56, 65]  class 63  team 63  bus 55   picks first-named 66%
+  Equivalence       7 facts   51.8  [47, 57]  class 52  team 54  bus 50   picks first-named 63%
+  Successor         1 facts   96.1  [94, 98]  race 96  floors 94  birthdays 98   picks first-named 54%
+  Successor         2 facts   77.0  [73, 81]  race 74  floors 76  birthdays 80   picks first-named 57%
+  Successor         3 facts   56.2  [52, 61]  race 54  floors 58  birthdays 57   picks first-named 60%
+  Successor         4 facts   46.7  [42, 51]  race 47  floors 47  birthdays 46   picks first-named 65%
+  Successor         5 facts   47.8  [43, 52]  race 50  floors 47  birthdays 46   picks first-named 64%
+  Successor         7 facts   50.3  [46, 55]  race 50  floors 50  birthdays 51   picks first-named 66%
+  Strict order minus Equivalence: 1 facts -6 [-8, -4], 2 facts -19 [-23, -15], 3 facts -23 [-28, -18], 4 facts -21 [-27, -15], 5 facts -5 [-12, 2], 7 facts +4 [-3, 11]
+  Strict order minus Successor: 1 facts -2 [-5, 0], 2 facts +3 [-2, 8], 3 facts +10 [2, 17], 4 facts +7 [1, 14], 5 facts +7 [1, 14], 7 facts +5 [-1, 12]
+  Equivalence minus Successor: 1 facts +4 [2, 5], 2 facts +22 [18, 26], 3 facts +33 [27, 39], 4 facts +28 [22, 34], 5 facts +13 [6, 19], 7 facts +2 [-6, 9]
+  average gap in points at (1, 2, 3, 4, 5, 7) facts: between constraints [np.float64(4.1), np.float64(14.6), np.float64(21.9), np.float64(18.6), np.float64(8.4), np.float64(3.5)] | between wordings of one constraint [np.float64(3.0), np.float64(3.6), np.float64(2.7), np.float64(2.6), np.float64(3.8), np.float64(2.0)]
+
+hy4: 43200 answers, 400 worlds, reasoning tokens 0, input tokens 13984698, cached 3557173
+  Strict order      1 facts   89.5  [87, 92]  age 87  height 85  arrival 96   picks first-named 54%
+  Strict order      2 facts   73.3  [70, 76]  age 69  height 68  arrival 82   picks first-named 53%
+  Strict order      3 facts   61.7  [58, 65]  age 61  height 58  arrival 66   picks first-named 54%
+  Strict order      4 facts   53.1  [50, 57]  age 54  height 53  arrival 52   picks first-named 56%
+  Strict order      5 facts   52.1  [49, 56]  age 52  height 53  arrival 51   picks first-named 58%
+  Strict order      7 facts   49.5  [46, 53]  age 50  height 50  arrival 48   picks first-named 57%
+  Equivalence       1 facts   99.8  [100, 100]  class 100  team 100  bus 100   picks first-named 50%
+  Equivalence       2 facts   93.3  [92, 95]  class 94  team 93  bus 93   picks first-named 56%
+  Equivalence       3 facts   69.6  [67, 72]  class 70  team 68  bus 72   picks first-named 71%
+  Equivalence       4 facts   52.6  [50, 56]  class 53  team 52  bus 53   picks first-named 76%
+  Equivalence       5 facts   50.5  [48, 54]  class 51  team 51  bus 50   picks first-named 76%
+  Equivalence       7 facts   50.5  [47, 53]  class 51  team 50  bus 51   picks first-named 78%
+  Successor         1 facts   86.8  [85, 89]  race 92  floors 82  birthdays 86   picks first-named 60%
+  Successor         2 facts   66.2  [63, 69]  race 70  floors 63  birthdays 65   picks first-named 66%
+  Successor         3 facts   51.8  [48, 55]  race 53  floors 50  birthdays 52   picks first-named 66%
+  Successor         4 facts   46.0  [42, 49]  race 47  floors 45  birthdays 46   picks first-named 64%
+  Successor         5 facts   48.0  [44, 51]  race 48  floors 48  birthdays 48   picks first-named 63%
+  Successor         7 facts   49.7  [46, 53]  race 48  floors 51  birthdays 50   picks first-named 62%
+  Strict order minus Equivalence: 1 facts -10 [-12, -8], 2 facts -20 [-23, -17], 3 facts -8 [-12, -4], 4 facts +0 [-4, 5], 5 facts +2 [-3, 6], 7 facts -1 [-6, 4]
+  Strict order minus Successor: 1 facts +3 [-0, 6], 2 facts +7 [3, 11], 3 facts +10 [5, 15], 4 facts +7 [2, 12], 5 facts +4 [-1, 9], 7 facts -0 [-5, 5]
+  Equivalence minus Successor: 1 facts +13 [11, 15], 2 facts +27 [24, 30], 3 facts +18 [13, 22], 4 facts +7 [2, 11], 5 facts +3 [-2, 7], 7 facts +1 [-4, 5]
+  average gap in points at (1, 2, 3, 4, 5, 7) facts: between constraints [np.float64(8.7), np.float64(18.0), np.float64(11.9), np.float64(4.7), np.float64(2.8), np.float64(0.7)] | between wordings of one constraint [np.float64(4.6), np.float64(5.0), np.float64(3.1), np.float64(0.9), np.float64(0.8), np.float64(1.3)]

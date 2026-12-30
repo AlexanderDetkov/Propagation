@@ -1,0 +1,66 @@
+% Compile with XeLaTeX or Tectonic.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.93in,top=.8in,bottom=.78in]{geometry}
+\usepackage{mathpazo}
+\usepackage[no-math]{fontspec}
+\IfFontExistsTF{Palatino}{\setmainfont{Palatino}}{\setmainfont{TeX Gyre Pagella}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{ink}{HTML}{162A38}
+\definecolor{accent}{HTML}{006A60}
+\definecolor{muted}{HTML}{455B68}
+\definecolor{line}{HTML}{A1BDB9}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\small\color{accent}#1}}
+\newcommand{\heading}[2]{\par\vspace{8pt}{\fontsize{15}{18}\selectfont\bfseries\color{accent}#1\quad #2}\par\nobreak}
+\newcommand{\hairline}{\par\vspace{5pt}{\color{line}\hrule height .65pt}\vspace{3pt}}
+\newcommand{\cl}{\operatorname{Cl}_{\mathcal C}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{empty}
+\begin{document}
+\color{ink}\fontsize{11.5}{14.6}\selectfont
+\tagline{RESEARCH PROGRAM}\hfill{\sffamily\small\color{muted}Structure, learning and inference}
+\hairline
+{\fontsize{24}{28}\selectfont\bfseries Knowledge propagation in neural networks\par}
+{\fontsize{13}{16}\selectfont How far can a model follow the consequences of facts it knows?\par}
+
+\heading{1}{Which constraints can models use, and how far?}
+Let \(K\) be the observed facts. Under constraints \(\mathcal C\), the closure \(\cl(K)\) contains every atomic fact true in all worlds consistent with \(K\). Fix the vocabulary of atomic facts. In each round, derive everything implied by at most \(k\) available facts.
+\[
+\color{accent}
+ K_0=K,\qquad K_{t+1}=\bigcup_{\substack{S\subseteq K_t\\ |S|\le k}}\cl(S),
+ \qquad d_k(f)=\min\{t:f\in K_t\}.
+\]
+\textbf{Support} counts the fewest observations that imply \(f\). \textbf{Width} is the smallest \(k\) that lets us reach it. \textbf{Depth} \(d_k\) counts rounds at fixed \(k\). Report unreachable targets separately.
+
+Start with transitive orders, commuting actions and round-robin tournaments. In one five-player tournament, three sets of five essential clues force the same match result at depths \(2\), \(3\) and \(\infty\) for \(k=3\). This lets us vary the proof while keeping the question fixed.
+
+\heading{2}{Does it matter how the model learns the facts?}
+Use generated worlds to control exactly which facts the model sees. Cross four ways of acquiring the same observations with three ways of answering the same questions.
+\par\vspace{1pt}
+{\fontsize{10.5}{13}\selectfont
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\hline
+\tagline{How the model receives \(K\)} & \tagline{Direct} & \tagline{Iterated facts} & \tagline{Free reasoning}\\
+\hline
+Pretraining on a corpus containing \(K\) & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)}\\
+Fine-tuning on \(K\) after pretraining & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)}\\
+Prompt baking from a teacher given \(K\) & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)}\\
+In-context presentation of \(K\) & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)} & {\color{accent}\(\bullet\)}\\
+\hline
+\end{tabular*}\par}
+Exclude test conclusions from all training data, including teacher outputs used for baking. Test premise recall separately and compare methods at matched recall.
+
+For a natural test, ask whether two historical figures were alive at the same time. Verify date recall first. Prior exposure to the comparison remains uncertain.
+
+\heading{3}{Can repeated inference explain the gains from reasoning?}
+Give the model the query. At each step, request one useful atomic fact. Carry only these facts forward alongside the original input. Exclude the answer itself. After \(t\) steps, ask for a direct answer. Compare with free reasoning at matched inference cost, counting all calls and tokens.
+
+Correct errors after each step to measure their downstream cost. If a gap remains, allow new intermediate concepts, such as the total wins of a group of players, and test again.
+\hairline
+\textbf{Primary measure.} Plot held-out accuracy against proof depth for each constraint and condition. Balance answer labels, match support where possible and compare which individual questions the methods solve. Similar curves alone cannot establish a shared mechanism.
+\end{document}

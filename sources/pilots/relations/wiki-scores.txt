@@ -1,0 +1,12 @@
+
+Teachers and students: always right on 446 of 998 single links
+  every link known  wrong option unrelated 2 facts  93 [88,97] (70) | 3 facts  90 [83,95] (43) | 4 facts  88 [77,96] (24) | 5 facts  83 [70,94] (27)
+  every link known  wrong option close     2 facts  71 [62,79] (56) | 3 facts  70 [60,80] (40) | 4 facts  70 [59,82] (22) | 5 facts  63 [52,75] (26)
+  all chains        wrong option unrelated 2 facts  86 [83,89] (259) | 3 facts  81 [78,85] (260) | 4 facts  78 [75,82] (329) | 5 facts  77 [73,80] (329)
+  all chains        wrong option close     2 facts  60 [55,65] (239) | 3 facts  57 [52,61] (245) | 4 facts  55 [51,60] (313) | 5 facts  53 [49,57] (320)
+
+Rivers: always right on 548 of 737 single links
+  every link known  wrong option unrelated 2 facts  96 [93,98] (172) | 3 facts  94 [90,97] (136) | 4 facts  91 [83,97] (50)
+  every link known  wrong option close     2 facts  82 [74,89] (88) | 3 facts  67 [57,76] (80) | 4 facts  65 [48,79] (24)
+  all chains        wrong option unrelated 2 facts  94 [92,96] (260) | 3 facts  91 [88,94] (260) | 4 facts  91 [86,95] (102) | 5 facts  85 [65,100] (13)
+  all chains        wrong option close     2 facts  79 [73,85] (141) | 3 facts  64 [58,71] (154) | 4 facts  57 [46,68] (56)

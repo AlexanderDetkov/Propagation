@@ -1,0 +1,20 @@
+PASS: 120 matched triples, 360 problems each with a unique answer, all 4 facts necessary.
+No proper subset implies a new exact pairwise gap. Counter({'sum+difference': 180, 'difference+difference': 120, 'sum+sum': 60})
+PASS 3734 scored completions; 279196 input tokens; 14668 output tokens
+direct 47 13.1 10.0 16.4 0
+rule 47 13.1 10.0 16.1 0
+steps 105 29.2 24.4 33.9 4
+full 11 3.1 1.4 5.0 0
+split 262 72.8 67.5 77.8 51
+matched 222 61.7 55.8 67.2 36
+oracle 354 98.3 96.9 99.4 114
+full correct sets 68 both correct 8 1 common 94 common correct 10
+split correct sets 604 both correct 252 1 common 278 common correct 266
+matched correct sets 538 both correct 206 1 common 240 common correct 225
+Five-number output, both sets correct: 13 in either order: 13 both plus final: 12
+direct VS rule correctness: Counter({(0, 0): 290, (1, 1): 24, (0, 1): 23, (1, 0): 23})
+Subquestion gain when routing: {'accuracy_pct': 65.27777777777779, 'lower_pct': 61.25000000000001, 'upper_pct': 69.16666666666667}
+Pipeline gain when routing: {'accuracy_pct': 58.6111111111111, 'lower_pct': 52.77777777777778, 'upper_pct': 64.16666666666667}
+Direct answer consistent with n of the two branches: Counter({0: 270, 2: 47, 1: 43})
+Full context set accuracy diagnostic: Counter({'no input pair': 542, 'cross': 103, 'correct': 68, 'other branch': 7})
+FIRST TRIPLE [(17, 1, 1, 8, '', 17, 17), (4, 3, 3, 4, '', 4, 4), (3, 3, 3, 3, '', '', 3)]

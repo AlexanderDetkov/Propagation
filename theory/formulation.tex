@@ -1,0 +1,146 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in,top=.97in,bottom=.98in,headheight=16pt,headsep=16pt,footskip=33pt]{geometry}
+\usepackage{mathpazo}
+\usepackage[no-math]{fontspec}
+\IfFontExistsTF{Palatino}{\setmainfont{Palatino}}{\setmainfont{TeX Gyre Pagella}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{182835}
+\definecolor{accent}{HTML}{00675F}
+\definecolor{muted}{HTML}{486271}
+\definecolor{line}{HTML}{A4BDBA}
+\newcommand{\F}{\mathcal F}
+\newcommand{\W}{\mathcal W}
+\newcommand{\cl}{\operatorname{Cl}}
+\newcommand{\smallhead}[1]{{\sffamily\bfseries\small\color{accent}#1}}
+\newcommand{\heading}[1]{\par\vspace{7pt}{\large\bfseries\color{accent}#1}\par\nobreak}
+\newcommand{\titleline}[1]{{\fontsize{23}{27}\selectfont\bfseries #1\par}\nobreak\vspace{2pt}}
+\newcommand{\hairline}{\par\vspace{3pt}{\color{line}\hrule height .6pt}\vspace{6pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\smallhead{KNOWLEDGE PROPAGATION}}
+\fancyhead[R]{\sffamily\small\color{muted}\leftmark}
+\fancyfoot[L]{\sffamily\small\color{muted}Semantic entailment and proof depth}
+\fancyfoot[R]{\sffamily\small\color{muted}\thepage\ / 2}
+\renewcommand{\headrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\begin{document}
+\color{ink}\fontsize{11.5}{14.7}\selectfont
+\markboth{Formulation}{Formulation}
+\titleline{From observations to consequences}
+How much of what follows from its observations can a model recover? We first specify
+which facts the observations determine. We then ask how many rounds of inference
+suffice when each step can combine at most \(k\) facts.
+
+\heading{1.\quad Semantic entailment}
+Let \(\W\) be the worlds satisfying the background constraints, \(\F\) a fixed finite
+vocabulary of atomic facts, and \(K\subseteq\F\) a consistent set of observations.
+Each fact is a proposition about a world. For any \(S\subseteq\F\), define
+\[
+  \W(S)=\{w\in\W : w\models S\},\qquad
+  \cl(S)=\{f\in\F : \forall w\in\W(S),\ w\models f\}.
+\]
+A fact is \emph{entailed} if it holds in every compatible world. Our targets are the
+unobserved consequences \(f\in\cl(K)\setminus(K\cup\cl(\varnothing))\). This excludes
+facts already guaranteed by the background constraints alone.
+
+\heading{2.\quad Propagation under bounded integration}
+Fix an integer \(k\geq 1\). In each round, admit \emph{every} valid inference from at
+most \(k\) available facts. Apply these inferences in parallel, using new conclusions
+only in the next round. 
+\[
+  \color{accent}
+  K_0=K,\qquad K_{t+1}=\Phi_k(K_t)
+  =\bigcup_{\substack{S\subseteq K_t\\ |S|\leq k}}\cl(S).
+\]
+This produces \(K_0\subseteq K_1\subseteq\cdots\subseteq\cl(K)\). A conclusion can
+serve as a premise because both belong to the same vocabulary. The sequence may
+stabilize before reaching the full semantic closure.
+
+\heading{3.\quad Three measures of a consequence}
+\begingroup
+\renewcommand{\arraystretch}{1.42}
+\begin{tabular}{@{}l@{\hspace{.14\linewidth}}l@{}}
+\smallhead{Minimum support} & \(s(f)=\min\{|S|:S\subseteq K,\ f\in\cl(S)\}\)\\
+\smallhead{Propagation depth} & \(d_k(f)=\min\{t:f\in K_t\}\)\\
+\smallhead{Integration width} & \(w(f)=\min\{k\geq1:d_k(f)<\infty\}\)
+\end{tabular}
+\endgroup
+
+Support counts the fewest original observations that suffice. Depth counts the
+fewest rounds at a given width, with \(\min\varnothing=\infty\). Width measures the
+smallest number of premises per step that permits a derivation of any finite depth.
+\hairline
+\textbf{Bound.} For \(k\geq2\), a depth-\(t\) derivation has at most \(k^t\) observation
+leaves when expanded as a tree. Those observations entail its conclusion. Hence
+\[
+    d_k(f)\ \geq\ \lceil\log_k s(f)\rceil .
+\]
+For an unobserved target, \(d_k(f)=1\) exactly when \(s(f)\leq k\). Deeper
+proofs require some intermediate fact to summarize several observations.
+\newpage
+\markboth{Example and measurement}{Example and measurement}
+\titleline{One conclusion, three proof depths}
+Consider nine events in an unknown strict total order. We observe only the eight
+adjacent comparisons below. Does \(x_0\) precede \(x_8\)?
+\[
+  x_0 < x_1 < x_2 < x_3 < x_4 < x_5 < x_6 < x_7 < x_8 .
+\]
+Yes. Removing any one comparison splits the chain into two blocks that could be
+placed in either order. All eight observations are necessary, so \(s=8\).
+
+\heading{What can an intermediate fact express?}
+Keep the worlds, observations and target fixed. Every vocabulary includes the eight
+observations and the target. Vary only the additional comparisons that a proof can use.
+
+\begingroup
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ccc@{}}
+\hline
+\smallhead{Additional comparisons} & \smallhead{Support} & \smallhead{Width} & \smallhead{Depth at \(k=2\)}\\
+\hline
+All pairwise comparisons & 8 & 2 & 3\\
+Only comparisons \(x_0<x_j\) & 8 & 2 & 7\\
+None & 8 & 8 & \(\infty\)\\
+\hline
+\end{tabular*}
+\endgroup
+
+\textbf{All comparisons.} Each round can double the span of a comparison by
+joining two shorter ones. A shortest proof of \(x_0<x_8\) proceeds as follows.
+\[
+\begin{array}{r@{\qquad}l}
+\text{Round 1} & x_0<x_2,\quad x_2<x_4,\quad x_4<x_6,\quad x_6<x_8\\
+\text{Round 2} & x_0<x_4,\quad x_4<x_8\\
+\text{Round 3} & \color{accent}x_0<x_8
+\end{array}
+\]
+The support bound gives \(\lceil\log_2 8\rceil=3\), so no binary proof is faster.
+
+\textbf{Prefixes from \(x_0\).} Each round can extend a prefix by only one observed edge.
+Starting from \(x_0<x_1\), reaching \(x_0<x_8\) takes seven rounds.
+
+\textbf{No additional comparisons.} There is no intermediate conclusion to reuse.
+The first new fact must be the target itself, which requires all eight observations at once.
+
+\heading{Measuring a model}
+For a fixed vocabulary and width, group held-out facts by their minimum depth.
+Use the same atomic query format at every depth and measure
+\[
+  A_k(t)=\Pr\!\left(\text{model answers correctly}\mid d_k(f)=t\right).
+\]
+Check recall of the premises separately. For binary queries, include both positive and
+negative facts in the vocabulary and balance the answer labels within each depth.
+Report unreachable targets separately.
+\hairline
+\textbf{Interpretation.} Any sound proof system using the same facts and at most
+\(k\) premises per step needs at least \(d_k\) rounds. One step can itself be expensive. Depth describes the
+proof relative to the vocabulary, leaving the model free to use another representation.
+\end{document}
+

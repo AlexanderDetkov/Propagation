@@ -1,0 +1,9 @@
+# Strict order across five wordings
+
+Fifty random worlds per semantic setting, with the same names, graph, wording directions, fact order, queried pairs, and answer labels reused across settings. Two disjoint nine-link paths yield 18 shuffled statements about 20 people. One path contains a reversed central edge. We only ask about the intact path and always use interior names. Every tested question is determined. Neither endpoint of the whole path is queried. The proof depths for 1, 2, 3, 5 and 7 facts are 0, 1, 2, 3 and 3 under binary transitivity. At one fact the direction may be rephrased.
+
+Each pair appears in two independent calls with the names swapped, one with answer Y and one with answer N. The comparison word is held fixed within each pair. Half the worlds use older, before and taller, and half use younger, after and shorter. The five settings are age, birth order, arrival, joining a company and height. Hiring in the data labels company joining order. Context is fixed within a world and setting. Only the question changes. All inputs have the exact prompt sent to the model. Each setting and length has 100 responses from 50 worlds, so the results are paired and descriptive. Prompt wording and token count can change with the setting.
+
+The direct evaluation used Fireworks DeepSeek V4.1 Flash, temperature 0, reasoning disabled and output constrained to Y or N. Only the direct, answerable questions are included. The earlier certainty prompts are separate. This is a pilot for these exact templates. Similar accuracies alone cannot establish shared reasoning.
+
+Run python3 results.py offline to regenerate the summary and trial CSV. make.py regenerates the prompts. run.py is optional for a new live run. It uses the FIREWORKS_API_KEY environment variable and may incur charges. The default resumes the included responses. Use a fresh --out path for new calls. No API access is needed to read or score the included results.

@@ -1,0 +1,37 @@
+Only chains where DeepSeek gets every single link right, whatever the wrong option.  [95% interval], (n pairs)
+
+Teachers and students: knows 30 of 65 links
+   wrong option unrelated 2 facts  84 [74,94] (12) | 3 facts  71 [46,92] (4)
+   wrong option close     2 facts 100 [100,100] (4) | 3 facts  67 [0,100] (3)
+
+Rivers: knows 161 of 193 links
+   wrong option unrelated 2 facts  98 [96,99] (75) | 3 facts  91 [85,96] (14) | 4+ facts  75 [75,75] (1)
+   wrong option close     2 facts  97 [94,99] (67) | 3 facts 100 [100,100] (14) | 4+ facts 100 [100,100] (1)
+
+Company owners: knows 111 of 118 links
+   wrong option unrelated 2 facts  99 [97,100] (36)
+   wrong option close     2 facts 100 [100,100] (31)
+
+TV spin-offs: knows 49 of 63 links
+   wrong option unrelated 2 facts  98 [96,100] (14)
+   wrong option close     2 facts 100 [100,100] (1)
+
+Software: knows 63 of 81 links
+   wrong option unrelated 2 facts  97 [94,99] (24) | 3 facts  98 [95,100] (8) | 4+ facts  75 [50,100] (3)
+   wrong option close     2 facts  85 [65,100] (10) | 3 facts  94 [88,100] (2) | 4+ facts  50 [50,50] (1)
+
+Languages: knows 61 of 66 links
+   wrong option unrelated 2 facts 100 [100,100] (48) | 3 facts 100 [100,100] (27) | 4+ facts  99 [97,100] (11)
+   wrong option close     2 facts  97 [92,100] (42) | 3 facts  98 [96,100] (25) | 4+ facts 100 [100,100] (10)
+
+Places: knows 101 of 101 links
+   wrong option unrelated 2 facts 100 [100,100] (70) | 3 facts 100 [99,100] (36) | 4+ facts 100 [100,100] (3)
+   wrong option close     2 facts 100 [99,100] (61) | 3 facts 100 [100,100] (33) | 4+ facts 100 [100,100] (3)
+
+Kinds of things: knows 76 of 78 links
+   wrong option unrelated 2 facts 100 [100,100] (58) | 3 facts  99 [98,100] (30) | 4+ facts 100 [100,100] (3)
+   wrong option close     2 facts 100 [99,100] (58) | 3 facts  98 [95,100] (30) | 4+ facts 100 [100,100] (3)
+
+Religions: knows 42 of 53 links
+   wrong option unrelated 2 facts  98 [96,100] (25) | 3 facts  96 [92,100] (10) | 4+ facts 100 [100,100] (1)
+   wrong option close     2 facts  93 [87,97] (22) | 3 facts  82 [71,92] (9) | 4+ facts  67 [67,67] (1)

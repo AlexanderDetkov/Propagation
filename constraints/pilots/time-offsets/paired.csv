@@ -1,0 +1,13 @@
+depth,task,n,both_correct,both_wrong,both_yes,both_no
+1,order,64,40,0,23,1
+1,signed,64,0,0,0,64
+1,bound,64,0,0,0,64
+2,order,128,60,0,48,20
+2,signed,128,0,0,0,128
+2,bound,128,0,0,0,128
+3,order,128,40,6,50,32
+3,signed,128,0,0,0,128
+3,bound,128,0,0,0,128
+4,order,64,24,1,30,9
+4,signed,64,0,0,0,64
+4,bound,64,0,0,0,64

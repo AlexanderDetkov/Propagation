@@ -1,0 +1,28 @@
+model,task,source,answers,distinct_prompts,accuracy
+deepseek,Strict order,Memory,2160,932,95.92592592592592
+deepseek,Strict order,Both,2160,2160,94.35185185185185
+deepseek,Strict order,Context,2160,2160,65.04629629629629
+deepseek,Equivalence,Memory,2160,2152,97.63888888888889
+deepseek,Equivalence,Both,2160,2160,99.02777777777777
+deepseek,Equivalence,Context,2160,2160,67.12962962962963
+deepseek,Successor,Memory,2160,1275,64.49074074074075
+deepseek,Successor,Both,2160,2160,66.75925925925925
+deepseek,Successor,Context,2160,2160,59.398148148148145
+kimi,Strict order,Memory,1080,670,95.92592592592592
+kimi,Strict order,Both,1080,1080,96.01851851851852
+kimi,Strict order,Context,1080,1080,74.81481481481481
+kimi,Equivalence,Memory,1080,1079,99.81481481481481
+kimi,Equivalence,Both,1080,1080,100.0
+kimi,Equivalence,Context,1080,1080,85.37037037037037
+kimi,Successor,Memory,1080,815,81.57407407407408
+kimi,Successor,Both,1080,1080,78.88888888888889
+kimi,Successor,Context,1080,1080,68.14814814814815
+hy4,Strict order,Memory,2160,932,99.30555555555556
+hy4,Strict order,Both,2160,2160,96.43518518518519
+hy4,Strict order,Context,2160,2160,65.78703703703704
+hy4,Equivalence,Memory,2160,2152,98.47222222222223
+hy4,Equivalence,Both,2160,2160,99.25925925925925
+hy4,Equivalence,Context,2160,2160,72.22222222222223
+hy4,Successor,Memory,2160,1275,61.620370370370374
+hy4,Successor,Both,2160,2160,65.27777777777777
+hy4,Successor,Context,2160,2160,60.833333333333336

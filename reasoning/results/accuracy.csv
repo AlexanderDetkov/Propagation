@@ -1,0 +1,29 @@
+method,k,binary_depth,answers,correct,accuracy
+Direct,1,0,32,32,100.0
+Iterated timeline,1,0,32,32,100.0
+Timeline + positions,1,0,32,30,93.75
+High reasoning,1,0,32,32,100.0
+Direct,2,1,32,25,78.125
+Iterated timeline,2,1,32,26,81.25
+Timeline + positions,2,1,32,30,93.75
+High reasoning,2,1,32,32,100.0
+Direct,4,2,32,19,59.375
+Iterated timeline,4,2,32,23,71.875
+Timeline + positions,4,2,32,29,90.625
+High reasoning,4,2,32,30,93.75
+Direct,8,3,32,15,46.875
+Iterated timeline,8,3,32,20,62.5
+Timeline + positions,8,3,32,30,93.75
+High reasoning,8,3,32,31,96.875
+Direct,16,4,32,15,46.875
+Iterated timeline,16,4,32,19,59.375
+Timeline + positions,16,4,32,30,93.75
+High reasoning,16,4,32,30,93.75
+Direct,32,5,32,13,40.625
+Iterated timeline,32,5,32,23,71.875
+Timeline + positions,32,5,32,29,90.625
+High reasoning,32,5,32,32,100.0
+Direct,48,6,32,19,59.375
+Iterated timeline,48,6,32,29,90.625
+Timeline + positions,48,6,32,29,90.625
+High reasoning,48,6,32,32,100.0

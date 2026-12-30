@@ -1,0 +1,45 @@
+accuracy by equations (1, 2, 3, 4, 5, 7, 15)
+  no reasoning, shuffled           examples none 99% [97%,100%]  76% [71%,81%]  27% [22%,31%]  13% [10%,17%]  11% [8%,14%]  4% [2%,7%]  5% [2%,8%]
+  no reasoning, shuffled           examples 8    100% [100%,100%]  94% [91%,97%]  65% [60%,69%]  23% [19%,27%]  16% [13%,19%]  5% [3%,8%]  4% [2%,7%]
+  no reasoning, solving order      examples none 100% [100%,100%]  91% [87%,95%]  50% [45%,55%]  24% [20%,28%]  15% [12%,18%]  11% [7%,14%]  7% [4%,11%]
+  no reasoning, solving order      examples 8    100% [100%,100%]  99% [98%,100%]  92% [89%,95%]  56% [51%,60%]  30% [27%,34%]  9% [6%,13%]  5% [2%,7%]
+  no reasoning, reverse order      examples none 100% [100%,100%]  72% [66%,78%]  23% [19%,28%]  7% [5%,10%]  6% [4%,8%]  4% [2%,6%]  6% [3%,11%]
+  no reasoning, reverse order      examples 8    100% [100%,100%]  98% [97%,100%]  63% [58%,68%]  24% [19%,28%]  11% [9%,14%]  3% [1%,5%]  7% [3%,11%]
+  one value per call, model picks  examples none 100% [100%,100%]  62% [48%,75%]  47% [38%,56%]  38% [28%,48%]  24% [17%,31%]  9% [5%,14%]  7% [2%,12%]
+  one value per call, model picks  examples 8    100% [100%,100%]  100% [100%,100%]  100% [100%,100%]  100% [100%,100%]  97% [93%,99%]  70% [64%,76%]  8% [5%,12%]
+  one value per call, step picked  examples none 100% [100%,100%]  54% [42%,69%]  58% [48%,69%]  58% [49%,69%]  62% [53%,71%]  49% [43%,56%]  25% [21%,30%]
+  one value per call, step picked  examples 8    100% [100%,100%]  100% [100%,100%]  100% [100%,100%]  100% [100%,100%]  100% [100%,100%]  97% [95%,99%]  70% [64%,76%]
+
+tree minus line, sizes 3 4 5 7 15; then log-odds per equation / per depth (sizes 3-5)
+  direct     5% [-2%,12%]  -5% [-11%,0%]  0% [-5%,5%]  -2% [-8%,4%]  6% [2%,11%] per equation -0.53 [-0.81,-0.29] per depth -0.04 [-0.24,+0.15]
+             depth 3 with 3,4,5 equations 25% 11% 11% | 5 equations at depth 3,4,5 11% 12% 11%
+  sorted0    1% [-6%,9%]  0% [-7%,7%]  0% [-5%,6%]  6% [-2%,15%]  -2% [-7%,3%] per equation -0.84 [-1.05,-0.67] per depth -0.06 [-0.21,+0.07]
+             depth 3 with 3,4,5 equations 49% 24% 14% | 5 equations at depth 3,4,5 14% 16% 14%
+  reversed0  0% [-6%,7%]  1% [-3%,5%]  0% [-3%,3%]  -2% [-7%,2%]  0% [-6%,6%] per equation -0.75 [-1.04,-0.49] per depth -0.10 [-0.31,+0.13]
+             depth 3 with 3,4,5 equations 23% 8% 5% | 5 equations at depth 3,4,5 5% 8% 5%
+  iterate    7 equations tree minus line 10% [0%,23%]  5: 10% [-2%,25%]  3: 15% [-4%,33%]
+  guided0    7 equations tree minus line 38% [21%,54%]  5: 19% [2%,35%]  3: 4% [-12%,23%]
+
+long lists without examples
+  list of 15 lines: r=1: 99% [97%,100%]  r=2: 39% [28%,49%]  r=3: 14% [9%,19%]  r=4: 7% [4%,11%]  r=5: 7% [3%,11%]
+  list of 31 lines: r=1: 100% [100%,100%]  r=2: 54% [45%,64%]  r=3: 14% [8%,19%]  r=4: 8% [4%,13%]  r=5: 9% [5%,14%]
+
+changed number, right way minus wrong way
+  size 3 height 2: d2: +0.36 [+0.26,+0.45]
+  size 3 height 3: d1: +0.20 [+0.03,+0.39]  d2: +0.25 [+0.07,+0.42]  d3: +0.25 [+0.10,+0.41]
+  size 5 height 3: d2: +0.07 [-0.04,+0.19]  d3: +0.16 [+0.08,+0.25]
+  size 5 height 5: d1: +0.15 [-0.01,+0.30]  d2: +0.07 [-0.09,+0.22]  d3: +0.06 [-0.08,+0.19]  d4: +0.04 [-0.11,+0.20]  d5: +0.12 [-0.02,+0.26]
+  size 7 height 3: d3: +0.03 [-0.03,+0.10]
+  size 7 height 7: d1: +0.18 [+0.07,+0.30]  d2: +0.14 [+0.01,+0.27]  d3: +0.08 [-0.02,+0.20]  d4: +0.14 [+0.02,+0.26]  d5: -0.08 [-0.21,+0.05]  d6: +0.09 [-0.04,+0.26]  d7: +0.08 [-0.03,+0.20]
+
+step level: choosing and calculating, up to the first mistake; what a miscalculated value was
+  iterate   2 eq: picks a solvable one 98%, calculates right 80.6% {'copied one input': 2, 'other': 14, 'value of another quantity': 2}
+  iterate   3 eq: picks a solvable one 89%, calculates right 83.5% {'other': 27, 'value of another quantity': 9, 'copied one input': 1, 'wrong sign': 1}
+  iterate   5 eq: picks a solvable one 61%, calculates right 92.4% {'value of another quantity': 7, 'other': 8, 'copied one input': 2}
+  iterate   7 eq: picks a solvable one 46%, calculates right 93.3% {'other': 7, 'value of another quantity': 7, 'copied one input': 1}
+  iterate  15 eq: picks a solvable one 17%, calculates right 100.0% {}
+  guided0   2 eq: picks a solvable one 100%, calculates right 76.8% {'other': 19, 'value of another quantity': 2, 'copied one input': 1}
+  guided0   3 eq: picks a solvable one 100%, calculates right 85.1% {'other': 26, 'value of another quantity': 9, 'copied one input': 4, 'wrong sign': 1}
+  guided0   5 eq: picks a solvable one 100%, calculates right 90.7% {'other': 31, 'value of another quantity': 16, 'copied one input': 6, 'wrong sign': 4}
+  guided0   7 eq: picks a solvable one 100%, calculates right 90.1% {'value of another quantity': 46, 'other': 61, 'wrong sign': 6, 'copied one input': 13}
+  guided0  15 eq: picks a solvable one 100%, calculates right 89.7% {'value of another quantity': 115, 'wrong sign': 12, 'other': 49, 'copied one input': 18}

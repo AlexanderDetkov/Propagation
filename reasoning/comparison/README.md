@@ -1,0 +1,18 @@
+# Reasoning and propagation
+
+Fireworks API, accounts/fireworks/models/deepseek-v4p1-flash-1214, temperature 0. All calls were stateless. The 32 shuffled chains each contain 64 uniquely named events and all 63 adjacent links. Each world contributes one question per depth, with 16 yes and 16 no across worlds per depth. The two queried events are never global endpoints. Binary transitivity gives depth ceil(log2(distance)). Distances are 1, 2, 4, 8, 16, 32 and 48. Depth and number of required premises covary.
+
+## Data and scoring
+
+- DeepSeek-reasoning.csv is paired by trial. The suffix after the hyphen is depth. Empty or invalid final answers count as misses. Four high and 14 guided outputs reached the respective limits. Accuracy uses the full denominator.
+- ../direct/responses.jsonl contains the original questions, gold answers, direct responses and usage. For high, match the t field to trial and reuse the exact direct prompt. Other JSONL files include their own prompts or per-call records. No hidden reasoning text is collected. The high condition and direct condition have the same user text. The API reported 450 and 424 input tokens respectively.
+- direct asks for Y or N with reasoning disabled and a six-token cap. high changes effort to high and allows 4,096 tokens total. guided requests the chronological list and answer together with reasoning disabled, capped at 384 tokens.
+- lists reconstructs each timeline once, independently of the seven questions, using eight calls with reasoning disabled. The first call requests eight IDs. Each subsequent call sees the shuffled facts plus the accumulated prefix and requests eight more. The script parses up to eight IDs per step without checking or correcting them. replay appends the resulting timeline to the original evidence before a direct answer. indexed adds ordinal labels in code. extract asks for both positions in a separate call using only the numbered list. compare (extracted in the CSV) appends these model-reported positions to the indexed prompt before a direct answer. No correct positions are supplied. The script provides the decomposition. Cost is not matched across conditions.
+- only presents the proposed timeline alone. oracle replaces incorrect timelines with the true order in the replay prompt and reuses replay results when the timeline is exact. single tests one-shot reconstruction without a question. external_readout is a diagnostic computed by comparing the positions in the eight-call list, with ? when an ID is absent or duplicated.
+- swaps.csv contains 32 paired depth-5 interventions. Two equally sized contiguous blocks centered on the queried events exchange places. Each keeps up to six neighbors on both sides. Only three or four boundary links change, the true direction flips and distance stays 32. Every comparison mentioning either queried event stays fixed. Compare both answers to their respective labels. All metrics are exploratory, with shared worlds and unequal budgets.
+
+## Reproduce
+
+From the project root run python3 reasoning/comparison/report.py to verify paired data and rebuild the CSV files in reasoning/comparison. Run python3 reasoning/comparison/fig.py with ReportLab and Arial to redraw reasoning/comparison/Fig.pdf. On platforms other than macOS, adjust the two font paths. Python 3.9+ is sufficient for scoring and API calls.
+
+For a fresh paid run, copy just the Python files to the same folder structure in an empty directory and set FIREWORKS_API_KEY in your environment. Run reasoning/direct/sweep.py, then reasoning/comparison/ask.py, replay.py, swap.py, control.py, guided.py, ranks.py and report.py in that order using Python. Logs are resumable. Individual results can vary with provider behavior.

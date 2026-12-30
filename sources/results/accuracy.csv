@@ -1,0 +1,163 @@
+model,constraint,source,k,answers,correct,accuracy
+deepseek,Strict order,Memory,1,360,348,96.66666666666667
+deepseek,Strict order,Memory,2,360,348,96.66666666666667
+deepseek,Strict order,Memory,3,360,351,97.5
+deepseek,Strict order,Memory,4,360,345,95.83333333333333
+deepseek,Strict order,Memory,5,360,344,95.55555555555556
+deepseek,Strict order,Memory,7,360,336,93.33333333333333
+deepseek,Strict order,Both,1,360,359,99.72222222222223
+deepseek,Strict order,Both,2,360,355,98.61111111111111
+deepseek,Strict order,Both,3,360,347,96.38888888888889
+deepseek,Strict order,Both,4,360,334,92.77777777777777
+deepseek,Strict order,Both,5,360,323,89.72222222222223
+deepseek,Strict order,Both,7,360,320,88.88888888888889
+deepseek,Strict order,Context,1,360,352,97.77777777777777
+deepseek,Strict order,Context,2,360,285,79.16666666666667
+deepseek,Strict order,Context,3,360,227,63.05555555555556
+deepseek,Strict order,Context,4,360,190,52.77777777777778
+deepseek,Strict order,Context,5,360,170,47.22222222222222
+deepseek,Strict order,Context,7,360,181,50.27777777777778
+deepseek,Equivalence,Memory,1,360,352,97.77777777777777
+deepseek,Equivalence,Memory,2,360,343,95.27777777777777
+deepseek,Equivalence,Memory,3,360,352,97.77777777777777
+deepseek,Equivalence,Memory,4,360,357,99.16666666666667
+deepseek,Equivalence,Memory,5,360,354,98.33333333333333
+deepseek,Equivalence,Memory,7,360,351,97.5
+deepseek,Equivalence,Both,1,360,360,100.0
+deepseek,Equivalence,Both,2,360,358,99.44444444444444
+deepseek,Equivalence,Both,3,360,359,99.72222222222223
+deepseek,Equivalence,Both,4,360,353,98.05555555555556
+deepseek,Equivalence,Both,5,360,356,98.88888888888889
+deepseek,Equivalence,Both,7,360,353,98.05555555555556
+deepseek,Equivalence,Context,1,360,357,99.16666666666667
+deepseek,Equivalence,Context,2,360,305,84.72222222222223
+deepseek,Equivalence,Context,3,360,235,65.27777777777777
+deepseek,Equivalence,Context,4,360,196,54.44444444444444
+deepseek,Equivalence,Context,5,360,176,48.888888888888886
+deepseek,Equivalence,Context,7,360,181,50.27777777777778
+deepseek,Successor,Memory,1,360,335,93.05555555555556
+deepseek,Successor,Memory,2,360,254,70.55555555555556
+deepseek,Successor,Memory,3,360,208,57.77777777777778
+deepseek,Successor,Memory,4,360,212,58.888888888888886
+deepseek,Successor,Memory,5,360,205,56.94444444444444
+deepseek,Successor,Memory,7,360,179,49.72222222222222
+deepseek,Successor,Both,1,360,357,99.16666666666667
+deepseek,Successor,Both,2,360,312,86.66666666666667
+deepseek,Successor,Both,3,360,221,61.388888888888886
+deepseek,Successor,Both,4,360,197,54.72222222222222
+deepseek,Successor,Both,5,360,178,49.44444444444444
+deepseek,Successor,Both,7,360,177,49.166666666666664
+deepseek,Successor,Context,1,360,338,93.88888888888889
+deepseek,Successor,Context,2,360,273,75.83333333333333
+deepseek,Successor,Context,3,360,177,49.166666666666664
+deepseek,Successor,Context,4,360,157,43.611111111111114
+deepseek,Successor,Context,5,360,176,48.888888888888886
+deepseek,Successor,Context,7,360,162,45.0
+kimi,Strict order,Memory,1,180,172,95.55555555555556
+kimi,Strict order,Memory,2,180,174,96.66666666666667
+kimi,Strict order,Memory,3,180,172,95.55555555555556
+kimi,Strict order,Memory,4,180,174,96.66666666666667
+kimi,Strict order,Memory,5,180,168,93.33333333333333
+kimi,Strict order,Memory,7,180,176,97.77777777777777
+kimi,Strict order,Both,1,180,180,100.0
+kimi,Strict order,Both,2,180,179,99.44444444444444
+kimi,Strict order,Both,3,180,178,98.88888888888889
+kimi,Strict order,Both,4,180,173,96.11111111111111
+kimi,Strict order,Both,5,180,166,92.22222222222223
+kimi,Strict order,Both,7,180,161,89.44444444444444
+kimi,Strict order,Context,1,180,178,98.88888888888889
+kimi,Strict order,Context,2,180,167,92.77777777777777
+kimi,Strict order,Context,3,180,146,81.11111111111111
+kimi,Strict order,Context,4,180,116,64.44444444444444
+kimi,Strict order,Context,5,180,101,56.111111111111114
+kimi,Strict order,Context,7,180,100,55.55555555555556
+kimi,Equivalence,Memory,1,180,180,100.0
+kimi,Equivalence,Memory,2,180,180,100.0
+kimi,Equivalence,Memory,3,180,179,99.44444444444444
+kimi,Equivalence,Memory,4,180,180,100.0
+kimi,Equivalence,Memory,5,180,180,100.0
+kimi,Equivalence,Memory,7,180,179,99.44444444444444
+kimi,Equivalence,Both,1,180,180,100.0
+kimi,Equivalence,Both,2,180,180,100.0
+kimi,Equivalence,Both,3,180,180,100.0
+kimi,Equivalence,Both,4,180,180,100.0
+kimi,Equivalence,Both,5,180,180,100.0
+kimi,Equivalence,Both,7,180,180,100.0
+kimi,Equivalence,Context,1,180,180,100.0
+kimi,Equivalence,Context,2,180,177,98.33333333333333
+kimi,Equivalence,Context,3,180,175,97.22222222222223
+kimi,Equivalence,Context,4,180,149,82.77777777777777
+kimi,Equivalence,Context,5,180,134,74.44444444444444
+kimi,Equivalence,Context,7,180,107,59.44444444444444
+kimi,Successor,Memory,1,180,177,98.33333333333333
+kimi,Successor,Memory,2,180,149,82.77777777777777
+kimi,Successor,Memory,3,180,132,73.33333333333333
+kimi,Successor,Memory,4,180,140,77.77777777777777
+kimi,Successor,Memory,5,180,141,78.33333333333333
+kimi,Successor,Memory,7,180,142,78.88888888888889
+kimi,Successor,Both,1,180,180,100.0
+kimi,Successor,Both,2,180,170,94.44444444444444
+kimi,Successor,Both,3,180,132,73.33333333333333
+kimi,Successor,Both,4,180,129,71.66666666666667
+kimi,Successor,Both,5,180,125,69.44444444444444
+kimi,Successor,Both,7,180,116,64.44444444444444
+kimi,Successor,Context,1,180,180,100.0
+kimi,Successor,Context,2,180,156,86.66666666666667
+kimi,Successor,Context,3,180,134,74.44444444444444
+kimi,Successor,Context,4,180,96,53.333333333333336
+kimi,Successor,Context,5,180,80,44.44444444444444
+kimi,Successor,Context,7,180,90,50.0
+hy4,Strict order,Memory,1,360,360,100.0
+hy4,Strict order,Memory,2,360,360,100.0
+hy4,Strict order,Memory,3,360,360,100.0
+hy4,Strict order,Memory,4,360,356,98.88888888888889
+hy4,Strict order,Memory,5,360,349,96.94444444444444
+hy4,Strict order,Memory,7,360,360,100.0
+hy4,Strict order,Both,1,360,360,100.0
+hy4,Strict order,Both,2,360,349,96.94444444444444
+hy4,Strict order,Both,3,360,344,95.55555555555556
+hy4,Strict order,Both,4,360,342,95.0
+hy4,Strict order,Both,5,360,349,96.94444444444444
+hy4,Strict order,Both,7,360,339,94.16666666666667
+hy4,Strict order,Context,1,360,353,98.05555555555556
+hy4,Strict order,Context,2,360,292,81.11111111111111
+hy4,Strict order,Context,3,360,232,64.44444444444444
+hy4,Strict order,Context,4,360,191,53.05555555555556
+hy4,Strict order,Context,5,360,165,45.833333333333336
+hy4,Strict order,Context,7,360,188,52.22222222222222
+hy4,Equivalence,Memory,1,360,353,98.05555555555556
+hy4,Equivalence,Memory,2,360,357,99.16666666666667
+hy4,Equivalence,Memory,3,360,356,98.88888888888889
+hy4,Equivalence,Memory,4,360,355,98.61111111111111
+hy4,Equivalence,Memory,5,360,354,98.33333333333333
+hy4,Equivalence,Memory,7,360,352,97.77777777777777
+hy4,Equivalence,Both,1,360,360,100.0
+hy4,Equivalence,Both,2,360,359,99.72222222222223
+hy4,Equivalence,Both,3,360,355,98.61111111111111
+hy4,Equivalence,Both,4,360,359,99.72222222222223
+hy4,Equivalence,Both,5,360,356,98.88888888888889
+hy4,Equivalence,Both,7,360,355,98.61111111111111
+hy4,Equivalence,Context,1,360,358,99.44444444444444
+hy4,Equivalence,Context,2,360,348,96.66666666666667
+hy4,Equivalence,Context,3,360,265,73.61111111111111
+hy4,Equivalence,Context,4,360,212,58.888888888888886
+hy4,Equivalence,Context,5,360,188,52.22222222222222
+hy4,Equivalence,Context,7,360,189,52.5
+hy4,Successor,Memory,1,360,347,96.38888888888889
+hy4,Successor,Memory,2,360,271,75.27777777777777
+hy4,Successor,Memory,3,360,174,48.333333333333336
+hy4,Successor,Memory,4,360,199,55.27777777777778
+hy4,Successor,Memory,5,360,173,48.05555555555556
+hy4,Successor,Memory,7,360,167,46.388888888888886
+hy4,Successor,Both,1,360,360,100.0
+hy4,Successor,Both,2,360,316,87.77777777777777
+hy4,Successor,Both,3,360,192,53.333333333333336
+hy4,Successor,Both,4,360,173,48.05555555555556
+hy4,Successor,Both,5,360,189,52.5
+hy4,Successor,Both,7,360,180,50.0
+hy4,Successor,Context,1,360,319,88.61111111111111
+hy4,Successor,Context,2,360,279,77.5
+hy4,Successor,Context,3,360,186,51.666666666666664
+hy4,Successor,Context,4,360,180,50.0
+hy4,Successor,Context,5,360,173,48.05555555555556
+hy4,Successor,Context,7,360,177,49.166666666666664

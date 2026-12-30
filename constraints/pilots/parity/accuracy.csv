@@ -1,0 +1,109 @@
+group_by,value,constraint,setting,n,correct,accuracy,n_yes,n_correct_yes
+depth,0,Strict order,School,100,93,0.93,47,45
+depth,0,Strict order,Company,100,88,0.88,46,42
+depth,0,Strict order,Sports,100,87,0.87,47,42
+depth,0,Strict order,Travel,100,87,0.87,43,40
+depth,0,Strict order,Conference,100,87,0.87,41,39
+depth,0,Strict order,All,500,442,0.884,224,208
+depth,0,Parity,School,100,95,0.95,47,46
+depth,0,Parity,Company,100,98,0.98,48,48
+depth,0,Parity,Sports,100,96,0.96,46,46
+depth,0,Parity,Travel,100,98,0.98,48,48
+depth,0,Parity,Conference,100,98,0.98,48,48
+depth,0,Parity,All,500,485,0.97,237,236
+depth,1,Strict order,School,100,66,0.66,20,18
+depth,1,Strict order,Company,100,65,0.65,25,20
+depth,1,Strict order,Sports,100,70,0.7,22,21
+depth,1,Strict order,Travel,100,72,0.72,22,22
+depth,1,Strict order,Conference,100,75,0.75,25,25
+depth,1,Strict order,All,500,348,0.696,114,106
+depth,1,Parity,School,100,59,0.59,31,20
+depth,1,Parity,Company,100,62,0.62,28,20
+depth,1,Parity,Sports,100,64,0.64,24,19
+depth,1,Parity,Travel,100,66,0.66,26,21
+depth,1,Parity,Conference,100,60,0.6,24,17
+depth,1,Parity,All,500,311,0.622,133,97
+depth,2,Strict order,School,100,57,0.57,11,9
+depth,2,Strict order,Company,100,56,0.56,14,10
+depth,2,Strict order,Sports,100,57,0.57,11,9
+depth,2,Strict order,Travel,100,55,0.55,7,6
+depth,2,Strict order,Conference,100,58,0.58,8,8
+depth,2,Strict order,All,500,283,0.566,51,42
+depth,2,Parity,School,100,51,0.51,15,8
+depth,2,Parity,Company,100,50,0.5,18,9
+depth,2,Parity,Sports,100,52,0.52,14,8
+depth,2,Parity,Travel,100,50,0.5,16,8
+depth,2,Parity,Conference,100,50,0.5,12,6
+depth,2,Parity,All,500,253,0.506,75,39
+depth,3,Strict order,School,200,107,0.535,7,7
+depth,3,Strict order,Company,200,107,0.535,19,13
+depth,3,Strict order,Sports,200,107,0.535,15,11
+depth,3,Strict order,Travel,200,104,0.52,8,6
+depth,3,Strict order,Conference,200,107,0.535,13,10
+depth,3,Strict order,All,1000,532,0.532,62,47
+depth,3,Parity,School,200,98,0.49,24,11
+depth,3,Parity,Company,200,92,0.46,26,9
+depth,3,Parity,Sports,200,100,0.5,14,7
+depth,3,Parity,Travel,200,98,0.49,20,9
+depth,3,Parity,Conference,200,103,0.515,9,6
+depth,3,Parity,All,1000,491,0.491,93,42
+L,1,Strict order,School,100,93,0.93,47,45
+L,1,Strict order,Company,100,88,0.88,46,42
+L,1,Strict order,Sports,100,87,0.87,47,42
+L,1,Strict order,Travel,100,87,0.87,43,40
+L,1,Strict order,Conference,100,87,0.87,41,39
+L,1,Strict order,All,500,442,0.884,224,208
+L,1,Parity,School,100,95,0.95,47,46
+L,1,Parity,Company,100,98,0.98,48,48
+L,1,Parity,Sports,100,96,0.96,46,46
+L,1,Parity,Travel,100,98,0.98,48,48
+L,1,Parity,Conference,100,98,0.98,48,48
+L,1,Parity,All,500,485,0.97,237,236
+L,2,Strict order,School,100,66,0.66,20,18
+L,2,Strict order,Company,100,65,0.65,25,20
+L,2,Strict order,Sports,100,70,0.7,22,21
+L,2,Strict order,Travel,100,72,0.72,22,22
+L,2,Strict order,Conference,100,75,0.75,25,25
+L,2,Strict order,All,500,348,0.696,114,106
+L,2,Parity,School,100,59,0.59,31,20
+L,2,Parity,Company,100,62,0.62,28,20
+L,2,Parity,Sports,100,64,0.64,24,19
+L,2,Parity,Travel,100,66,0.66,26,21
+L,2,Parity,Conference,100,60,0.6,24,17
+L,2,Parity,All,500,311,0.622,133,97
+L,3,Strict order,School,100,57,0.57,11,9
+L,3,Strict order,Company,100,56,0.56,14,10
+L,3,Strict order,Sports,100,57,0.57,11,9
+L,3,Strict order,Travel,100,55,0.55,7,6
+L,3,Strict order,Conference,100,58,0.58,8,8
+L,3,Strict order,All,500,283,0.566,51,42
+L,3,Parity,School,100,51,0.51,15,8
+L,3,Parity,Company,100,50,0.5,18,9
+L,3,Parity,Sports,100,52,0.52,14,8
+L,3,Parity,Travel,100,50,0.5,16,8
+L,3,Parity,Conference,100,50,0.5,12,6
+L,3,Parity,All,500,253,0.506,75,39
+L,5,Strict order,School,100,50,0.5,0,0
+L,5,Strict order,Company,100,48,0.48,10,4
+L,5,Strict order,Sports,100,50,0.5,8,4
+L,5,Strict order,Travel,100,51,0.51,5,3
+L,5,Strict order,Conference,100,49,0.49,5,2
+L,5,Strict order,All,500,248,0.496,28,13
+L,5,Parity,School,100,51,0.51,13,7
+L,5,Parity,Company,100,49,0.49,11,5
+L,5,Parity,Sports,100,53,0.53,11,7
+L,5,Parity,Travel,100,51,0.51,9,5
+L,5,Parity,Conference,100,52,0.52,6,4
+L,5,Parity,All,500,256,0.512,50,28
+L,7,Strict order,School,100,57,0.57,7,7
+L,7,Strict order,Company,100,59,0.59,9,9
+L,7,Strict order,Sports,100,57,0.57,7,7
+L,7,Strict order,Travel,100,53,0.53,3,3
+L,7,Strict order,Conference,100,58,0.58,8,8
+L,7,Strict order,All,500,284,0.568,34,34
+L,7,Parity,School,100,47,0.47,11,4
+L,7,Parity,Company,100,43,0.43,15,4
+L,7,Parity,Sports,100,47,0.47,3,0
+L,7,Parity,Travel,100,47,0.47,11,4
+L,7,Parity,Conference,100,51,0.51,3,2
+L,7,Parity,All,500,235,0.47,43,14

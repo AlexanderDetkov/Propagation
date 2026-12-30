@@ -1,0 +1,1801 @@
+id,family,kind,question,gold,correct_sets,direct,rule,steps,oracle,steps_pairs,steps_exact_sets,steps_either_order,full,full_sets,full_right_sets,full_common,full_symbolic_ok,full_final_id,split,split_sets,split_right_sets,split_common,split_symbolic_ok,split_final_id,matched,matched_sets,matched_right_sets,matched_common,matched_symbolic_ok,matched_final_id,direct_ok,rule_ok,steps_ok,oracle_ok,full_ok,split_ok,matched_ok
+000-0,0,sum+sum,"Leo and Carl were born 12 years apart.
+Ben and Carl were born 8 years apart.
+Peter and Leo were born 5 years apart.
+Ben and Peter were born 9 years apart.
+How many years apart were Peter and Carl born? Reply with only the number.",17,"[[1, 17], [7, 17]]",1,1,8,17,"12,20;4,14;8",0,0,,"[[8, 10], [7, 17]]",1,[],0,,17,"[[1, 17], [7, 17]]",2,[17],1,000-0-oracle,17,"[[1, 17], [7, 17]]",2,[17],1,000-0-oracle,0,0,0,1,0,1,1
+000-1,0,difference+difference,"Ben and Carl were born 12 years apart.
+Peter and Ben were born 8 years apart.
+Peter and Leo were born 5 years apart.
+Carl and Leo were born 9 years apart.
+How many years apart were Peter and Carl born? Reply with only the number.",4,"[[4, 20], [4, 14]]",3,3,4,4,"12,12;4,14;4",0,0,,"[[4, 20], [3, 13]]",1,[],0,,4,"[[4, 20], [4, 14]]",2,[4],1,000-1-oracle,4,"[[4, 20], [4, 14]]",2,[4],1,000-1-oracle,0,0,1,1,0,1,1
+000-2,0,difference+difference,"Ben and Carl were born 12 years apart.
+Leo and Carl were born 8 years apart.
+Peter and Leo were born 5 years apart.
+Ben and Peter were born 9 years apart.
+How many years apart were Peter and Carl born? Reply with only the number.",3,"[[3, 21], [3, 13]]",3,3,3,3,"12,12;3,13;3",0,0,,"[[12, 30], [2, 8]]",0,[],0,,3,"[[3, 21], [3, 13]]",2,[3],1,000-2-oracle,,"[[3, 21], [2, 12]]",1,[],0,,1,1,1,1,0,1,0
+001-0,1,difference+difference,"Leo and Eva were born 14 years apart.
+Dean and Rose were born 13 years apart.
+Leo and Dean were born 4 years apart.
+Eva and Rose were born 5 years apart.
+How many years apart were Leo and Rose born? Reply with only the number.",9,"[[9, 19], [9, 17]]",6,1,13,9,"14,24;9,17;13",0,0,,"[[8, 18], [4, 22]]",0,[],0,,9,"[[9, 19], [9, 17]]",2,[9],1,001-0-oracle,,"[[1, 9], [8, 18]]",0,[],0,,0,0,0,1,0,1,0
+001-1,1,sum+sum,"Leo and Dean were born 14 years apart.
+Leo and Eva were born 13 years apart.
+Dean and Rose were born 4 years apart.
+Eva and Rose were born 5 years apart.
+How many years apart were Leo and Rose born? Reply with only the number.",18,"[[8, 18], [10, 18]]",6,1,9,18,"14,14;9,9;9",0,0,,"[[6, 16], [4, 12]]",0,[],0,,18,"[[8, 18], [10, 18]]",2,[18],1,001-1-oracle,,"[[2, 8], [10, 18]]",1,[],0,,0,0,0,1,0,1,0
+001-2,1,difference+difference,"Dean and Rose were born 14 years apart.
+Leo and Dean were born 13 years apart.
+Leo and Eva were born 4 years apart.
+Eva and Rose were born 5 years apart.
+How many years apart were Leo and Rose born? Reply with only the number.",1,"[[1, 9], [1, 27]]",4,1,9,1,"1,9;8,18;9",0,0,,"[[1, 9], [8, 18]]",1,[],0,,1,"[[1, 9], [1, 27]]",2,[1],1,001-2-oracle,1,"[[1, 9], [1, 27]]",2,[1],1,001-2-oracle,0,1,0,1,0,1,1
+002-0,2,sum+difference,"Henry and Theo were born 3 years apart.
+Ruby and Laura were born 9 years apart.
+Henry and Ruby were born 2 years apart.
+Laura and Theo were born 14 years apart.
+How many years apart were Laura and Henry born? Reply with only the number.",11,"[[11, 17], [7, 11]]",11,4,9,11,"1,5;7,11;9",0,0,4,"[[4, 10], [4, 14]]",0,[4],0,002-0-fulljoin,11,"[[11, 17], [7, 11]]",2,[11],1,002-0-oracle,11,"[[11, 17], [7, 11]]",2,[11],1,002-0-oracle,1,0,0,1,0,1,1
+002-1,2,sum+difference,"Theo and Laura were born 3 years apart.
+Henry and Theo were born 9 years apart.
+Ruby and Laura were born 2 years apart.
+Ruby and Henry were born 14 years apart.
+How many years apart were Laura and Henry born? Reply with only the number.",12,"[[6, 12], [12, 16]]",7,7,13,12,"1,5;12,16;13",0,0,,"[[3, 15], [6, 10]]",0,[],0,,12,"[[6, 12], [12, 16]]",2,[12],1,002-1-oracle,,"[[3, 15], [12, 16]]",1,[],0,,0,0,0,1,0,1,0
+002-2,2,sum+difference,"Henry and Ruby were born 3 years apart.
+Henry and Theo were born 9 years apart.
+Ruby and Laura were born 2 years apart.
+Laura and Theo were born 14 years apart.
+How many years apart were Laura and Henry born? Reply with only the number.",5,"[[5, 23], [1, 5]]",7,3,1,5,"1,5;1,5;1",0,0,,"[[3, 11], [2, 6]]",0,[],0,,5,"[[5, 23], [1, 5]]",2,[5],1,002-2-oracle,5,"[[5, 23], [1, 5]]",2,[5],1,002-2-oracle,0,0,0,1,0,1,1
+003-0,3,difference+difference,"James and Nina were born 12 years apart.
+Abby and Colin were born 8 years apart.
+Nina and Colin were born 16 years apart.
+Abby and James were born 4 years apart.
+How many years apart were Colin and James born? Reply with only the number.",4,"[[4, 12], [4, 28]]",12,4,12,4,"12,20;4,28;12",0,0,8,"[[8, 16], [8, 24]]",0,[8],0,003-0-fulljoin,4,"[[4, 12], [4, 28]]",2,[4],1,003-0-oracle,,"[[4, 12], [8, 28]]",1,[],0,,0,1,0,1,0,1,0
+003-1,3,difference+difference,"Nina and Colin were born 12 years apart.
+James and Abby were born 8 years apart.
+Abby and Colin were born 16 years apart.
+Nina and James were born 4 years apart.
+How many years apart were Colin and James born? Reply with only the number.",8,"[[8, 24], [8, 16]]",12,4,12,8,"12,20;12,20;12",0,0,8,"[[8, 24], [8, 16]]",2,[8],1,003-1-oracle,,"[[4, 24], [8, 16]]",1,[],0,,8,"[[8, 24], [8, 16]]",2,[8],1,003-1-oracle,0,0,0,1,1,0,1
+003-2,3,sum+sum,"Nina and Colin were born 12 years apart.
+James and Nina were born 8 years apart.
+Abby and Colin were born 16 years apart.
+Abby and James were born 4 years apart.
+How many years apart were Colin and James born? Reply with only the number.",20,"[[12, 20], [4, 20]]",4,4,20,20,"12,20;4,20;20",1,1,8,"[[8, 24], [8, 16]]",0,[8],0,003-1-oracle,,"[[8, 24], [4, 20]]",1,[],0,,20,"[[12, 20], [4, 20]]",2,[20],1,003-2-oracle,0,0,1,1,0,0,1
+004-0,4,sum+difference,"Tess and Daniel were born 4 years apart.
+Nora and Tess were born 15 years apart.
+Carl and Nora were born 5 years apart.
+Daniel and Carl were born 6 years apart.
+How many years apart were Carl and Tess born? Reply with only the number.",10,"[[10, 20], [2, 10]]",4,3,1,10,"1,9;1,11;1",0,0,4,"[[4, 26], [4, 16]]",0,[4],0,004-0-fulljoin,10,"[[10, 20], [2, 10]]",2,[10],1,004-0-oracle,,"[[15, 25], [2, 10]]",1,[],0,,0,0,0,1,0,1,0
+004-1,4,sum+difference,"Tess and Nora were born 4 years apart.
+Carl and Nora were born 15 years apart.
+Daniel and Tess were born 5 years apart.
+Daniel and Carl were born 6 years apart.
+How many years apart were Carl and Tess born? Reply with only the number.",11,"[[11, 19], [1, 11]]",4,1,1,11,"1,7;1,11;1",0,0,4,"[[4, 26], [4, 16]]",0,[4],0,004-0-fulljoin,11,"[[11, 19], [1, 11]]",2,[11],1,004-1-oracle,11,"[[11, 19], [1, 11]]",2,[11],1,004-1-oracle,0,0,0,1,0,1,1
+004-2,4,sum+difference,"Tess and Daniel were born 4 years apart.
+Carl and Nora were born 15 years apart.
+Carl and Daniel were born 5 years apart.
+Tess and Nora were born 6 years apart.
+How many years apart were Carl and Tess born? Reply with only the number.",9,"[[9, 21], [1, 9]]",4,1,1,9,"1,11;1,9;1",0,0,4,"[[4, 16], [4, 6]]",0,[4],0,004-2-fulljoin,9,"[[9, 21], [1, 9]]",2,[9],1,004-2-oracle,9,"[[9, 21], [1, 9]]",2,[9],1,004-2-oracle,0,0,0,1,0,1,1
+005-0,5,sum+difference,"Brian and Eva were born 4 years apart.
+Frank and Brian were born 2 years apart.
+Eva and James were born 11 years apart.
+Frank and James were born 5 years apart.
+How many years apart were Frank and Eva born? Reply with only the number.",6,"[[6, 16], [2, 6]]",3,1,6,6,"1,15;2,6;6",0,0,,"[[4, 16], [2, 6]]",1,[],0,,6,"[[6, 16], [2, 6]]",2,[6],1,005-0-oracle,,"[[1, 11], [2, 6]]",1,[],0,,0,0,1,1,0,1,0
+005-1,5,sum+difference,"Brian and Eva were born 4 years apart.
+Frank and James were born 2 years apart.
+Eva and James were born 11 years apart.
+Frank and Brian were born 5 years apart.
+How many years apart were Frank and Eva born? Reply with only the number.",9,"[[9, 13], [1, 9]]",4,1,6,9,"1,21;6,16;6",0,0,,"[[7, 15], [4, 6]]",0,[],0,,9,"[[9, 13], [1, 9]]",2,[9],1,005-1-oracle,9,"[[9, 13], [1, 9]]",2,[9],1,005-1-oracle,0,0,0,1,0,1,1
+005-2,5,sum+difference,"Frank and James were born 4 years apart.
+Brian and Eva were born 2 years apart.
+Eva and James were born 11 years apart.
+Frank and Brian were born 5 years apart.
+How many years apart were Frank and Eva born? Reply with only the number.",7,"[[7, 15], [3, 7]]",4,3,7,7,"11,15;3,7;7",0,0,,"[[7, 15], [5, 9]]",1,[],0,,7,"[[7, 15], [3, 7]]",2,[7],1,005-2-oracle,,"[[4, 15], [3, 7]]",1,[],0,,0,0,1,1,0,1,0
+006-0,6,sum+difference,"Hannah and Nora were born 4 years apart.
+Hannah and Lucy were born 14 years apart.
+Nora and Gina were born 7 years apart.
+Lucy and Gina were born 3 years apart.
+How many years apart were Lucy and Nora born? Reply with only the number.",10,"[[4, 10], [10, 18]]",7,3,11,10,"1,11;3,11;11",0,0,,"[[3, 11], [3, 11]]",0,"[3, 11]",0,,10,"[[4, 10], [10, 18]]",2,[10],1,006-0-oracle,10,"[[4, 10], [10, 18]]",2,[10],1,006-0-oracle,0,0,0,1,0,1,1
+006-1,6,sum+difference,"Lucy and Hannah were born 4 years apart.
+Nora and Gina were born 14 years apart.
+Nora and Hannah were born 7 years apart.
+Lucy and Gina were born 3 years apart.
+How many years apart were Lucy and Nora born? Reply with only the number.",11,"[[11, 17], [3, 11]]",4,1,3,11,"1,11;3,11;3",0,0,,"[[3, 11], [3, 11]]",1,"[3, 11]",0,,,"[[4, 10], [3, 11]]",1,[],0,,11,"[[11, 17], [3, 11]]",2,[11],1,006-1-oracle,0,0,0,1,0,0,1
+006-2,6,sum+difference,"Gina and Nora were born 4 years apart.
+Hannah and Lucy were born 14 years apart.
+Nora and Hannah were born 7 years apart.
+Lucy and Gina were born 3 years apart.
+How many years apart were Lucy and Nora born? Reply with only the number.",7,"[[1, 7], [7, 21]]",4,4,4,7,"1,7;4,10;4",0,0,,"[[3, 11], [7, 21]]",1,[],0,,1,"[[1, 7], [1, 21]]",1,[1],0,006-2-generated,7,"[[1, 7], [7, 21]]",2,[7],1,006-2-oracle,0,0,0,1,0,0,1
+007-0,7,difference+difference,"Ravi and Ivy were born 13 years apart.
+Mia and Ivy were born 14 years apart.
+Mia and Adam were born 9 years apart.
+Ravi and Adam were born 18 years apart.
+How many years apart were Adam and Ivy born? Reply with only the number.",5,"[[5, 23], [5, 31]]",5,5,5,5,"1,27;4,32;5",0,0,,"[[9, 23], [8, 18]]",0,[],0,,5,"[[5, 23], [5, 31]]",2,[5],1,007-0-oracle,5,"[[5, 23], [5, 31]]",2,[5],1,007-0-oracle,1,1,1,1,0,1,1
+007-1,7,sum+sum,"Mia and Ivy were born 13 years apart.
+Adam and Mia were born 14 years apart.
+Ivy and Ravi were born 9 years apart.
+Ravi and Adam were born 18 years apart.
+How many years apart were Adam and Ivy born? Reply with only the number.",27,"[[1, 27], [9, 27]]",1,5,27,27,"13,27;9,27;27",0,0,,"[[14, 40], [18, 36]]",0,[],0,,27,"[[1, 27], [9, 27]]",2,[27],1,007-1-oracle,27,"[[1, 27], [9, 27]]",2,[27],1,007-1-oracle,0,0,1,1,0,1,1
+007-2,7,difference+difference,"Adam and Mia were born 13 years apart.
+Ravi and Ivy were born 14 years apart.
+Ivy and Mia were born 9 years apart.
+Ravi and Adam were born 18 years apart.
+How many years apart were Adam and Ivy born? Reply with only the number.",4,"[[4, 22], [4, 32]]",9,9,9,4,"13,31;9,27;9",0,0,9,"[[9, 27], [9, 23]]",0,[9],0,007-2-fulljoin,4,"[[4, 22], [4, 32]]",2,[4],1,007-2-oracle,4,"[[4, 22], [4, 32]]",2,[4],1,007-2-oracle,0,0,0,1,0,1,1
+008-0,8,sum+difference,"Colin and Emma were born 3 years apart.
+Emma and Kara were born 7 years apart.
+Ryan and Kara were born 15 years apart.
+Colin and Ryan were born 5 years apart.
+How many years apart were Emma and Ryan born? Reply with only the number.",8,"[[8, 22], [2, 8]]",12,8,8,8,"1,13;2,8;8",0,0,,"[[7, 22], [3, 13]]",0,[],0,,8,"[[8, 22], [2, 8]]",2,[8],1,008-0-oracle,8,"[[8, 22], [2, 8]]",2,[8],1,008-0-oracle,0,1,1,1,0,1,1
+008-1,8,sum+difference,"Kara and Emma were born 3 years apart.
+Kara and Ryan were born 7 years apart.
+Colin and Emma were born 15 years apart.
+Colin and Ryan were born 5 years apart.
+How many years apart were Emma and Ryan born? Reply with only the number.",10,"[[4, 10], [10, 20]]",8,2,10,10,"1,10;10,20;10",0,0,,"[[8, 22], [8, 22]]",0,"[8, 22]",0,,10,"[[4, 10], [10, 20]]",2,[10],1,008-1-oracle,10,"[[4, 10], [10, 20]]",2,[10],1,008-1-oracle,0,0,1,1,0,1,1
+008-2,8,sum+difference,"Kara and Emma were born 3 years apart.
+Emma and Colin were born 7 years apart.
+Ryan and Kara were born 15 years apart.
+Colin and Ryan were born 5 years apart.
+How many years apart were Emma and Ryan born? Reply with only the number.",12,"[[12, 18], [2, 12]]",3,8,2,12,"1,5;2,12;2",0,0,7,"[[7, 13], [7, 17]]",0,[7],0,008-2-fulljoin,12,"[[12, 18], [2, 12]]",2,[12],1,008-2-oracle,12,"[[12, 18], [2, 12]]",2,[12],1,008-2-oracle,0,0,0,1,0,1,1
+009-0,9,difference+difference,"Joe and Claire were born 6 years apart.
+Noah and Joe were born 3 years apart.
+Julia and Noah were born 7 years apart.
+Claire and Julia were born 4 years apart.
+How many years apart were Noah and Claire born? Reply with only the number.",3,"[[3, 9], [3, 11]]",2,2,7,3,"1,9;3,11;7",0,0,,"[[3, 9], [4, 10]]",1,[],0,,3,"[[3, 9], [3, 11]]",2,[3],1,009-0-oracle,3,"[[3, 9], [3, 11]]",2,[3],1,009-0-oracle,0,0,0,1,0,1,1
+009-1,9,sum+sum,"Noah and Julia were born 6 years apart.
+Joe and Claire were born 3 years apart.
+Joe and Noah were born 7 years apart.
+Claire and Julia were born 4 years apart.
+How many years apart were Noah and Claire born? Reply with only the number.",10,"[[4, 10], [2, 10]]",2,1,7,10,"1,13;3,11;7",0,0,2,"[[2, 12], [2, 6]]",0,[2],0,009-1-fulljoin,10,"[[4, 10], [2, 10]]",2,[10],1,009-1-oracle,10,"[[4, 10], [2, 10]]",2,[10],1,009-1-oracle,0,0,0,1,0,1,1
+009-2,9,difference+difference,"Noah and Julia were born 6 years apart.
+Joe and Claire were born 3 years apart.
+Claire and Julia were born 7 years apart.
+Joe and Noah were born 4 years apart.
+How many years apart were Noah and Claire born? Reply with only the number.",1,"[[1, 7], [1, 13]]",2,1,7,1,"1,11;3,11;7",0,0,,"[[4, 10], [4, 10]]",0,"[4, 10]",0,,1,"[[1, 7], [1, 13]]",2,[1],1,009-2-oracle,1,"[[1, 7], [1, 13]]",2,[1],1,009-2-oracle,0,1,0,1,0,1,1
+010-0,10,difference+difference,"Oliver and Max were born 20 years apart.
+Finn and Oliver were born 14 years apart.
+Max and Laura were born 15 years apart.
+Finn and Laura were born 9 years apart.
+How many years apart were Oliver and Laura born? Reply with only the number.",5,"[[5, 23], [5, 35]]",6,8,20,5,"20,34;6,36;20",0,0,,"[[8, 20], [15, 45]]",0,[],0,,5,"[[5, 23], [5, 35]]",2,[5],1,010-0-oracle,5,"[[5, 23], [5, 35]]",2,[5],1,010-0-oracle,0,0,0,1,0,1,1
+010-1,10,difference+difference,"Oliver and Max were born 20 years apart.
+Laura and Max were born 14 years apart.
+Finn and Laura were born 15 years apart.
+Oliver and Finn were born 9 years apart.
+How many years apart were Oliver and Laura born? Reply with only the number.",6,"[[6, 24], [6, 34]]",6,6,15,6,"20,38;5,35;15",0,0,,"[[9, 39], [14, 16]]",0,[],0,,6,"[[6, 24], [6, 34]]",2,[6],1,010-1-oracle,,"[[6, 24], [12, 48]]",1,[],0,,1,1,0,1,0,1,0
+010-2,10,sum+sum,"Oliver and Max were born 20 years apart.
+Finn and Oliver were born 14 years apart.
+Finn and Laura were born 15 years apart.
+Max and Laura were born 9 years apart.
+How many years apart were Oliver and Laura born? Reply with only the number.",29,"[[1, 29], [11, 29]]",12,3,20,29,"20,34;6,24;20",0,0,,"[[8, 22], [9, 29]]",0,[],0,,29,"[[1, 29], [11, 29]]",2,[29],1,010-2-oracle,29,"[[1, 29], [11, 29]]",2,[29],1,010-2-oracle,0,0,0,1,0,1,1
+011-0,11,sum+sum,"Alice and Julia were born 20 years apart.
+Beth and Alice were born 4 years apart.
+Grace and Beth were born 15 years apart.
+Julia and Grace were born 9 years apart.
+How many years apart were Julia and Beth born? Reply with only the number.",24,"[[6, 24], [16, 24]]",10,11,15,24,"20,34;11,19;15",0,0,,"[[6, 24], [12, 28]]",1,[],0,,24,"[[6, 24], [16, 24]]",2,[24],1,011-0-oracle,24,"[[4, 24], [16, 24]]",1,[24],1,011-0-matchedjoin,0,0,0,1,0,1,1
+011-1,11,difference+difference,"Beth and Grace were born 20 years apart.
+Beth and Alice were born 4 years apart.
+Julia and Alice were born 15 years apart.
+Julia and Grace were born 9 years apart.
+How many years apart were Julia and Beth born? Reply with only the number.",11,"[[11, 29], [11, 19]]",10,3,11,11,"1,29;11,19;11",0,0,,"[[9, 19], [8, 22]]",0,[],0,,11,"[[11, 29], [11, 19]]",2,[11],1,011-1-oracle,11,"[[11, 29], [11, 19]]",2,[11],1,011-1-oracle,0,0,1,1,0,1,1
+011-2,11,difference+difference,"Grace and Julia were born 20 years apart.
+Alice and Julia were born 4 years apart.
+Grace and Beth were born 15 years apart.
+Alice and Beth were born 9 years apart.
+How many years apart were Julia and Beth born? Reply with only the number.",5,"[[5, 35], [5, 13]]",6,6,9,5,"1,35;5,13;9",0,0,,"[[11, 19], [4, 14]]",0,[],0,,5,"[[5, 35], [5, 13]]",2,[5],1,011-2-oracle,5,"[[5, 35], [5, 13]]",2,[5],1,011-2-oracle,0,0,0,1,0,1,1
+012-0,12,difference+difference,"Kara and Chloe were born 18 years apart.
+Chloe and Isaac were born 15 years apart.
+Isaac and Oscar were born 10 years apart.
+Kara and Oscar were born 13 years apart.
+How many years apart were Kara and Isaac born? Reply with only the number.",3,"[[3, 23], [3, 33]]",12,3,3,3,"1,31;3,33;3",0,0,,"[[13, 17], [12, 18]]",0,[],0,,3,"[[3, 23], [3, 33]]",2,[3],1,012-0-oracle,3,"[[3, 23], [3, 33]]",2,[3],1,012-0-oracle,0,1,1,1,0,1,1
+012-1,12,sum+sum,"Oscar and Isaac were born 18 years apart.
+Kara and Chloe were born 15 years apart.
+Oscar and Kara were born 10 years apart.
+Chloe and Isaac were born 13 years apart.
+How many years apart were Kara and Isaac born? Reply with only the number.",28,"[[8, 28], [2, 28]]",3,3,28,28,"10,28;2,28;28",0,0,,"[[10, 28], [13, 17]]",0,[],0,,28,"[[4, 28], [2, 28]]",1,[28],1,012-1-generated,28,"[[8, 28], [2, 28]]",2,[28],1,012-1-oracle,0,0,1,1,0,1,1
+012-2,12,difference+difference,"Chloe and Isaac were born 18 years apart.
+Oscar and Isaac were born 15 years apart.
+Oscar and Kara were born 10 years apart.
+Kara and Chloe were born 13 years apart.
+How many years apart were Kara and Isaac born? Reply with only the number.",5,"[[5, 25], [5, 31]]",8,3,18,5,"1,33;5,31;18",0,0,,"[[10, 40], [13, 43]]",0,[],0,,5,"[[5, 25], [5, 31]]",2,[5],1,012-2-oracle,5,"[[5, 25], [5, 31]]",2,[5],1,012-2-oracle,0,0,0,1,0,1,1
+013-0,13,difference+difference,"Anna and Kate were born 6 years apart.
+Anna and Finn were born 3 years apart.
+Liam and Finn were born 2 years apart.
+Kate and Liam were born 7 years apart.
+How many years apart were Liam and Anna born? Reply with only the number.",1,"[[1, 5], [1, 13]]",1,1,4,1,"1,5;4,10;4",0,0,,"[[2, 4], [3, 11]]",0,[],0,,1,"[[1, 5], [1, 13]]",2,[1],1,013-0-oracle,1,"[[1, 5], [1, 13]]",2,[1],1,013-0-oracle,1,1,0,1,0,1,1
+013-1,13,difference+difference,"Anna and Kate were born 6 years apart.
+Finn and Liam were born 3 years apart.
+Liam and Kate were born 2 years apart.
+Anna and Finn were born 7 years apart.
+How many years apart were Liam and Anna born? Reply with only the number.",4,"[[4, 10], [4, 8]]",5,1,5,4,"1,13;5,9;5",0,0,,"[[3, 9], [2, 12]]",0,[],0,,4,"[[4, 10], [4, 8]]",2,[4],1,013-1-oracle,4,"[[4, 10], [4, 8]]",2,[4],1,013-1-oracle,0,0,0,1,0,1,1
+013-2,13,sum+sum,"Finn and Liam were born 6 years apart.
+Anna and Finn were born 3 years apart.
+Liam and Kate were born 2 years apart.
+Anna and Kate were born 7 years apart.
+How many years apart were Liam and Anna born? Reply with only the number.",9,"[[3, 9], [5, 9]]",4,1,5,9,"1,9;5,9;5",0,0,,"[[3, 9], [2, 12]]",1,[],0,,9,"[[3, 9], [1, 9]]",1,[9],1,013-2-generated,9,"[[1, 9], [5, 9]]",1,[9],1,013-2-matchedjoin,0,0,0,1,0,1,1
+014-0,14,difference+difference,"Theo and Emma were born 5 years apart.
+Theo and Claire were born 9 years apart.
+Emma and Mia were born 14 years apart.
+Mia and Claire were born 10 years apart.
+How many years apart were Claire and Emma born? Reply with only the number.",4,"[[4, 24], [4, 14]]",5,1,5,4,"1,19;5,23;5",0,0,,"[[10, 14], [5, 13]]",0,[],0,,4,"[[4, 24], [4, 14]]",2,[4],1,014-0-oracle,4,"[[4, 24], [4, 14]]",2,[4],1,014-0-oracle,0,0,0,1,0,1,1
+014-1,14,sum+sum,"Claire and Mia were born 5 years apart.
+Theo and Claire were born 9 years apart.
+Emma and Mia were born 14 years apart.
+Emma and Theo were born 10 years apart.
+How many years apart were Claire and Emma born? Reply with only the number.",19,"[[9, 19], [1, 19]]",4,2,9,19,"1,19;5,23;9",0,0,,"[[5, 23], [4, 24]]",0,[],0,,19,"[[9, 19], [1, 19]]",2,[19],1,014-1-oracle,,"[[9, 19], [4, 24]]",1,[],0,,0,0,0,1,0,1,0
+014-2,14,difference+difference,"Mia and Emma were born 5 years apart.
+Emma and Theo were born 9 years apart.
+Theo and Claire were born 14 years apart.
+Mia and Claire were born 10 years apart.
+How many years apart were Claire and Emma born? Reply with only the number.",5,"[[5, 15], [5, 23]]",4,4,5,5,"1,9;5,23;5",0,0,,"[[10, 20], [4, 14]]",0,[],0,,,"[[5, 15], [4, 32]]",1,[],0,,,"[[5, 15], [4, 32]]",1,[],0,,0,0,1,1,0,0,0
+015-0,15,difference+difference,"Grace and James were born 7 years apart.
+James and Emma were born 11 years apart.
+Lucy and Emma were born 18 years apart.
+Lucy and Grace were born 14 years apart.
+How many years apart were Grace and Emma born? Reply with only the number.",4,"[[4, 18], [4, 32]]",4,4,11,4,"1,15;4,32;11",0,0,,"[[7, 15], [8, 32]]",0,[],0,,4,"[[4, 18], [4, 32]]",2,[4],1,015-0-oracle,4,"[[4, 18], [4, 32]]",2,[4],1,015-0-oracle,1,1,0,1,0,1,1
+015-1,15,difference+difference,"Lucy and Emma were born 7 years apart.
+Grace and James were born 11 years apart.
+James and Emma were born 18 years apart.
+Lucy and Grace were born 14 years apart.
+How many years apart were Grace and Emma born? Reply with only the number.",7,"[[7, 29], [7, 21]]",7,7,11,7,"7,29;4,32;11",0,0,,"[[11, 25], [7, 21]]",1,[],0,,7,"[[7, 29], [7, 21]]",2,[7],1,015-1-oracle,7,"[[7, 29], [7, 21]]",2,[7],1,015-1-oracle,1,1,0,1,0,1,1
+015-2,15,sum+sum,"James and Emma were born 7 years apart.
+Lucy and Emma were born 11 years apart.
+Grace and James were born 18 years apart.
+Lucy and Grace were born 14 years apart.
+How many years apart were Grace and Emma born? Reply with only the number.",25,"[[11, 25], [3, 25]]",4,4,25,25,"7,25;3,25;25",0,0,7,"[[7, 25], [7, 15]]",0,[7],0,015-2-fulljoin,25,"[[11, 25], [3, 25]]",2,[25],1,015-2-oracle,25,"[[11, 25], [3, 25]]",2,[25],1,015-2-oracle,0,0,1,1,0,1,1
+016-0,16,difference+difference,"David and Max were born 5 years apart.
+Leo and David were born 6 years apart.
+Leo and Frank were born 4 years apart.
+Frank and Max were born 3 years apart.
+How many years apart were David and Frank born? Reply with only the number.",2,"[[2, 10], [2, 8]]",1,1,2,2,"1,11;2,8;2",0,0,,"[[2, 10], [3, 13]]",1,[],0,,2,"[[2, 10], [2, 8]]",2,[2],1,016-0-oracle,2,"[[2, 10], [2, 8]]",2,[2],1,016-0-oracle,0,0,1,1,0,1,1
+016-1,16,difference+difference,"Leo and Frank were born 5 years apart.
+Leo and David were born 6 years apart.
+David and Max were born 4 years apart.
+Frank and Max were born 3 years apart.
+How many years apart were David and Frank born? Reply with only the number.",1,"[[1, 11], [1, 7]]",1,1,1,1,"1,11;1,7;1",1,1,10,"[[2, 10], [4, 10]]",0,[10],0,016-1-fulljoin,1,"[[1, 11], [1, 7]]",2,[1],1,016-1-oracle,1,"[[1, 11], [1, 7]]",2,[1],1,016-1-oracle,1,1,1,1,0,1,1
+016-2,16,sum+sum,"David and Leo were born 5 years apart.
+Max and David were born 6 years apart.
+Leo and Frank were born 4 years apart.
+Frank and Max were born 3 years apart.
+How many years apart were David and Frank born? Reply with only the number.",9,"[[1, 9], [3, 9]]",1,1,3,9,"1,9;3,9;3",1,1,,"[[1, 9], [2, 14]]",1,[],0,,9,"[[1, 9], [3, 9]]",2,[9],1,016-2-oracle,9,"[[1, 9], [3, 9]]",2,[9],1,016-2-oracle,0,0,0,1,0,1,1
+017-0,17,sum+difference,"George and Theo were born 20 years apart.
+Ben and Theo were born 7 years apart.
+Ben and Olivia were born 10 years apart.
+Olivia and George were born 3 years apart.
+How many years apart were George and Ben born? Reply with only the number.",13,"[[7, 13], [13, 27]]",3,7,13,13,"1,13;13,27;13",0,0,,"[[10, 16], [11, 25]]",0,[],0,,13,"[[7, 13], [13, 27]]",2,[13],1,017-0-oracle,13,"[[7, 13], [13, 27]]",2,[13],1,017-0-oracle,0,0,1,1,0,1,1
+017-1,17,sum+difference,"Olivia and Ben were born 20 years apart.
+Theo and George were born 7 years apart.
+Olivia and George were born 10 years apart.
+Ben and Theo were born 3 years apart.
+How many years apart were George and Ben born? Reply with only the number.",10,"[[10, 30], [4, 10]]",4,3,7,10,"1,27;4,10;7",0,0,,"[[10, 17], [7, 13]]",0,[],0,,10,"[[10, 30], [4, 10]]",2,[10],1,017-1-oracle,10,"[[10, 30], [4, 10]]",2,[10],1,017-1-oracle,0,0,0,1,0,1,1
+017-2,17,sum+difference,"George and Olivia were born 20 years apart.
+Ben and Theo were born 7 years apart.
+Theo and George were born 10 years apart.
+Ben and Olivia were born 3 years apart.
+How many years apart were George and Ben born? Reply with only the number.",17,"[[17, 23], [3, 17]]",3,3,3,17,"1,23;3,17;3",0,0,10,"[[10, 16], [10, 17]]",0,[10],0,017-2-fulljoin,17,"[[17, 23], [3, 17]]",2,[17],1,017-2-oracle,17,"[[17, 23], [3, 17]]",2,[17],1,017-2-oracle,0,0,0,1,0,1,1
+018-0,18,sum+difference,"Amy and Lucy were born 2 years apart.
+George and Wendy were born 13 years apart.
+Amy and George were born 3 years apart.
+Lucy and Wendy were born 18 years apart.
+How many years apart were Wendy and Amy born? Reply with only the number.",16,"[[16, 20], [10, 16]]",12,3,11,16,"1,5;10,16;11",0,0,,"[[18, 22], [13, 16]]",0,[],0,,16,"[[16, 20], [10, 16]]",2,[16],1,018-0-oracle,,"[[16, 20], [4, 10]]",1,[],0,,0,0,0,1,0,1,0
+018-1,18,sum+difference,"George and Wendy were born 2 years apart.
+Amy and Lucy were born 13 years apart.
+Amy and George were born 3 years apart.
+Lucy and Wendy were born 18 years apart.
+How many years apart were Wendy and Amy born? Reply with only the number.",5,"[[5, 31], [1, 5]]",8,6,1,5,"1,5;1,5;1",0,0,7,"[[7, 31], [3, 7]]",0,[7],0,018-1-fulljoin,5,"[[5, 31], [1, 5]]",2,[5],1,018-1-oracle,5,"[[5, 31], [1, 5]]",2,[5],1,018-1-oracle,0,0,0,1,0,1,1
+018-2,18,sum+difference,"Amy and Lucy were born 2 years apart.
+Lucy and Wendy were born 13 years apart.
+Amy and George were born 3 years apart.
+George and Wendy were born 18 years apart.
+How many years apart were Wendy and Amy born? Reply with only the number.",15,"[[11, 15], [15, 21]]",10,8,15,15,"1,5;15,21;15",0,0,8,"[[8, 18], [8, 28]]",0,[8],0,018-2-fulljoin,15,"[[11, 15], [15, 21]]",2,[15],1,018-2-oracle,15,"[[11, 15], [15, 21]]",2,[15],1,018-2-oracle,0,0,1,1,0,1,1
+019-0,19,sum+difference,"Sam and Olivia were born 2 years apart.
+Claire and Sam were born 3 years apart.
+Adam and Olivia were born 19 years apart.
+Adam and Claire were born 14 years apart.
+How many years apart were Claire and Olivia born? Reply with only the number.",5,"[[5, 33], [1, 5]]",5,1,1,5,"1,5;1,5;1",0,0,,"[[14, 24], [2, 4]]",0,[],0,,,"[[4, 32], [1, 5]]",1,[],0,,5,"[[5, 33], [1, 5]]",2,[5],1,019-0-oracle,1,0,0,1,0,0,1
+019-1,19,sum+difference,"Adam and Olivia were born 2 years apart.
+Sam and Olivia were born 3 years apart.
+Claire and Adam were born 19 years apart.
+Sam and Claire were born 14 years apart.
+How many years apart were Claire and Olivia born? Reply with only the number.",17,"[[17, 21], [11, 17]]",5,5,11,17,"1,5;11,17;11",0,0,,"[[2, 16], [3, 17]]",0,[],0,,17,"[[17, 21], [11, 17]]",2,[17],1,019-1-oracle,17,"[[17, 21], [11, 17]]",2,[17],1,019-1-oracle,0,0,0,1,0,1,1
+019-2,19,sum+difference,"Claire and Sam were born 2 years apart.
+Claire and Adam were born 3 years apart.
+Adam and Olivia were born 19 years apart.
+Olivia and Sam were born 14 years apart.
+How many years apart were Claire and Olivia born? Reply with only the number.",16,"[[16, 22], [12, 16]]",4,2,13,16,"1,5;12,16;13",0,0,,"[[3, 5], [4, 24]]",0,[],0,,16,"[[16, 22], [12, 16]]",2,[16],1,019-2-oracle,16,"[[16, 22], [12, 16]]",2,[16],1,019-2-oracle,0,0,0,1,0,1,1
+020-0,20,sum+sum,"Blake and Frank were born 4 years apart.
+Blake and Tim were born 13 years apart.
+Henry and Tim were born 3 years apart.
+Frank and Henry were born 14 years apart.
+How many years apart were Frank and Tim born? Reply with only the number.",17,"[[11, 17], [9, 17]]",10,8,10,17,"1,11;10,16;10",0,0,,"[[3, 17], [4, 22]]",0,[],0,,17,"[[11, 17], [9, 17]]",2,[17],1,020-0-oracle,,"[[1, 7], [9, 17]]",1,[],0,,0,0,0,1,0,1,0
+020-1,20,difference+difference,"Blake and Frank were born 4 years apart.
+Henry and Tim were born 13 years apart.
+Blake and Tim were born 3 years apart.
+Frank and Henry were born 14 years apart.
+How many years apart were Frank and Tim born? Reply with only the number.",1,"[[1, 27], [1, 7]]",6,3,1,1,"1,27;1,7;1",1,1,,"[[8, 18], [4, 10]]",0,[],0,,1,"[[1, 27], [1, 7]]",2,[1],1,020-1-oracle,,"[[14, 27], [1, 7]]",1,[],0,,0,0,1,1,0,1,0
+020-2,20,difference+difference,"Tim and Blake were born 4 years apart.
+Frank and Henry were born 13 years apart.
+Henry and Tim were born 3 years apart.
+Frank and Blake were born 14 years apart.
+How many years apart were Frank and Tim born? Reply with only the number.",10,"[[10, 16], [10, 18]]",6,3,11,10,"1,7;11,17;11",0,0,,"[[3, 17], [14, 20]]",0,[],0,,10,"[[10, 16], [10, 18]]",2,[10],1,020-2-oracle,10,"[[10, 16], [10, 18]]",2,[10],1,020-2-oracle,0,0,0,1,0,1,1
+021-0,21,difference+difference,"Claire and Brian were born 17 years apart.
+Helen and Claire were born 7 years apart.
+Helen and Zoe were born 19 years apart.
+Zoe and Brian were born 9 years apart.
+How many years apart were Brian and Helen born? Reply with only the number.",10,"[[10, 24], [10, 28]]",17,12,17,10,"17,17;10,28;17",0,0,,"[[17, 31], [9, 29]]",0,[],0,,,"[[4, 24], [10, 28]]",1,[],0,,,"[[11, 23], [4, 28]]",0,[],0,,0,0,0,1,0,0,0
+021-1,21,sum+sum,"Claire and Brian were born 17 years apart.
+Helen and Zoe were born 7 years apart.
+Zoe and Brian were born 19 years apart.
+Helen and Claire were born 9 years apart.
+How many years apart were Brian and Helen born? Reply with only the number.",26,"[[8, 26], [12, 26]]",11,12,12,26,"17,17;12,26;12",0,0,11,"[[11, 23], [11, 27]]",0,[11],0,021-1-fulljoin,26,"[[4, 26], [12, 26]]",1,[26],1,021-1-generated,,"[[4, 26], [7, 31]]",0,[],0,,0,0,0,1,0,1,0
+021-2,21,difference+difference,"Claire and Brian were born 17 years apart.
+Zoe and Brian were born 7 years apart.
+Helen and Claire were born 19 years apart.
+Helen and Zoe were born 9 years apart.
+How many years apart were Brian and Helen born? Reply with only the number.",2,"[[2, 36], [2, 16]]",12,12,17,2,"17,17;7,7;17",0,0,,"[[12, 26], [12, 26]]",0,"[12, 26]",0,,,"[[4, 36], [2, 16]]",1,[],0,,,"[[17, 36], [2, 16]]",1,[],0,,0,0,0,1,0,0,0
+022-0,22,sum+sum,"Chloe and Nina were born 4 years apart.
+Abby and Maya were born 8 years apart.
+Abby and Chloe were born 13 years apart.
+Maya and Nina were born 9 years apart.
+How many years apart were Nina and Abby born? Reply with only the number.",17,"[[1, 17], [9, 17]]",3,3,5,17,"1,17;4,22;5",0,0,,"[[9, 17], [9, 17]]",1,"[9, 17]",0,,17,"[[1, 17], [9, 17]]",2,[17],1,022-0-oracle,17,"[[1, 17], [9, 17]]",2,[17],1,022-0-oracle,0,0,0,1,0,1,1
+022-1,22,difference+difference,"Abby and Maya were born 4 years apart.
+Chloe and Nina were born 8 years apart.
+Abby and Chloe were born 13 years apart.
+Maya and Nina were born 9 years apart.
+How many years apart were Nina and Abby born? Reply with only the number.",5,"[[5, 13], [5, 21]]",3,3,5,5,"1,7;4,22;5",0,0,4,"[[4, 14], [4, 12]]",0,[4],0,022-1-fulljoin,5,"[[5, 13], [5, 21]]",2,[5],1,022-1-oracle,4,"[[4, 14], [4, 22]]",0,[4],0,022-1-matchedjoin,0,0,1,1,0,1,0
+022-2,22,difference+difference,"Chloe and Nina were born 4 years apart.
+Abby and Chloe were born 8 years apart.
+Abby and Maya were born 13 years apart.
+Maya and Nina were born 9 years apart.
+How many years apart were Nina and Abby born? Reply with only the number.",4,"[[4, 22], [4, 12]]",4,4,8,4,"1,17;4,12;8",0,0,4,"[[4, 22], [4, 12]]",2,[4],1,022-2-oracle,4,"[[4, 22], [4, 12]]",2,[4],1,022-2-oracle,4,"[[4, 22], [4, 12]]",2,[4],1,022-2-oracle,1,1,0,1,1,1,1
+023-0,23,difference+difference,"Grace and Jack were born 10 years apart.
+Henry and Olivia were born 9 years apart.
+Jack and Olivia were born 16 years apart.
+Grace and Henry were born 15 years apart.
+How many years apart were Olivia and Grace born? Reply with only the number.",6,"[[6, 24], [6, 26]]",2,1,1,6,"10,25;1,31;1",0,0,,"[[4, 14], [8, 24]]",0,[],0,,6,"[[6, 24], [6, 26]]",2,[6],1,023-0-oracle,,"[[9, 39], [6, 26]]",1,[],0,,0,0,0,1,0,1,0
+023-1,23,difference+difference,"Grace and Henry were born 10 years apart.
+Henry and Olivia were born 9 years apart.
+Grace and Jack were born 16 years apart.
+Jack and Olivia were born 15 years apart.
+How many years apart were Olivia and Grace born? Reply with only the number.",1,"[[1, 19], [1, 31]]",2,6,1,1,"10,19;1,31;1",0,0,,"[[2, 16], [10, 40]]",0,[],0,,1,"[[1, 19], [1, 31]]",2,[1],1,023-1-oracle,1,"[[1, 19], [1, 31]]",2,[1],1,023-1-oracle,0,0,1,1,0,1,1
+023-2,23,sum+sum,"Henry and Olivia were born 10 years apart.
+Grace and Jack were born 9 years apart.
+Jack and Olivia were born 16 years apart.
+Grace and Henry were born 15 years apart.
+How many years apart were Olivia and Grace born? Reply with only the number.",25,"[[5, 25], [7, 25]]",1,7,7,25,"10,26;7,25;7",0,0,,"[[10, 20], [8, 24]]",0,[],0,,25,"[[5, 25], [7, 25]]",2,[25],1,023-2-oracle,25,"[[10, 25], [7, 25]]",1,[25],1,023-2-matchedjoin,0,0,0,1,0,1,1
+024-0,24,sum+difference,"Beth and Frank were born 16 years apart.
+Max and Helen were born 5 years apart.
+Helen and Beth were born 8 years apart.
+Frank and Max were born 3 years apart.
+How many years apart were Frank and Helen born? Reply with only the number.",8,"[[2, 8], [8, 24]]",6,3,11,8,"16,22;5,11;11",0,0,,"[[3, 13], [8, 24]]",1,[],0,,8,"[[2, 8], [8, 24]]",2,[8],1,024-0-oracle,8,"[[2, 8], [8, 24]]",2,[8],1,024-0-oracle,0,0,0,1,0,1,1
+024-1,24,sum+difference,"Max and Frank were born 16 years apart.
+Max and Helen were born 5 years apart.
+Helen and Beth were born 8 years apart.
+Frank and Beth were born 3 years apart.
+How many years apart were Frank and Helen born? Reply with only the number.",11,"[[11, 21], [5, 11]]",6,3,11,11,"16,21;5,11;11",0,0,,"[[4, 6], [3, 13]]",0,[],0,,11,"[[11, 21], [5, 11]]",2,[11],1,024-1-oracle,11,"[[11, 21], [5, 11]]",2,[11],1,024-1-oracle,0,0,1,1,0,1,1
+024-2,24,sum+difference,"Max and Frank were born 16 years apart.
+Beth and Helen were born 5 years apart.
+Beth and Frank were born 8 years apart.
+Max and Helen were born 3 years apart.
+How many years apart were Frank and Helen born? Reply with only the number.",13,"[[13, 19], [3, 13]]",6,3,13,13,"16,16;3,13;13",0,0,,"[[3, 13], [2, 8]]",0,[],0,,13,"[[13, 19], [3, 13]]",2,[13],1,024-2-oracle,13,"[[13, 19], [3, 13]]",2,[13],1,024-2-oracle,0,0,1,1,0,1,1
+025-0,25,sum+difference,"Noah and Stella were born 15 years apart.
+Kara and Ivy were born 20 years apart.
+Ivy and Stella were born 2 years apart.
+Noah and Kara were born 3 years apart.
+How many years apart were Stella and Kara born? Reply with only the number.",18,"[[18, 22], [12, 18]]",17,3,2,18,"1,3;1,3;2",0,0,4,"[[0, 4], [4, 10]]",0,[4],0,025-0-fulljoin,18,"[[18, 22], [4, 18]]",1,[18],1,025-0-generated,12,"[[12, 16], [12, 18]]",1,[12],0,025-0-matchedjoin,0,0,0,1,0,1,0
+025-1,25,sum+difference,"Noah and Stella were born 15 years apart.
+Kara and Noah were born 20 years apart.
+Kara and Ivy were born 2 years apart.
+Stella and Ivy were born 3 years apart.
+How many years apart were Stella and Kara born? Reply with only the number.",5,"[[1, 5], [5, 35]]",5,3,15,5,"15,19;5,35;15",0,0,,"[[3, 7], [15, 25]]",0,[],0,,5,"[[1, 5], [5, 35]]",2,[5],1,025-1-oracle,5,"[[1, 5], [5, 35]]",2,[5],1,025-1-oracle,1,0,0,1,0,1,1
+025-2,25,sum+difference,"Ivy and Stella were born 15 years apart.
+Noah and Stella were born 20 years apart.
+Kara and Ivy were born 2 years apart.
+Noah and Kara were born 3 years apart.
+How many years apart were Stella and Kara born? Reply with only the number.",17,"[[13, 17], [17, 23]]",5,3,17,17,"15,17;17,23;17",0,0,,"[[8, 12], [3, 7]]",0,[],0,,,"[[13, 17], [1, 7]]",1,[],0,,,"[[13, 17], [1, 23]]",1,[],0,,0,0,1,1,0,0,0
+026-0,26,sum+difference,"Alex and Isaac were born 4 years apart.
+Rose and Stella were born 2 years apart.
+Rose and Alex were born 11 years apart.
+Isaac and Stella were born 17 years apart.
+How many years apart were Stella and Alex born? Reply with only the number.",13,"[[13, 21], [9, 13]]",9,7,9,13,"1,7;9,13;9",0,0,,"[[17, 21], [11, 15]]",0,[],0,,13,"[[13, 21], [9, 13]]",2,[13],1,026-0-oracle,,"[[13, 21], [4, 8]]",1,[],0,,0,0,0,1,0,1,0
+026-1,26,sum+difference,"Isaac and Stella were born 4 years apart.
+Alex and Isaac were born 2 years apart.
+Rose and Alex were born 11 years apart.
+Rose and Stella were born 17 years apart.
+How many years apart were Stella and Alex born? Reply with only the number.",6,"[[2, 6], [6, 28]]",9,2,6,6,"1,7;6,28;6",0,0,4,"[[4, 8], [4, 14]]",0,[4],0,026-1-fulljoin,6,"[[2, 6], [6, 28]]",2,[6],1,026-1-oracle,,"[[2, 6], [4, 28]]",1,[],0,,0,0,1,1,0,1,0
+026-2,26,sum+difference,"Alex and Isaac were born 4 years apart.
+Rose and Stella were born 2 years apart.
+Stella and Isaac were born 11 years apart.
+Alex and Rose were born 17 years apart.
+How many years apart were Stella and Alex born? Reply with only the number.",15,"[[7, 15], [15, 19]]",9,6,15,15,"11,15;15,19;15",0,0,,"[[11, 15], [11, 15]]",0,"[11, 15]",0,,,"[[7, 15], [1, 3]]",1,[],0,,,"[[4, 18], [8, 12]]",0,[],0,,0,0,1,1,0,0,0
+027-0,27,sum+difference,"Tom and Olivia were born 12 years apart.
+Henry and Lucy were born 20 years apart.
+Olivia and Lucy were born 2 years apart.
+Henry and Tom were born 6 years apart.
+How many years apart were Lucy and Tom born? Reply with only the number.",14,"[[14, 26], [10, 14]]",8,4,8,14,"12,32;4,8;8",0,0,,"[[6, 14], [4, 8]]",0,[],0,,,"[[14, 26], [8, 16]]",1,[],0,,,"[[14, 26], [4, 16]]",1,[],0,,0,0,0,1,0,0,0
+027-1,27,sum+difference,"Tom and Olivia were born 12 years apart.
+Olivia and Lucy were born 20 years apart.
+Henry and Lucy were born 2 years apart.
+Henry and Tom were born 6 years apart.
+How many years apart were Lucy and Tom born? Reply with only the number.",8,"[[4, 8], [8, 32]]",14,8,12,8,"12,24;8,32;12",0,0,,"[[6, 10], [12, 28]]",0,[],0,,8,"[[4, 8], [8, 32]]",2,[8],1,027-1-oracle,,"[[4, 8], [12, 32]]",1,[],0,,0,1,0,1,0,1,0
+027-2,27,sum+difference,"Olivia and Lucy were born 12 years apart.
+Tom and Henry were born 20 years apart.
+Henry and Lucy were born 2 years apart.
+Olivia and Tom were born 6 years apart.
+How many years apart were Lucy and Tom born? Reply with only the number.",18,"[[18, 22], [6, 18]]",8,8,12,18,"12,16;4,8;12",0,0,,"[[2, 18], [8, 16]]",0,[],0,,18,"[[18, 22], [6, 18]]",2,[18],1,027-2-oracle,18,"[[18, 22], [6, 18]]",2,[18],1,027-2-oracle,0,0,0,1,0,1,1
+028-0,28,difference+difference,"John and Ella were born 15 years apart.
+John and David were born 14 years apart.
+David and Sara were born 3 years apart.
+Ella and Sara were born 4 years apart.
+How many years apart were Sara and John born? Reply with only the number.",11,"[[11, 17], [11, 19]]",1,1,15,11,"15,29;11,19;15",0,0,,"[[14, 20], [8, 22]]",0,[],0,,11,"[[11, 17], [11, 19]]",2,[11],1,028-0-oracle,11,"[[11, 17], [11, 19]]",2,[11],1,028-0-oracle,0,0,0,1,0,1,1
+028-1,28,difference+difference,"John and Ella were born 15 years apart.
+Ella and Sara were born 14 years apart.
+David and Sara were born 3 years apart.
+John and David were born 4 years apart.
+How many years apart were Sara and John born? Reply with only the number.",1,"[[1, 7], [1, 29]]",9,7,1,1,"15,23;1,29;1",0,0,14,"[[8, 14], [14, 16]]",0,[14],0,028-1-fulljoin,,"[[1, 7], [8, 22]]",1,[],0,,,"[[1, 7], [11, 29]]",1,[],0,,0,0,1,1,0,0,0
+028-2,28,sum+sum,"John and Ella were born 15 years apart.
+David and Sara were born 14 years apart.
+Ella and Sara were born 3 years apart.
+John and David were born 4 years apart.
+How many years apart were Sara and John born? Reply with only the number.",18,"[[10, 18], [12, 18]]",8,1,15,18,"15,23;12,18;15",0,0,14,"[[14, 22], [8, 14]]",0,[14],0,028-2-fulljoin,18,"[[10, 18], [12, 18]]",2,[18],1,028-2-oracle,,"[[8, 20], [12, 18]]",1,[],0,,0,0,0,1,0,1,0
+029-0,29,sum+difference,"Liam and Nick were born 8 years apart.
+Leo and Ella were born 2 years apart.
+Nick and Ella were born 15 years apart.
+Leo and Liam were born 5 years apart.
+How many years apart were Nick and Leo born? Reply with only the number.",13,"[[3, 13], [13, 17]]",8,3,13,13,"1,13;13,17;13",0,0,8,"[[8, 18], [8, 12]]",0,[8],0,029-0-fulljoin,13,"[[3, 13], [13, 17]]",2,[13],1,029-0-oracle,13,"[[1, 13], [13, 17]]",1,[13],1,029-0-matchedjoin,0,0,1,1,0,1,1
+029-1,29,sum+difference,"Leo and Ella were born 8 years apart.
+Leo and Liam were born 2 years apart.
+Nick and Ella were born 15 years apart.
+Liam and Nick were born 5 years apart.
+How many years apart were Nick and Leo born? Reply with only the number.",7,"[[3, 7], [7, 23]]",8,3,7,7,"1,3;7,23;7",0,0,,"[[5, 9], [8, 22]]",0,[],0,,7,"[[3, 7], [7, 23]]",2,[7],1,029-1-oracle,7,"[[1, 7], [7, 23]]",1,[7],1,029-1-matchedjoin,0,0,1,1,0,1,1
+029-2,29,sum+difference,"Liam and Nick were born 8 years apart.
+Leo and Liam were born 2 years apart.
+Ella and Leo were born 15 years apart.
+Ella and Nick were born 5 years apart.
+How many years apart were Nick and Leo born? Reply with only the number.",10,"[[6, 10], [10, 20]]",12,3,10,10,"1,15;10,20;10",0,0,8,"[[8, 12], [8, 18]]",0,[8],0,029-2-fulljoin,10,"[[6, 10], [10, 20]]",2,[10],1,029-2-oracle,,"[[4, 12], [10, 20]]",1,[],0,,0,0,1,1,0,1,0
+030-0,30,sum+difference,"Ivy and Theo were born 20 years apart.
+Ivy and Mark were born 8 years apart.
+Tim and Mark were born 5 years apart.
+Theo and Tim were born 7 years apart.
+How many years apart were Theo and Mark born? Reply with only the number.",12,"[[2, 12], [12, 28]]",2,2,8,12,"20,20;8,8;8",0,0,,"[[7, 17], [12, 28]]",1,[],0,,12,"[[2, 12], [12, 28]]",2,[12],1,030-0-oracle,,"[[2, 12], [4, 28]]",1,[],0,,0,0,0,1,0,1,0
+030-1,30,sum+difference,"Mark and Ivy were born 20 years apart.
+Theo and Tim were born 8 years apart.
+Tim and Mark were born 5 years apart.
+Theo and Ivy were born 7 years apart.
+How many years apart were Theo and Mark born? Reply with only the number.",13,"[[3, 13], [13, 27]]",2,2,12,13,"1,13;2,12;12",0,0,,"[[5, 11], [7, 17]]",0,[],0,,,"[[3, 13], [1, 27]]",1,[],0,,,"[[3, 13], [12, 32]]",1,[],0,,0,0,0,1,0,0,0
+030-2,30,sum+difference,"Tim and Theo were born 20 years apart.
+Theo and Ivy were born 8 years apart.
+Tim and Mark were born 5 years apart.
+Ivy and Mark were born 7 years apart.
+How many years apart were Theo and Mark born? Reply with only the number.",15,"[[15, 25], [1, 15]]",2,1,12,15,"20,30;2,12;12",0,0,22,"[[12, 22], [8, 22]]",0,[22],0,030-2-fulljoin,,"[[10, 30], [1, 15]]",1,[],0,,15,"[[15, 25], [1, 15]]",2,[15],1,030-2-oracle,0,0,0,1,0,0,1
+031-0,31,difference+difference,"Finn and Tess were born 10 years apart.
+Peter and Tim were born 5 years apart.
+Peter and Finn were born 12 years apart.
+Tess and Tim were born 3 years apart.
+How many years apart were Finn and Tim born? Reply with only the number.",7,"[[7, 13], [7, 17]]",2,1,7,7,"10,16;7,17;7",0,0,,"[[3, 17], [2, 12]]",0,[],0,,,"[[1, 13], [7, 17]]",1,[],0,,,"[[4, 16], [7, 17]]",1,[],0,,0,0,1,1,0,0,0
+031-1,31,difference+difference,"Tess and Tim were born 10 years apart.
+Finn and Peter were born 5 years apart.
+Tess and Finn were born 12 years apart.
+Peter and Tim were born 3 years apart.
+How many years apart were Finn and Tim born? Reply with only the number.",2,"[[2, 22], [2, 8]]",4,3,8,2,"10,22;2,8;8",0,0,,"[[8, 32], [3, 13]]",0,[],0,,2,"[[2, 22], [2, 8]]",2,[2],1,031-1-oracle,,"[[4, 22], [2, 8]]",1,[],0,,0,0,0,1,0,1,0
+031-2,31,sum+sum,"Finn and Peter were born 10 years apart.
+Peter and Tim were born 5 years apart.
+Tess and Finn were born 12 years apart.
+Tess and Tim were born 3 years apart.
+How many years apart were Finn and Tim born? Reply with only the number.",15,"[[9, 15], [5, 15]]",7,3,5,15,"1,23;5,15;5",0,0,,"[[7, 17], [7, 17]]",0,"[7, 17]",0,,15,"[[9, 15], [5, 15]]",2,[15],1,031-2-oracle,15,"[[3, 15], [5, 15]]",1,[15],1,031-2-matchedjoin,0,0,0,1,0,1,1
+032-0,32,sum+difference,"Owen and Simon were born 13 years apart.
+Simon and Jack were born 7 years apart.
+Owen and Eric were born 2 years apart.
+Eric and Jack were born 4 years apart.
+How many years apart were Eric and Simon born? Reply with only the number.",11,"[[11, 15], [3, 11]]",6,2,7,11,"1,15;3,11;7",0,0,,"[[2, 6], [4, 8]]",0,[],0,,,"[[1, 15], [3, 11]]",1,[],0,,,"[[1, 15], [3, 11]]",1,[],0,,0,0,0,1,0,0,0
+032-1,32,sum+difference,"Jack and Simon were born 13 years apart.
+Jack and Eric were born 7 years apart.
+Simon and Owen were born 2 years apart.
+Eric and Owen were born 4 years apart.
+How many years apart were Eric and Simon born? Reply with only the number.",6,"[[2, 6], [6, 20]]",2,2,5,6,"1,3;5,9;5",0,0,,"[[2, 6], [4, 10]]",1,[],0,,6,"[[2, 6], [6, 20]]",2,[6],1,032-1-oracle,6,"[[2, 6], [6, 20]]",2,[6],1,032-1-oracle,0,0,0,1,0,1,1
+032-2,32,sum+difference,"Eric and Owen were born 13 years apart.
+Jack and Eric were born 7 years apart.
+Simon and Jack were born 2 years apart.
+Owen and Simon were born 4 years apart.
+How many years apart were Eric and Simon born? Reply with only the number.",9,"[[9, 17], [5, 9]]",2,2,9,9,"13,13;5,9;9",0,0,8,"[[8, 16], [4, 8]]",0,[8],0,032-2-fulljoin,9,"[[9, 17], [5, 9]]",2,[9],1,032-2-oracle,,"[[9, 17], [1, 3]]",1,[],0,,0,0,1,1,0,1,0
+033-0,33,sum+sum,"Adam and Daniel were born 2 years apart.
+Noah and Gina were born 11 years apart.
+Daniel and Noah were born 15 years apart.
+Gina and Adam were born 6 years apart.
+How many years apart were Noah and Adam born? Reply with only the number.",17,"[[5, 17], [13, 17]]",4,9,13,17,"11,17;9,21;13",0,0,,"[[8, 20], [15, 19]]",0,[],0,,17,"[[5, 17], [13, 17]]",2,[17],1,033-0-oracle,17,"[[5, 17], [13, 17]]",2,[17],1,033-0-oracle,0,0,0,1,0,1,1
+033-1,33,difference+difference,"Gina and Noah were born 2 years apart.
+Daniel and Adam were born 11 years apart.
+Daniel and Noah were born 15 years apart.
+Gina and Adam were born 6 years apart.
+How many years apart were Noah and Adam born? Reply with only the number.",4,"[[4, 8], [4, 26]]",4,3,15,4,"1,3;4,26;15",0,0,4,"[[4, 8], [4, 26]]",2,[4],1,033-1-oracle,4,"[[4, 8], [4, 26]]",2,[4],1,033-1-oracle,4,"[[4, 8], [4, 26]]",2,[4],1,033-1-oracle,1,0,0,1,1,1,1
+033-2,33,difference+difference,"Adam and Gina were born 2 years apart.
+Noah and Gina were born 11 years apart.
+Adam and Daniel were born 15 years apart.
+Noah and Daniel were born 6 years apart.
+How many years apart were Noah and Adam born? Reply with only the number.",9,"[[9, 13], [9, 21]]",4,5,9,9,"1,3;9,21;9",0,0,,"[[4, 18], [6, 26]]",0,[],0,,9,"[[9, 13], [9, 21]]",2,[9],1,033-2-oracle,9,"[[9, 13], [9, 21]]",2,[9],1,033-2-oracle,0,0,1,1,0,1,1
+034-0,34,sum+difference,"Julia and Sam were born 4 years apart.
+Oscar and Julia were born 2 years apart.
+Emily and Oscar were born 8 years apart.
+Emily and Sam were born 14 years apart.
+How many years apart were Emily and Julia born? Reply with only the number.",10,"[[6, 10], [10, 18]]",6,6,6,10,"1,3;6,10;6",0,0,,"[[6, 10], [6, 10]]",1,"[6, 10]",0,,10,"[[2, 10], [10, 18]]",1,[10],1,034-0-generated,10,"[[2, 10], [10, 18]]",1,[10],1,034-0-generated,0,0,0,1,0,1,1
+034-1,34,sum+difference,"Oscar and Emily were born 4 years apart.
+Emily and Sam were born 2 years apart.
+Oscar and Julia were born 8 years apart.
+Sam and Julia were born 14 years apart.
+How many years apart were Emily and Julia born? Reply with only the number.",12,"[[4, 12], [12, 16]]",6,6,6,12,"1,7;6,10;6",0,0,,"[[4, 12], [2, 6]]",1,[],0,,12,"[[2, 12], [12, 16]]",1,[12],1,034-1-generated,12,"[[4, 12], [12, 16]]",2,[12],1,034-1-oracle,0,0,0,1,0,1,1
+034-2,34,sum+difference,"Julia and Oscar were born 4 years apart.
+Emily and Oscar were born 2 years apart.
+Emily and Sam were born 8 years apart.
+Sam and Julia were born 14 years apart.
+How many years apart were Emily and Julia born? Reply with only the number.",6,"[[2, 6], [6, 22]]",6,2,6,6,"1,7;6,10;6",0,0,,"[[2, 6], [8, 20]]",1,[],0,,6,"[[2, 6], [6, 22]]",2,[6],1,034-2-oracle,6,"[[2, 6], [6, 22]]",2,[6],1,034-2-oracle,1,0,1,1,0,1,1
+035-0,35,sum+difference,"Zoe and Colin were born 3 years apart.
+Zoe and Mark were born 11 years apart.
+Colin and George were born 16 years apart.
+George and Mark were born 2 years apart.
+How many years apart were George and Zoe born? Reply with only the number.",13,"[[13, 19], [9, 13]]",8,8,9,13,"1,5;9,13;9",0,0,12,"[[8, 14], [8, 12]]",0,[8],0,035-0-fulljoin,13,"[[13, 19], [9, 13]]",2,[13],1,035-0-oracle,13,"[[13, 19], [9, 13]]",2,[13],1,035-0-oracle,0,0,0,1,0,1,1
+035-1,35,sum+difference,"Mark and George were born 3 years apart.
+Zoe and Mark were born 11 years apart.
+Colin and George were born 16 years apart.
+Colin and Zoe were born 2 years apart.
+How many years apart were George and Zoe born? Reply with only the number.",14,"[[14, 18], [8, 14]]",9,8,3,14,"1,5;8,14;3",0,0,,"[[8, 12], [3, 19]]",0,[],0,,,"[[4, 20], [8, 14]]",1,[],0,,12,"[[8, 12], [8, 14]]",1,[8],0,035-1-matchedjoin,0,0,0,1,0,0,0
+035-2,35,sum+difference,"Zoe and Mark were born 3 years apart.
+Zoe and Colin were born 11 years apart.
+Colin and George were born 16 years apart.
+George and Mark were born 2 years apart.
+How many years apart were George and Zoe born? Reply with only the number.",5,"[[5, 27], [1, 5]]",8,8,5,5,"11,5;1,5;5",0,0,,"[[11, 27], [8, 12]]",0,[],0,,5,"[[5, 27], [1, 5]]",2,[5],1,035-2-oracle,5,"[[5, 27], [1, 5]]",2,[5],1,035-2-oracle,0,0,1,1,0,1,1
+036-0,36,sum+difference,"Liam and Tess were born 19 years apart.
+Ruby and Jack were born 12 years apart.
+Tess and Jack were born 3 years apart.
+Liam and Ruby were born 4 years apart.
+How many years apart were Liam and Jack born? Reply with only the number.",16,"[[16, 22], [8, 16]]",10,7,12,16,"1,37;8,16;12",0,0,,"[[3, 5], [4, 20]]",0,[],0,,16,"[[16, 22], [8, 16]]",2,[16],1,036-0-oracle,16,"[[16, 22], [8, 16]]",2,[16],1,036-0-oracle,0,0,0,1,0,1,1
+036-1,36,sum+difference,"Liam and Ruby were born 19 years apart.
+Ruby and Jack were born 12 years apart.
+Tess and Jack were born 3 years apart.
+Liam and Tess were born 4 years apart.
+How many years apart were Liam and Jack born? Reply with only the number.",7,"[[1, 7], [7, 31]]",8,7,7,7,"1,7;7,31;7",1,1,,"[[4, 10], [12, 16]]",0,[],0,,7,"[[1, 7], [7, 31]]",2,[7],1,036-1-oracle,7,"[[1, 7], [7, 31]]",2,[7],1,036-1-oracle,0,1,1,1,0,1,1
+036-2,36,sum+difference,"Tess and Jack were born 19 years apart.
+Ruby and Jack were born 12 years apart.
+Liam and Ruby were born 3 years apart.
+Liam and Tess were born 4 years apart.
+How many years apart were Liam and Jack born? Reply with only the number.",15,"[[15, 23], [9, 15]]",7,7,9,15,"1,37;9,15;9",0,0,,"[[8, 16], [12, 18]]",0,[],0,,6,"[[6, 22], [6, 18]]",0,[6],0,036-2-generated,6,"[[6, 22], [6, 18]]",0,[6],0,036-2-generated,0,0,0,1,0,0,0
+037-0,37,sum+difference,"Oliver and Jane were born 6 years apart.
+Simon and Ben were born 2 years apart.
+Oliver and Ben were born 16 years apart.
+Jane and Simon were born 8 years apart.
+How many years apart were Jane and Ben born? Reply with only the number.",10,"[[10, 22], [6, 10]]",6,6,7,10,"1,11;6,10;7",0,0,8,"[[8, 20], [8, 12]]",0,[8],0,037-0-fulljoin,10,"[[10, 22], [6, 10]]",2,[10],1,037-0-oracle,10,"[[10, 22], [6, 10]]",2,[10],1,037-0-oracle,0,0,0,1,0,1,1
+037-1,37,sum+difference,"Simon and Jane were born 6 years apart.
+Simon and Ben were born 2 years apart.
+Jane and Oliver were born 16 years apart.
+Oliver and Ben were born 8 years apart.
+How many years apart were Jane and Ben born? Reply with only the number.",8,"[[8, 24], [4, 8]]",14,6,4,8,"1,15;4,8;4",0,0,,"[[8, 24], [6, 10]]",1,[],0,,8,"[[8, 24], [4, 8]]",2,[8],1,037-1-oracle,8,"[[8, 24], [4, 8]]",2,[8],1,037-1-oracle,0,0,0,1,0,1,1
+037-2,37,sum+difference,"Ben and Simon were born 6 years apart.
+Oliver and Ben were born 2 years apart.
+Jane and Oliver were born 16 years apart.
+Jane and Simon were born 8 years apart.
+How many years apart were Jane and Ben born? Reply with only the number.",14,"[[14, 18], [2, 14]]",10,6,5,14,"1,5;2,14;5",0,0,12,"[[8, 12], [8, 24]]",0,[8],0,037-2-fulljoin,14,"[[14, 18], [2, 14]]",2,[14],1,037-2-oracle,14,"[[14, 18], [2, 14]]",2,[14],1,037-2-oracle,0,0,0,1,0,1,1
+038-0,38,sum+difference,"John and Felix were born 12 years apart.
+Ivy and Oscar were born 4 years apart.
+Oscar and Felix were born 2 years apart.
+Ivy and John were born 18 years apart.
+How many years apart were Ivy and Felix born? Reply with only the number.",6,"[[6, 30], [2, 6]]",12,8,4,6,"12,12;2,6;4",0,0,,"[[12, 16], [2, 6]]",1,[],0,,6,"[[6, 30], [2, 6]]",2,[6],1,038-0-oracle,6,"[[6, 30], [2, 6]]",2,[6],1,038-0-oracle,0,0,0,1,0,1,1
+038-1,38,sum+difference,"Ivy and Oscar were born 12 years apart.
+Oscar and Felix were born 4 years apart.
+John and Felix were born 2 years apart.
+Ivy and John were born 18 years apart.
+How many years apart were Ivy and Felix born? Reply with only the number.",16,"[[16, 20], [8, 16]]",12,6,8,16,"12,20;8,16;8",0,0,12,"[[12, 16], [12, 20]]",0,[12],0,038-1-fulljoin,16,"[[16, 20], [8, 16]]",2,[16],1,038-1-oracle,,"[[2, 22], [8, 16]]",1,[],0,,0,0,0,1,0,1,0
+038-2,38,sum+difference,"John and Felix were born 12 years apart.
+Oscar and Felix were born 4 years apart.
+Ivy and John were born 2 years apart.
+Ivy and Oscar were born 18 years apart.
+How many years apart were Ivy and Felix born? Reply with only the number.",14,"[[10, 14], [14, 22]]",12,6,12,14,"12,12;14,22;12",0,0,16,"[[12, 16], [8, 16]]",0,[16],0,038-2-fulljoin,,"[[4, 16], [14, 22]]",1,[],0,,16,"[[4, 16], [4, 32]]",0,[4],0,038-2-matchedjoin,0,0,0,1,0,0,0
+039-0,39,difference+difference,"Frank and Joe were born 13 years apart.
+Felix and Joe were born 17 years apart.
+Frank and Lucy were born 15 years apart.
+Felix and Lucy were born 19 years apart.
+How many years apart were Felix and Frank born? Reply with only the number.",4,"[[4, 34], [4, 30]]",2,2,13,4,"13,17;4,30;13",0,0,4,"[[4, 34], [4, 30]]",2,[4],1,039-0-oracle,4,"[[4, 34], [4, 30]]",2,[4],1,039-0-oracle,,"[[4, 34], [13, 17]]",1,[],0,,0,0,0,1,1,1,0
+039-1,39,difference+difference,"Frank and Joe were born 13 years apart.
+Lucy and Frank were born 17 years apart.
+Joe and Felix were born 15 years apart.
+Felix and Lucy were born 19 years apart.
+How many years apart were Felix and Frank born? Reply with only the number.",2,"[[2, 36], [2, 28]]",2,2,15,28,"13,17;2,28;15",0,0,,"[[17, 21], [15, 45]]",0,[],0,,28,"[[2, 36], [2, 28]]",2,[2],1,039-1-oracle,28,"[[2, 36], [2, 28]]",2,[2],1,039-1-oracle,1,1,0,0,0,0,0
+039-2,39,sum+sum,"Joe and Felix were born 13 years apart.
+Lucy and Frank were born 17 years apart.
+Lucy and Felix were born 15 years apart.
+Joe and Frank were born 19 years apart.
+How many years apart were Felix and Frank born? Reply with only the number.",32,"[[2, 32], [6, 32]]",2,2,2,32,"13,17;15,19;2",0,0,19,"[[15, 19], [13, 19]]",0,[19],0,039-2-fulljoin,32,"[[2, 32], [6, 32]]",2,[32],1,039-2-oracle,32,"[[2, 32], [6, 32]]",2,[32],1,039-2-oracle,0,0,0,1,0,1,1
+040-0,40,sum+difference,"Nick and Isaac were born 13 years apart.
+Nick and Mia were born 20 years apart.
+Isaac and Will were born 3 years apart.
+Will and Mia were born 4 years apart.
+How many years apart were Will and Nick born? Reply with only the number.",16,"[[16, 24], [10, 16]]",12,7,13,16,"13,33;10,16;13",0,0,,"[[8, 12], [3, 11]]",0,[],0,,16,"[[16, 24], [10, 16]]",2,[16],1,040-0-oracle,16,"[[16, 24], [4, 16]]",1,[16],1,040-0-matchedjoin,0,0,0,1,0,1,1
+040-1,40,sum+difference,"Nick and Mia were born 13 years apart.
+Isaac and Will were born 20 years apart.
+Nick and Isaac were born 3 years apart.
+Will and Mia were born 4 years apart.
+How many years apart were Will and Nick born? Reply with only the number.",17,"[[9, 17], [17, 23]]",10,1,17,17,"1,27;17,23;17",0,0,,"[[4, 10], [8, 12]]",0,[],0,,,"[[9, 17], [7, 13]]",1,[],0,,,"[[9, 17], [1, 7]]",1,[],0,,0,0,1,1,0,0,0
+040-2,40,sum+difference,"Nick and Isaac were born 13 years apart.
+Isaac and Will were born 20 years apart.
+Mia and Will were born 3 years apart.
+Mia and Nick were born 4 years apart.
+How many years apart were Will and Nick born? Reply with only the number.",7,"[[1, 7], [7, 33]]",9,1,7,7,"13,21;7,33;7",0,0,,"[[4, 10], [8, 32]]",0,[],0,,7,"[[1, 7], [7, 33]]",2,[7],1,040-2-oracle,7,"[[1, 7], [7, 33]]",2,[7],1,040-2-oracle,0,0,1,1,0,1,1
+041-0,41,difference+difference,"Zoe and Henry were born 4 years apart.
+Mark and Henry were born 10 years apart.
+Ravi and Mark were born 11 years apart.
+Zoe and Ravi were born 17 years apart.
+How many years apart were Zoe and Mark born? Reply with only the number.",6,"[[6, 28], [6, 14]]",4,4,7,6,"1,7;6,14;7",0,0,,"[[11, 17], [4, 14]]",0,[],0,,6,"[[6, 28], [6, 14]]",2,[6],1,041-0-oracle,6,"[[6, 28], [6, 14]]",2,[6],1,041-0-oracle,0,0,0,1,0,1,1
+041-1,41,sum+sum,"Zoe and Henry were born 4 years apart.
+Mark and Ravi were born 10 years apart.
+Zoe and Ravi were born 11 years apart.
+Henry and Mark were born 17 years apart.
+How many years apart were Zoe and Mark born? Reply with only the number.",21,"[[1, 21], [13, 21]]",7,4,7,21,"1,15;7,27;7",0,0,,"[[11, 17], [4, 14]]",0,[],0,,21,"[[1, 21], [13, 21]]",2,[21],1,041-1-oracle,21,"[[1, 21], [13, 21]]",2,[21],1,041-1-oracle,0,0,0,1,0,1,1
+041-2,41,difference+difference,"Zoe and Ravi were born 4 years apart.
+Henry and Zoe were born 10 years apart.
+Ravi and Mark were born 11 years apart.
+Henry and Mark were born 17 years apart.
+How many years apart were Zoe and Mark born? Reply with only the number.",7,"[[7, 15], [7, 27]]",7,3,7,7,"1,7;3,7;7",0,0,,"[[11, 33], [4, 24]]",0,[],0,,7,"[[7, 15], [7, 27]]",2,[7],1,041-2-oracle,7,"[[7, 15], [7, 27]]",2,[7],1,041-2-oracle,1,0,1,1,0,1,1
+042-0,42,difference+difference,"Eric and Mia were born 5 years apart.
+Eric and Simon were born 12 years apart.
+Laura and Mia were born 18 years apart.
+Simon and Laura were born 11 years apart.
+How many years apart were Mia and Simon born? Reply with only the number.",7,"[[7, 17], [7, 29]]",1,1,7,7,"1,7;7,29;7",0,0,,"[[7, 17], [11, 29]]",1,[],0,,7,"[[7, 17], [7, 29]]",2,[7],1,042-0-oracle,7,"[[7, 17], [7, 29]]",2,[7],1,042-0-oracle,0,0,1,1,0,1,1
+042-1,42,difference+difference,"Laura and Mia were born 5 years apart.
+Eric and Simon were born 12 years apart.
+Eric and Mia were born 18 years apart.
+Simon and Laura were born 11 years apart.
+How many years apart were Mia and Simon born? Reply with only the number.",6,"[[6, 30], [6, 16]]",7,3,18,6,"1,23;7,29;18",0,0,30,"[[6, 30], [8, 30]]",1,[30],0,042-1-fulljoin,6,"[[6, 30], [6, 16]]",2,[6],1,042-1-oracle,,"[[6, 30], [4, 16]]",1,[],0,,0,0,0,1,0,1,0
+042-2,42,sum+sum,"Simon and Eric were born 5 years apart.
+Mia and Laura were born 12 years apart.
+Eric and Mia were born 18 years apart.
+Simon and Laura were born 11 years apart.
+How many years apart were Mia and Simon born? Reply with only the number.",23,"[[13, 23], [1, 23]]",7,7,7,23,"1,23;7,29;7",0,0,,"[[18, 18], [11, 13]]",0,[],0,,23,"[[13, 23], [1, 23]]",2,[23],1,042-2-oracle,23,"[[7, 23], [1, 23]]",1,[23],1,042-2-matchedjoin,0,0,0,1,0,1,1
+043-0,43,difference+difference,"Mark and Nora were born 8 years apart.
+Louis and George were born 9 years apart.
+George and Nora were born 12 years apart.
+Louis and Mark were born 13 years apart.
+How many years apart were Mark and George born? Reply with only the number.",4,"[[4, 20], [4, 22]]",3,3,5,4,"1,17;4,22;5",0,0,8,"[[8, 20], [8, 22]]",0,[8],0,043-0-fulljoin,4,"[[4, 20], [4, 22]]",2,[4],1,043-0-oracle,4,"[[4, 20], [4, 22]]",2,[4],1,043-0-oracle,0,0,0,1,0,1,1
+043-1,43,sum+sum,"Mark and Louis were born 8 years apart.
+Mark and Nora were born 9 years apart.
+George and Nora were born 12 years apart.
+George and Louis were born 13 years apart.
+How many years apart were Mark and George born? Reply with only the number.",21,"[[3, 21], [5, 21]]",1,1,5,21,"1,17;5,21;5",0,0,,"[[4, 22], [8, 10]]",0,[],0,,21,"[[3, 21], [5, 21]]",2,[21],1,043-1-oracle,21,"[[3, 21], [5, 21]]",2,[21],1,043-1-oracle,0,0,0,1,0,1,1
+043-2,43,difference+difference,"Mark and Louis were born 8 years apart.
+Louis and George were born 9 years apart.
+Nora and Mark were born 12 years apart.
+George and Nora were born 13 years apart.
+How many years apart were Mark and George born? Reply with only the number.",1,"[[1, 25], [1, 17]]",4,1,1,1,"1,23;1,17;1",0,0,,"[[12, 14], [8, 10]]",0,[],0,,,"[[8, 38], [1, 17]]",1,[],0,,,"[[12, 25], [1, 17]]",1,[],0,,0,1,1,1,0,0,0
+044-0,44,sum+difference,"Alex and Chloe were born 5 years apart.
+Alex and Paul were born 4 years apart.
+Liam and Paul were born 10 years apart.
+Chloe and Liam were born 19 years apart.
+How many years apart were Liam and Alex born? Reply with only the number.",14,"[[6, 14], [14, 24]]",3,1,9,14,"1,9;5,15;9",0,0,,"[[4, 14], [11, 27]]",0,[],0,,14,"[[6, 14], [14, 24]]",2,[14],1,044-0-oracle,,"[[6, 14], [11, 29]]",1,[],0,,0,0,0,1,0,1,0
+044-1,44,sum+difference,"Paul and Liam were born 5 years apart.
+Alex and Paul were born 4 years apart.
+Liam and Chloe were born 10 years apart.
+Alex and Chloe were born 19 years apart.
+How many years apart were Liam and Alex born? Reply with only the number.",9,"[[1, 9], [9, 29]]",6,1,9,9,"1,9;9,29;9",1,1,,"[[6, 14], [6, 14]]",0,"[6, 14]",0,,9,"[[1, 9], [9, 29]]",2,[9],1,044-1-oracle,9,"[[1, 9], [9, 29]]",2,[9],1,044-1-oracle,0,0,1,1,0,1,1
+044-2,44,sum+difference,"Chloe and Liam were born 5 years apart.
+Paul and Liam were born 4 years apart.
+Chloe and Alex were born 10 years apart.
+Alex and Paul were born 19 years apart.
+How many years apart were Liam and Alex born? Reply with only the number.",15,"[[15, 23], [5, 15]]",5,1,14,15,"1,9;5,15;14",0,0,,"[[4, 15], [2, 12]]",0,[],0,,,"[[4, 34], [5, 15]]",1,[],0,,,"[[4, 34], [5, 15]]",1,[],0,,0,0,0,1,0,0,0
+045-0,45,sum+difference,"Henry and Iris were born 5 years apart.
+Henry and Ravi were born 9 years apart.
+Brian and Iris were born 4 years apart.
+Ravi and Brian were born 18 years apart.
+How many years apart were Henry and Brian born? Reply with only the number.",9,"[[9, 27], [1, 9]]",7,2,1,9,"1,13;1,9;1",0,0,,"[[4, 14], [4, 14]]",0,"[4, 14]",0,,9,"[[9, 27], [1, 9]]",2,[9],1,045-0-oracle,9,"[[9, 27], [1, 9]]",2,[9],1,045-0-oracle,0,0,0,1,0,1,1
+045-1,45,sum+difference,"Henry and Iris were born 5 years apart.
+Ravi and Brian were born 9 years apart.
+Ravi and Henry were born 4 years apart.
+Iris and Brian were born 18 years apart.
+How many years apart were Henry and Brian born? Reply with only the number.",13,"[[5, 13], [13, 23]]",5,5,5,13,"1,9;14,22;5",0,0,,"[[4, 14], [4, 14]]",0,"[4, 14]",0,,,"[[3, 13], [11, 23]]",0,[],0,,13,"[[5, 13], [13, 23]]",2,[13],1,045-1-oracle,0,0,0,1,0,0,1
+045-2,45,sum+difference,"Ravi and Brian were born 5 years apart.
+Henry and Ravi were born 9 years apart.
+Brian and Iris were born 4 years apart.
+Henry and Iris were born 18 years apart.
+How many years apart were Henry and Brian born? Reply with only the number.",14,"[[4, 14], [14, 22]]",5,4,4,14,"1,9;5,13;4",0,0,,"[[5, 13], [4, 14]]",0,[],0,,14,"[[4, 14], [14, 22]]",2,[14],1,045-2-oracle,14,"[[4, 14], [14, 22]]",2,[14],1,045-2-oracle,0,0,0,1,0,1,1
+046-0,46,difference+difference,"Nina and Tess were born 16 years apart.
+Sam and Tess were born 11 years apart.
+Nina and Maya were born 12 years apart.
+Maya and Sam were born 15 years apart.
+How many years apart were Maya and Tess born? Reply with only the number.",4,"[[4, 28], [4, 26]]",4,3,4,4,"16,28;4,26;4",0,0,,"[[12, 16], [11, 19]]",0,[],0,,4,"[[4, 28], [4, 26]]",2,[4],1,046-0-oracle,4,"[[4, 28], [4, 26]]",2,[4],1,046-0-oracle,1,0,1,1,0,1,1
+046-1,46,sum+sum,"Maya and Nina were born 16 years apart.
+Nina and Tess were born 11 years apart.
+Tess and Sam were born 12 years apart.
+Maya and Sam were born 15 years apart.
+How many years apart were Maya and Tess born? Reply with only the number.",27,"[[5, 27], [3, 27]]",4,5,27,27,"16,27;3,27;27",0,0,,"[[11, 27], [15, 17]]",0,[],0,,27,"[[5, 27], [3, 27]]",2,[27],1,046-1-oracle,27,"[[4, 27], [12, 27]]",0,[27],1,046-1-matchedjoin,0,0,1,1,0,1,1
+046-2,46,difference+difference,"Sam and Tess were born 16 years apart.
+Nina and Tess were born 11 years apart.
+Nina and Maya were born 12 years apart.
+Maya and Sam were born 15 years apart.
+How many years apart were Maya and Tess born? Reply with only the number.",1,"[[1, 23], [1, 31]]",4,3,12,1,"1,23;3,27;12",0,0,,"[[12, 34], [15, 17]]",0,[],0,,1,"[[1, 23], [1, 31]]",2,[1],1,046-2-oracle,,"[[1, 23], [4, 34]]",1,[],0,,0,0,0,1,0,1,0
+047-0,47,difference+difference,"Ruby and Simon were born 12 years apart.
+Adam and Simon were born 17 years apart.
+Adam and Noah were born 8 years apart.
+Noah and Ruby were born 3 years apart.
+How many years apart were Noah and Simon born? Reply with only the number.",9,"[[9, 15], [9, 25]]",12,5,12,9,"12,12;12,12;12",0,0,,"[[12, 18], [8, 25]]",0,[],0,,,"[[4, 16], [9, 25]]",1,[],0,,,"[[12, 18], [9, 25]]",1,[],0,,0,0,0,1,0,0,0
+047-1,47,sum+sum,"Adam and Simon were born 12 years apart.
+Ruby and Simon were born 17 years apart.
+Adam and Noah were born 8 years apart.
+Noah and Ruby were born 3 years apart.
+How many years apart were Noah and Simon born? Reply with only the number.",20,"[[14, 20], [4, 20]]",12,5,11,20,"12,22;5,11;11",0,0,22,"[[12, 22], [8, 22]]",0,[22],0,047-1-fulljoin,,"[[12, 22], [4, 20]]",1,[],0,,,"[[11, 23], [4, 20]]",1,[],0,,0,0,0,1,0,0,0
+047-2,47,difference+difference,"Noah and Ruby were born 12 years apart.
+Ruby and Simon were born 17 years apart.
+Simon and Adam were born 8 years apart.
+Noah and Adam were born 3 years apart.
+How many years apart were Noah and Simon born? Reply with only the number.",5,"[[5, 29], [5, 11]]",14,12,17,5,"12,29;5,11;17",0,0,12,"[[12, 22], [12, 18]]",0,[12],0,047-2-fulljoin,,"[[12, 29], [5, 11]]",1,[],0,,,"[[12, 29], [5, 11]]",1,[],0,,0,0,0,1,0,0,0
+048-0,48,sum+difference,"Laura and Rose were born 2 years apart.
+Lucy and Rose were born 18 years apart.
+Lucy and Daniel were born 7 years apart.
+Laura and Daniel were born 9 years apart.
+How many years apart were Rose and Daniel born? Reply with only the number.",11,"[[11, 25], [7, 11]]",1,1,1,11,"1,3;1,17;1",0,0,,"[[7, 11], [2, 16]]",0,[],0,,,"[[4, 32], [7, 11]]",1,[],0,,11,"[[11, 25], [7, 11]]",2,[11],1,048-0-oracle,0,0,0,1,0,0,1
+048-1,48,sum+difference,"Daniel and Lucy were born 2 years apart.
+Lucy and Rose were born 18 years apart.
+Laura and Daniel were born 7 years apart.
+Rose and Laura were born 9 years apart.
+How many years apart were Rose and Daniel born? Reply with only the number.",16,"[[16, 20], [2, 16]]",2,2,2,16,"1,3;2,16;2",0,0,,"[[18, 36], [9, 23]]",0,[],0,,16,"[[16, 20], [2, 16]]",2,[16],1,048-1-oracle,16,"[[16, 20], [2, 16]]",2,[16],1,048-1-oracle,0,0,0,1,0,1,1
+048-2,48,sum+difference,"Laura and Rose were born 2 years apart.
+Daniel and Lucy were born 18 years apart.
+Laura and Daniel were born 7 years apart.
+Rose and Lucy were born 9 years apart.
+How many years apart were Rose and Daniel born? Reply with only the number.",9,"[[9, 27], [5, 9]]",2,2,2,9,"1,3;2,16;2",0,0,,"[[7, 11], [2, 12]]",0,[],0,,9,"[[9, 27], [5, 9]]",2,[9],1,048-2-oracle,9,"[[9, 27], [5, 9]]",2,[9],1,048-2-oracle,0,0,0,1,0,1,1
+049-0,49,sum+difference,"David and Lucy were born 10 years apart.
+Kara and David were born 3 years apart.
+Maya and Kara were born 6 years apart.
+Lucy and Maya were born 19 years apart.
+How many years apart were Lucy and Kara born? Reply with only the number.",13,"[[13, 25], [7, 13]]",8,3,3,13,"10,16;7,13;3",0,0,,"[[6, 32], [4, 16]]",0,[],0,,13,"[[13, 25], [7, 13]]",2,[13],1,049-0-oracle,,"[[6, 32], [7, 13]]",1,[],0,,0,0,0,1,0,1,0
+049-1,49,sum+difference,"David and Lucy were born 10 years apart.
+Maya and Lucy were born 3 years apart.
+Maya and Kara were born 6 years apart.
+David and Kara were born 19 years apart.
+How many years apart were Lucy and Kara born? Reply with only the number.",9,"[[3, 9], [9, 29]]",9,3,13,9,"10,16;13,25;13",0,0,,"[[3, 9], [10, 16]]",1,[],0,,9,"[[3, 9], [9, 29]]",2,[9],1,049-1-oracle,9,"[[3, 9], [9, 29]]",2,[9],1,049-1-oracle,1,0,0,1,0,1,1
+049-2,49,sum+difference,"David and Lucy were born 10 years apart.
+Maya and Lucy were born 3 years apart.
+David and Kara were born 6 years apart.
+Maya and Kara were born 19 years apart.
+How many years apart were Lucy and Kara born? Reply with only the number.",16,"[[16, 22], [4, 16]]",9,7,16,16,"10,16;4,16;16",0,0,,"[[7, 13], [6, 18]]",0,[],0,,16,"[[16, 22], [4, 16]]",2,[16],1,049-2-oracle,16,"[[16, 22], [4, 16]]",2,[16],1,049-2-oracle,0,0,1,1,0,1,1
+050-0,50,sum+difference,"Abby and Adam were born 11 years apart.
+Will and Oscar were born 3 years apart.
+Adam and Oscar were born 6 years apart.
+Abby and Will were born 20 years apart.
+How many years apart were Abby and Oscar born? Reply with only the number.",17,"[[5, 17], [17, 23]]",11,6,17,17,"11,17;14,26;17",0,0,,"[[6, 18], [8, 14]]",0,[],0,,,"[[11, 17], [7, 23]]",0,[],0,,17,"[[5, 17], [17, 23]]",2,[17],1,050-0-oracle,0,0,1,1,0,0,1
+050-1,50,sum+difference,"Abby and Adam were born 11 years apart.
+Adam and Oscar were born 3 years apart.
+Abby and Will were born 6 years apart.
+Will and Oscar were born 20 years apart.
+How many years apart were Abby and Oscar born? Reply with only the number.",14,"[[8, 14], [14, 26]]",8,3,14,14,"11,14;14,26;14",0,0,,"[[3, 17], [8, 32]]",0,[],0,,14,"[[8, 14], [14, 26]]",2,[14],1,050-1-oracle,14,"[[8, 14], [14, 26]]",2,[14],1,050-1-oracle,0,0,1,1,0,1,1
+050-2,50,sum+difference,"Will and Oscar were born 11 years apart.
+Adam and Oscar were born 3 years apart.
+Abby and Adam were born 6 years apart.
+Abby and Will were born 20 years apart.
+How many years apart were Abby and Oscar born? Reply with only the number.",9,"[[3, 9], [9, 31]]",8,3,11,9,"1,17;14,26;11",0,0,,"[[3, 9], [11, 31]]",1,[],0,,9,"[[3, 9], [9, 31]]",2,[9],1,050-2-oracle,9,"[[3, 9], [9, 31]]",2,[9],1,050-2-oracle,0,0,0,1,0,1,1
+051-0,51,sum+difference,"Iris and Anna were born 8 years apart.
+Mia and Stella were born 20 years apart.
+Stella and Anna were born 9 years apart.
+Iris and Mia were born 3 years apart.
+How many years apart were Anna and Mia born? Reply with only the number.",11,"[[11, 29], [5, 11]]",8,3,6,11,"1,17;5,11;6",0,0,,"[[9, 11], [3, 13]]",0,[],0,,,"[[4, 34], [5, 11]]",1,[],0,,,"[[4, 34], [5, 11]]",1,[],0,,0,0,0,1,0,0,0
+051-1,51,sum+difference,"Stella and Anna were born 8 years apart.
+Iris and Anna were born 20 years apart.
+Mia and Stella were born 9 years apart.
+Iris and Mia were born 3 years apart.
+How many years apart were Anna and Mia born? Reply with only the number.",17,"[[1, 17], [17, 23]]",8,5,12,17,"1,17;11,29;12",0,0,,"[[8, 10], [3, 17]]",0,[],0,,,"[[1, 17], [6, 14]]",1,[],0,,,"[[4, 22], [7, 23]]",0,[],0,,0,0,0,1,0,0,0
+051-2,51,sum+difference,"Mia and Iris were born 8 years apart.
+Iris and Anna were born 20 years apart.
+Stella and Anna were born 9 years apart.
+Stella and Mia were born 3 years apart.
+How many years apart were Anna and Mia born? Reply with only the number.",12,"[[6, 12], [12, 28]]",11,3,11,12,"1,5;11,29;11",0,0,,"[[9, 15], [11, 29]]",0,[],0,,12,"[[6, 12], [12, 28]]",2,[12],1,051-2-oracle,12,"[[6, 12], [12, 28]]",2,[12],1,051-2-oracle,0,0,0,1,0,1,1
+052-0,52,sum+difference,"Ella and Alice were born 12 years apart.
+Eva and Simon were born 2 years apart.
+Simon and Alice were born 3 years apart.
+Eva and Ella were born 17 years apart.
+How many years apart were Eva and Alice born? Reply with only the number.",5,"[[5, 29], [1, 5]]",12,5,1,5,"1,23;1,5;1",0,0,,"[[12, 22], [3, 7]]",0,[],0,,5,"[[5, 29], [1, 5]]",2,[5],1,052-0-oracle,,"[[12, 22], [1, 5]]",1,[],0,,0,1,0,1,0,1,0
+052-1,52,sum+difference,"Eva and Ella were born 12 years apart.
+Simon and Alice were born 2 years apart.
+Ella and Alice were born 3 years apart.
+Eva and Simon were born 17 years apart.
+How many years apart were Eva and Alice born? Reply with only the number.",15,"[[9, 15], [15, 19]]",12,5,12,15,"12,12;15,19;12",0,0,,"[[3, 9], [12, 16]]",0,[],0,,,"[[9, 15], [7, 21]]",1,[],0,,,"[[6, 18], [11, 15]]",0,[],0,,0,0,0,1,0,0,0
+052-2,52,sum+difference,"Simon and Alice were born 12 years apart.
+Eva and Simon were born 2 years apart.
+Eva and Ella were born 3 years apart.
+Ella and Alice were born 17 years apart.
+How many years apart were Eva and Alice born? Reply with only the number.",14,"[[14, 20], [10, 14]]",12,2,12,14,"12,22;2,14;12",0,0,,"[[3, 7], [2, 6]]",0,[],0,,,"[[14, 20], [4, 16]]",1,[],0,,,"[[12, 20], [10, 14]]",1,[],0,,0,0,0,1,0,0,0
+053-0,53,sum+difference,"Paul and Liam were born 7 years apart.
+Paul and Tess were born 6 years apart.
+Alice and Tess were born 4 years apart.
+Alice and Liam were born 17 years apart.
+How many years apart were Paul and Alice born? Reply with only the number.",10,"[[10, 24], [2, 10]]",1,1,10,10,"7,17;2,10;10",0,0,,"[[7, 17], [4, 16]]",0,[],0,,10,"[[10, 24], [2, 10]]",2,[10],1,053-0-oracle,10,"[[10, 24], [2, 10]]",2,[10],1,053-0-oracle,0,0,1,1,0,1,1
+053-1,53,sum+difference,"Tess and Alice were born 7 years apart.
+Paul and Liam were born 6 years apart.
+Tess and Paul were born 4 years apart.
+Alice and Liam were born 17 years apart.
+How many years apart were Paul and Alice born? Reply with only the number.",11,"[[11, 23], [3, 11]]",9,3,7,11,"1,13;3,11;7",0,0,,"[[6, 28], [4, 10]]",0,[],0,,11,"[[11, 23], [3, 11]]",2,[11],1,053-1-oracle,11,"[[11, 23], [1, 11]]",1,[11],1,053-1-matchedjoin,0,0,0,1,0,1,1
+053-2,53,sum+difference,"Paul and Liam were born 7 years apart.
+Liam and Alice were born 6 years apart.
+Alice and Tess were born 4 years apart.
+Tess and Paul were born 17 years apart.
+How many years apart were Paul and Alice born? Reply with only the number.",13,"[[1, 13], [13, 21]]",7,8,13,13,"7,13;13,21;13",0,0,,"[[7, 19], [11, 21]]",0,[],0,,13,"[[1, 13], [13, 21]]",2,[13],1,053-2-oracle,13,"[[1, 13], [13, 21]]",2,[13],1,053-2-oracle,0,0,1,1,0,1,1
+054-0,54,difference+difference,"Laura and Eva were born 3 years apart.
+David and Laura were born 17 years apart.
+David and Carl were born 4 years apart.
+Eva and Carl were born 18 years apart.
+How many years apart were David and Eva born? Reply with only the number.",14,"[[14, 22], [14, 20]]",13,6,13,14,"1,7;13,21;13",0,0,,"[[4, 32], [11, 23]]",0,[],0,,,"[[6, 22], [14, 20]]",1,[],0,,,"[[8, 22], [14, 20]]",1,[],0,,0,0,0,1,0,0,0
+054-1,54,difference+difference,"Carl and Eva were born 3 years apart.
+David and Laura were born 17 years apart.
+David and Carl were born 4 years apart.
+Eva and Laura were born 18 years apart.
+How many years apart were David and Eva born? Reply with only the number.",1,"[[1, 7], [1, 35]]",7,1,1,1,"1,7;1,35;1",1,1,4,"[[4, 10], [4, 14]]",0,[4],0,054-1-fulljoin,1,"[[1, 7], [1, 35]]",2,[1],1,054-1-oracle,1,"[[1, 7], [1, 35]]",2,[1],1,054-1-oracle,0,1,1,1,0,1,1
+054-2,54,sum+sum,"Carl and Eva were born 3 years apart.
+Laura and Eva were born 17 years apart.
+David and Laura were born 4 years apart.
+Carl and David were born 18 years apart.
+How many years apart were David and Eva born? Reply with only the number.",21,"[[15, 21], [13, 21]]",12,8,17,21,"1,5;13,21;17",0,0,,"[[18, 24], [4, 21]]",0,[],0,,21,"[[15, 21], [13, 21]]",2,[21],1,054-2-oracle,21,"[[15, 21], [13, 21]]",2,[21],1,054-2-oracle,0,0,0,1,0,1,1
+055-0,55,sum+difference,"Kara and Nora were born 4 years apart.
+Nora and Ravi were born 19 years apart.
+Ryan and Kara were born 9 years apart.
+Ryan and Ravi were born 6 years apart.
+How many years apart were Kara and Ravi born? Reply with only the number.",15,"[[3, 15], [15, 23]]",12,5,10,15,"1,13;10,28;10",0,0,16,"[[4, 16], [4, 34]]",0,[4],0,055-0-fulljoin,15,"[[3, 15], [15, 23]]",2,[15],1,055-0-oracle,15,"[[3, 15], [15, 23]]",2,[15],1,055-0-oracle,0,0,0,1,0,1,1
+055-1,55,sum+difference,"Kara and Nora were born 4 years apart.
+Kara and Ryan were born 19 years apart.
+Ravi and Nora were born 9 years apart.
+Ryan and Ravi were born 6 years apart.
+How many years apart were Kara and Ravi born? Reply with only the number.",13,"[[13, 25], [5, 13]]",8,3,5,13,"1,23;5,13;5",0,0,,"[[6, 32], [4, 14]]",0,[],0,,,"[[13, 25], [2, 14]]",1,[],0,,13,"[[13, 25], [5, 13]]",2,[13],1,055-1-oracle,0,0,0,1,0,0,1
+055-2,55,sum+difference,"Nora and Ravi were born 4 years apart.
+Ryan and Ravi were born 19 years apart.
+Ryan and Kara were born 9 years apart.
+Kara and Nora were born 6 years apart.
+How many years apart were Kara and Ravi born? Reply with only the number.",10,"[[10, 28], [2, 10]]",4,3,12,10,"1,27;3,15;12",0,0,,"[[9, 29], [4, 16]]",0,[],0,,10,"[[10, 28], [2, 10]]",2,[10],1,055-2-oracle,,"[[4, 28], [2, 10]]",1,[],0,,0,0,0,1,0,1,0
+056-0,56,sum+difference,"Julia and Liam were born 4 years apart.
+Liam and Eric were born 16 years apart.
+Vera and Eric were born 3 years apart.
+Vera and Julia were born 9 years apart.
+How many years apart were Eric and Julia born? Reply with only the number.",12,"[[12, 20], [6, 12]]",6,6,6,12,"1,7;6,12;6",0,0,,"[[4, 28], [3, 15]]",0,[],0,,12,"[[12, 20], [6, 12]]",2,[12],1,056-0-oracle,12,"[[12, 20], [6, 12]]",2,[12],1,056-0-oracle,0,0,0,1,0,1,1
+056-1,56,sum+difference,"Vera and Eric were born 4 years apart.
+Liam and Eric were born 16 years apart.
+Julia and Liam were born 3 years apart.
+Vera and Julia were born 9 years apart.
+How many years apart were Eric and Julia born? Reply with only the number.",13,"[[13, 19], [5, 13]]",12,6,5,13,"1,7;5,13;5",0,0,4,"[[4, 10], [4, 14]]",0,[4],0,056-1-fulljoin,13,"[[13, 19], [5, 13]]",2,[13],1,056-1-oracle,,"[[4, 10], [5, 13]]",1,[],0,,0,0,0,1,0,1,0
+056-2,56,sum+difference,"Julia and Liam were born 4 years apart.
+Vera and Eric were born 16 years apart.
+Liam and Eric were born 3 years apart.
+Vera and Julia were born 9 years apart.
+How many years apart were Eric and Julia born? Reply with only the number.",7,"[[1, 7], [7, 25]]",5,3,6,7,"1,7;6,12;6",0,0,,"[[3, 11], [4, 12]]",0,[],0,,,"[[1, 7], [4, 25]]",1,[],0,,7,"[[1, 7], [7, 25]]",2,[7],1,056-2-oracle,0,0,0,1,0,0,1
+057-0,57,difference+difference,"Max and Eva were born 19 years apart.
+Amy and Abby were born 20 years apart.
+Amy and Eva were born 9 years apart.
+Max and Abby were born 8 years apart.
+How many years apart were Abby and Eva born? Reply with only the number.",11,"[[11, 27], [11, 29]]",11,11,19,11,"1,27;11,29;19",0,0,8,"[[8, 10], [8, 29]]",0,[8],0,057-0-fulljoin,11,"[[11, 27], [11, 29]]",2,[11],1,057-0-oracle,11,"[[11, 27], [11, 29]]",2,[11],1,057-0-oracle,1,1,0,1,0,1,1
+057-1,57,difference+difference,"Amy and Eva were born 19 years apart.
+Amy and Abby were born 20 years apart.
+Max and Eva were born 9 years apart.
+Max and Abby were born 8 years apart.
+How many years apart were Abby and Eva born? Reply with only the number.",1,"[[1, 17], [1, 39]]",1,1,1,17,"1,17;1,39;1",1,1,,"[[8, 10], [11, 39]]",0,[],0,,17,"[[1, 17], [1, 39]]",2,[1],1,057-1-oracle,17,"[[1, 17], [1, 39]]",2,[1],1,057-1-oracle,1,1,1,0,0,0,0
+057-2,57,sum+sum,"Abby and Max were born 19 years apart.
+Eva and Amy were born 20 years apart.
+Max and Eva were born 9 years apart.
+Amy and Abby were born 8 years apart.
+How many years apart were Abby and Eva born? Reply with only the number.",28,"[[10, 28], [12, 28]]",3,12,12,28,"1,27;12,28;12",0,0,,"[[9, 29], [8, 12]]",0,[],0,,4,"[[4, 28], [4, 12]]",0,[4],0,057-2-generated,28,"[[16, 28], [12, 28]]",1,[28],1,057-2-matchedjoin,0,0,0,1,0,0,1
+058-0,58,sum+difference,"Rose and Ella were born 9 years apart.
+Ruby and Jack were born 5 years apart.
+Rose and Jack were born 3 years apart.
+Ella and Ruby were born 17 years apart.
+How many years apart were Rose and Ruby born? Reply with only the number.",8,"[[8, 26], [2, 8]]",12,8,8,8,"1,15;2,8;8",0,0,,"[[7, 11], [3, 13]]",0,[],0,,8,"[[8, 26], [2, 8]]",2,[8],1,058-0-oracle,8,"[[8, 26], [2, 8]]",2,[8],1,058-0-oracle,0,1,1,1,0,1,1
+058-1,58,sum+difference,"Jack and Ruby were born 9 years apart.
+Ruby and Ella were born 5 years apart.
+Rose and Jack were born 3 years apart.
+Rose and Ella were born 17 years apart.
+How many years apart were Rose and Ruby born? Reply with only the number.",12,"[[12, 22], [6, 12]]",12,2,8,12,"1,13;2,8;8",0,0,8,"[[8, 22], [8, 14]]",0,[8],0,058-1-fulljoin,12,"[[12, 22], [6, 12]]",2,[12],1,058-1-oracle,,"[[12, 22], [4, 14]]",1,[],0,,1,0,0,1,0,1,0
+058-2,58,sum+difference,"Jack and Ruby were born 9 years apart.
+Jack and Rose were born 5 years apart.
+Ella and Ruby were born 3 years apart.
+Rose and Ella were born 17 years apart.
+How many years apart were Rose and Ruby born? Reply with only the number.",14,"[[14, 20], [4, 14]]",9,8,5,14,"1,7;2,8;5",0,0,11,"[[11, 23], [11, 19]]",0,[11],0,058-2-fulljoin,14,"[[14, 20], [4, 14]]",2,[14],1,058-2-oracle,14,"[[4, 20], [4, 14]]",1,[4],0,058-2-matchedjoin,0,0,0,1,0,1,1
+059-0,59,difference+difference,"Carl and Hannah were born 15 years apart.
+Carl and John were born 5 years apart.
+Ben and John were born 2 years apart.
+Hannah and Ben were born 18 years apart.
+How many years apart were Carl and Ben born? Reply with only the number.",3,"[[3, 33], [3, 7]]",12,3,7,3,"15,33;3,7;7",0,0,,"[[8, 22], [5, 9]]",0,[],0,,3,"[[3, 33], [3, 7]]",2,[3],1,059-0-oracle,3,"[[3, 33], [3, 7]]",2,[3],1,059-0-oracle,0,1,0,1,0,1,1
+059-1,59,sum+sum,"Hannah and Ben were born 15 years apart.
+Carl and Hannah were born 5 years apart.
+John and Carl were born 2 years apart.
+John and Ben were born 18 years apart.
+How many years apart were Carl and Ben born? Reply with only the number.",20,"[[10, 20], [16, 20]]",13,3,16,20,"15,15;16,20;16",0,0,,"[[5, 25], [8, 12]]",0,[],0,,20,"[[10, 20], [16, 20]]",2,[20],1,059-1-oracle,20,"[[10, 20], [16, 20]]",2,[20],1,059-1-oracle,0,0,0,1,0,1,1
+059-2,59,difference+difference,"Carl and Hannah were born 15 years apart.
+Carl and John were born 5 years apart.
+Ben and Hannah were born 2 years apart.
+John and Ben were born 18 years apart.
+How many years apart were Carl and Ben born? Reply with only the number.",13,"[[13, 17], [13, 23]]",12,3,13,13,"15,13;23,13;13",0,0,12,"[[8, 12], [12, 22]]",0,[12],0,059-2-fulljoin,13,"[[13, 17], [13, 23]]",2,[13],1,059-2-oracle,,"[[13, 17], [7, 23]]",1,[],0,,0,0,1,1,0,1,0
+060-0,60,sum+difference,"Wendy and Nora were born 7 years apart.
+Wendy and Sofia were born 8 years apart.
+Nora and Eric were born 19 years apart.
+Sofia and Eric were born 4 years apart.
+How many years apart were Wendy and Eric born? Reply with only the number.",12,"[[12, 26], [4, 12]]",11,11,11,12,"1,15;4,12;11",0,0,,"[[11, 27], [8, 16]]",0,[],0,,,"[[12, 26], [8, 16]]",1,[],0,,,"[[12, 26], [8, 16]]",1,[],0,,0,0,0,1,0,0,0
+060-1,60,sum+difference,"Sofia and Eric were born 7 years apart.
+Nora and Eric were born 8 years apart.
+Wendy and Nora were born 19 years apart.
+Wendy and Sofia were born 4 years apart.
+How many years apart were Wendy and Eric born? Reply with only the number.",11,"[[11, 27], [3, 11]]",11,11,15,11,"7,15;15,23;15",0,0,,"[[8, 27], [11, 15]]",0,[],0,,11,"[[11, 27], [1, 11]]",1,[11],1,060-1-generated,11,"[[11, 27], [1, 11]]",1,[11],1,060-1-generated,1,1,0,1,0,1,1
+060-2,60,sum+difference,"Nora and Eric were born 7 years apart.
+Wendy and Nora were born 8 years apart.
+Wendy and Sofia were born 19 years apart.
+Sofia and Eric were born 4 years apart.
+How many years apart were Wendy and Eric born? Reply with only the number.",15,"[[1, 15], [15, 23]]",16,11,15,15,"7,15;15,23;15",0,0,,"[[7, 23], [11, 27]]",0,[],0,,,"[[1, 15], [6, 14]]",1,[],0,,,"[[1, 15], [11, 27]]",1,[],0,,0,0,1,1,0,0,0
+061-0,61,sum+sum,"Colin and Anna were born 10 years apart.
+Colin and Wendy were born 14 years apart.
+Liam and Anna were born 5 years apart.
+Liam and Wendy were born 19 years apart.
+How many years apart were Anna and Wendy born? Reply with only the number.",24,"[[4, 24], [14, 24]]",9,4,24,24,"10,24;14,24;24",0,0,,"[[10, 24], [4, 14]]",0,[],0,,24,"[[4, 24], [14, 24]]",2,[24],1,061-0-oracle,24,"[[4, 24], [14, 24]]",2,[24],1,061-0-oracle,0,0,1,1,0,1,1
+061-1,61,difference+difference,"Liam and Anna were born 10 years apart.
+Anna and Colin were born 14 years apart.
+Wendy and Colin were born 5 years apart.
+Liam and Wendy were born 19 years apart.
+How many years apart were Anna and Wendy born? Reply with only the number.",9,"[[9, 19], [9, 29]]",9,5,14,9,"10,24;5,33;14",0,0,9,"[[9, 19], [9, 29]]",2,[9],1,061-1-oracle,9,"[[9, 19], [9, 29]]",2,[9],1,061-1-oracle,9,"[[9, 19], [9, 29]]",2,[9],1,061-1-oracle,1,0,0,1,1,1,1
+061-2,61,difference+difference,"Wendy and Liam were born 10 years apart.
+Colin and Wendy were born 14 years apart.
+Liam and Anna were born 5 years apart.
+Anna and Colin were born 19 years apart.
+How many years apart were Anna and Wendy born? Reply with only the number.",5,"[[5, 33], [5, 15]]",14,9,9,5,"10,24;5,15;9",0,0,8,"[[8, 10], [8, 18]]",0,[8],0,061-2-fulljoin,,"[[4, 33], [5, 15]]",1,[],0,,,"[[14, 33], [5, 15]]",1,[],0,,0,0,0,1,0,0,0
+062-0,62,difference+difference,"Julia and Vera were born 6 years apart.
+Carl and Vera were born 9 years apart.
+Liam and Julia were born 5 years apart.
+Carl and Liam were born 10 years apart.
+How many years apart were Liam and Vera born? Reply with only the number.",1,"[[1, 19], [1, 11]]",1,1,1,1,"1,19;1,11;1",1,1,,"[[6, 14], [3, 13]]",0,[],0,,1,"[[1, 19], [1, 11]]",2,[1],1,062-0-oracle,1,"[[1, 19], [1, 11]]",2,[1],1,062-0-oracle,1,1,1,1,0,1,1
+062-1,62,sum+sum,"Carl and Vera were born 6 years apart.
+Liam and Carl were born 9 years apart.
+Liam and Julia were born 5 years apart.
+Vera and Julia were born 10 years apart.
+How many years apart were Liam and Vera born? Reply with only the number.",15,"[[3, 15], [5, 15]]",4,1,5,15,"1,11;4,14;5",0,0,15,"[[9, 15], [5, 15]]",1,[15],1,062-1-fulljoin,15,"[[3, 15], [5, 15]]",2,[15],1,062-1-oracle,15,"[[3, 15], [5, 15]]",2,[15],1,062-1-oracle,0,0,0,1,1,1,1
+062-2,62,difference+difference,"Liam and Carl were born 6 years apart.
+Liam and Julia were born 9 years apart.
+Julia and Vera were born 5 years apart.
+Vera and Carl were born 10 years apart.
+How many years apart were Liam and Vera born? Reply with only the number.",4,"[[4, 16], [4, 14]]",4,3,4,4,"1,15;4,14;4",0,0,,"[[6, 16], [4, 14]]",1,[],0,,4,"[[4, 16], [4, 14]]",2,[4],1,062-2-oracle,4,"[[4, 16], [4, 14]]",2,[4],1,062-2-oracle,1,0,1,1,0,1,1
+063-0,63,sum+sum,"Wendy and Rose were born 9 years apart.
+Amy and Rose were born 15 years apart.
+Maya and Amy were born 4 years apart.
+Wendy and Maya were born 10 years apart.
+How many years apart were Maya and Rose born? Reply with only the number.",19,"[[1, 19], [11, 19]]",9,6,11,19,"10,28;11,19;11",0,0,,"[[10, 20], [15, 23]]",0,[],0,,19,"[[1, 19], [11, 19]]",2,[19],1,063-0-oracle,19,"[[1, 19], [11, 19]]",2,[19],1,063-0-oracle,0,0,0,1,0,1,1
+063-1,63,difference+difference,"Maya and Amy were born 9 years apart.
+Amy and Rose were born 15 years apart.
+Wendy and Rose were born 4 years apart.
+Wendy and Maya were born 10 years apart.
+How many years apart were Maya and Rose born? Reply with only the number.",6,"[[6, 14], [6, 24]]",6,2,10,6,"1,19;6,24;10",0,0,10,"[[10, 18], [10, 20]]",0,[10],0,063-1-fulljoin,6,"[[6, 14], [6, 24]]",2,[6],1,063-1-oracle,,"[[4, 14], [6, 24]]",1,[],0,,1,0,0,1,0,1,0
+063-2,63,difference+difference,"Maya and Amy were born 9 years apart.
+Wendy and Rose were born 15 years apart.
+Amy and Rose were born 4 years apart.
+Wendy and Maya were born 10 years apart.
+How many years apart were Maya and Rose born? Reply with only the number.",5,"[[5, 25], [5, 13]]",6,6,5,5,"1,19;5,13;5",0,0,,"[[10, 20], [4, 14]]",0,[],0,,5,"[[5, 25], [5, 13]]",2,[5],1,063-2-oracle,,"[[5, 25], [1, 13]]",1,[],0,,0,0,1,1,0,1,0
+064-0,64,difference+difference,"Isaac and Daniel were born 12 years apart.
+Joe and Blake were born 7 years apart.
+Daniel and Blake were born 16 years apart.
+Joe and Isaac were born 11 years apart.
+How many years apart were Isaac and Blake born? Reply with only the number.",4,"[[4, 18], [4, 28]]",4,5,5,4,"12,12;5,27;5",0,0,,"[[3, 11], [8, 24]]",0,[],0,,4,"[[4, 18], [4, 28]]",2,[4],1,064-0-oracle,4,"[[4, 18], [4, 28]]",2,[4],1,064-0-oracle,1,0,0,1,0,1,1
+064-1,64,difference+difference,"Daniel and Blake were born 12 years apart.
+Isaac and Daniel were born 7 years apart.
+Joe and Blake were born 16 years apart.
+Joe and Isaac were born 11 years apart.
+How many years apart were Isaac and Blake born? Reply with only the number.",5,"[[5, 27], [5, 19]]",4,4,5,5,"12,16;5,19;5",0,0,,"[[8, 30], [4, 18]]",0,[],0,,5,"[[5, 27], [5, 19]]",2,[5],1,064-1-oracle,5,"[[5, 27], [5, 19]]",2,[5],1,064-1-oracle,0,0,1,1,0,1,1
+064-2,64,sum+sum,"Isaac and Joe were born 12 years apart.
+Daniel and Blake were born 7 years apart.
+Isaac and Daniel were born 16 years apart.
+Blake and Joe were born 11 years apart.
+How many years apart were Isaac and Blake born? Reply with only the number.",23,"[[1, 23], [9, 23]]",3,5,5,23,"12,23;5,27;5",0,0,,"[[12, 34], [8, 24]]",0,[],0,,23,"[[1, 23], [9, 23]]",2,[23],1,064-2-oracle,23,"[[1, 23], [9, 23]]",2,[23],1,064-2-oracle,0,0,0,1,0,1,1
+065-0,65,sum+difference,"Rachel and George were born 5 years apart.
+Theo and Gina were born 4 years apart.
+Rachel and Theo were born 12 years apart.
+Gina and George were born 3 years apart.
+How many years apart were Theo and George born? Reply with only the number.",7,"[[7, 17], [1, 7]]",1,1,1,7,"1,9;1,7;1",0,0,,"[[8, 16], [3, 5]]",0,[],0,,7,"[[7, 17], [1, 7]]",2,[7],1,065-0-oracle,7,"[[7, 17], [1, 7]]",2,[7],1,065-0-oracle,0,0,0,1,0,1,1
+065-1,65,sum+difference,"Rachel and George were born 5 years apart.
+Theo and Rachel were born 4 years apart.
+George and Gina were born 12 years apart.
+Theo and Gina were born 3 years apart.
+How many years apart were Theo and George born? Reply with only the number.",9,"[[1, 9], [9, 15]]",1,1,9,9,"1,9;9,15;9",1,1,,"[[4, 12], [3, 9]]",0,[],0,,,"[[1, 9], [6, 18]]",1,[],0,,9,"[[1, 9], [9, 15]]",2,[9],1,065-1-oracle,0,0,1,1,0,0,1
+065-2,65,sum+difference,"Theo and Gina were born 5 years apart.
+Rachel and George were born 4 years apart.
+Rachel and Theo were born 12 years apart.
+Gina and George were born 3 years apart.
+How many years apart were Theo and George born? Reply with only the number.",8,"[[8, 16], [2, 8]]",2,1,5,8,"1,9;2,8;5",0,0,,"[[8, 16], [5, 11]]",1,[],0,,8,"[[8, 16], [2, 8]]",2,[8],1,065-2-oracle,,"[[4, 16], [2, 8]]",1,[],0,,0,0,0,1,0,1,0
+066-0,66,sum+sum,"Blake and George were born 15 years apart.
+Sam and George were born 10 years apart.
+Blake and Claire were born 8 years apart.
+Claire and Sam were born 13 years apart.
+How many years apart were Claire and George born? Reply with only the number.",23,"[[3, 23], [7, 23]]",3,3,5,23,"1,25;5,21;5",0,0,,"[[10, 36], [8, 18]]",0,[],0,,23,"[[3, 23], [7, 23]]",2,[23],1,066-0-oracle,,"[[3, 23], [4, 22]]",1,[],0,,0,0,0,1,0,1,0
+066-1,66,difference+difference,"Claire and Blake were born 15 years apart.
+Blake and George were born 10 years apart.
+George and Sam were born 8 years apart.
+Claire and Sam were born 13 years apart.
+How many years apart were Claire and George born? Reply with only the number.",5,"[[5, 21], [5, 25]]",3,3,15,5,"15,15;10,10;15",0,0,,"[[3, 13], [5, 15]]",0,[],0,,5,"[[5, 21], [5, 25]]",2,[5],1,066-1-oracle,,"[[8, 18], [5, 25]]",1,[],0,,0,0,0,1,0,1,0
+066-2,66,difference+difference,"Blake and George were born 15 years apart.
+Sam and George were born 10 years apart.
+Sam and Claire were born 8 years apart.
+Claire and Blake were born 13 years apart.
+How many years apart were Claire and George born? Reply with only the number.",2,"[[2, 18], [2, 28]]",3,3,13,2,"1,25;5,21;13",0,0,,"[[10, 26], [12, 38]]",0,[],0,,2,"[[2, 18], [2, 28]]",2,[2],1,066-2-oracle,2,"[[2, 18], [2, 28]]",2,[2],1,066-2-oracle,0,0,0,1,0,1,1
+067-0,67,difference+difference,"Grace and Alice were born 3 years apart.
+Brian and Grace were born 13 years apart.
+John and Brian were born 6 years apart.
+John and Alice were born 10 years apart.
+How many years apart were John and Grace born? Reply with only the number.",7,"[[7, 19], [7, 13]]",4,3,7,7,"1,7;3,13;7",0,0,,"[[4, 16], [4, 16]]",0,"[4, 16]",0,,7,"[[7, 19], [7, 13]]",2,[7],1,067-0-oracle,,"[[6, 20], [7, 13]]",1,[],0,,0,0,1,1,0,1,0
+067-1,67,sum+sum,"Alice and John were born 3 years apart.
+Alice and Grace were born 13 years apart.
+Brian and Grace were born 6 years apart.
+John and Brian were born 10 years apart.
+How many years apart were John and Grace born? Reply with only the number.",16,"[[4, 16], [10, 16]]",4,4,7,16,"1,7;7,19;7",0,0,,"[[10, 22], [8, 18]]",0,[],0,,16,"[[4, 16], [10, 16]]",2,[16],1,067-1-oracle,16,"[[4, 16], [10, 16]]",2,[16],1,067-1-oracle,0,0,0,1,0,1,1
+067-2,67,difference+difference,"Grace and Alice were born 3 years apart.
+John and Brian were born 13 years apart.
+John and Alice were born 6 years apart.
+Brian and Grace were born 10 years apart.
+How many years apart were John and Grace born? Reply with only the number.",3,"[[3, 23], [3, 9]]",4,3,1,3,"1,7;1,7;1",0,0,,"[[10, 16], [3, 9]]",1,[],0,,3,"[[3, 23], [3, 9]]",2,[3],1,067-2-oracle,3,"[[3, 23], [3, 9]]",2,[3],1,067-2-oracle,0,1,0,1,0,1,1
+068-0,68,difference+difference,"Sara and Leo were born 10 years apart.
+Leo and Theo were born 4 years apart.
+Theo and Eva were born 3 years apart.
+Sara and Eva were born 11 years apart.
+How many years apart were Leo and Eva born? Reply with only the number.",1,"[[1, 21], [1, 7]]",1,1,7,1,"10,14;1,7;7",0,0,4,"[[4, 18], [4, 10]]",0,[4],0,068-0-fulljoin,1,"[[1, 21], [1, 7]]",2,[1],1,068-0-oracle,1,"[[1, 21], [1, 7]]",2,[1],1,068-0-oracle,1,1,0,1,0,1,1
+068-1,68,difference+difference,"Eva and Sara were born 10 years apart.
+Leo and Theo were born 4 years apart.
+Leo and Sara were born 3 years apart.
+Theo and Eva were born 11 years apart.
+How many years apart were Leo and Eva born? Reply with only the number.",7,"[[7, 13], [7, 15]]",4,1,7,7,"1,13;7,15;7",0,0,,"[[3, 17], [4, 18]]",0,[],0,,,"[[7, 13], [4, 18]]",1,[],0,,,"[[7, 13], [4, 18]]",1,[],0,,0,0,1,1,0,0,0
+068-2,68,sum+sum,"Sara and Leo were born 10 years apart.
+Sara and Eva were born 4 years apart.
+Leo and Theo were born 3 years apart.
+Theo and Eva were born 11 years apart.
+How many years apart were Leo and Eva born? Reply with only the number.",14,"[[6, 14], [8, 14]]",7,7,14,14,"10,14;8,14;14",0,0,,"[[4, 16], [3, 17]]",0,[],0,,14,"[[6, 14], [4, 14]]",1,[14],1,068-2-generated,14,"[[6, 14], [4, 14]]",1,[14],1,068-2-generated,0,0,1,1,0,1,1
+069-0,69,sum+difference,"Emma and Emily were born 4 years apart.
+Carl and Emily were born 6 years apart.
+Carl and Oscar were born 13 years apart.
+Emma and Oscar were born 3 years apart.
+How many years apart were Emma and Carl born? Reply with only the number.",10,"[[10, 16], [2, 10]]",4,3,2,10,"1,7;2,10;2",0,0,,"[[3, 13], [4, 16]]",0,[],0,,10,"[[10, 16], [2, 10]]",2,[10],1,069-0-oracle,10,"[[10, 16], [2, 10]]",2,[10],1,069-0-oracle,0,0,0,1,0,1,1
+069-1,69,sum+difference,"Emily and Carl were born 4 years apart.
+Oscar and Emma were born 6 years apart.
+Emily and Emma were born 13 years apart.
+Oscar and Carl were born 3 years apart.
+How many years apart were Emma and Carl born? Reply with only the number.",9,"[[3, 9], [9, 17]]",2,1,6,9,"1,7;3,9;6",0,0,,"[[3, 9], [4, 22]]",1,[],0,,9,"[[3, 9], [9, 17]]",2,[9],1,069-1-oracle,9,"[[3, 9], [9, 17]]",2,[9],1,069-1-oracle,0,0,0,1,0,1,1
+069-2,69,sum+difference,"Emily and Carl were born 4 years apart.
+Oscar and Emma were born 6 years apart.
+Carl and Oscar were born 13 years apart.
+Emma and Emily were born 3 years apart.
+How many years apart were Emma and Carl born? Reply with only the number.",7,"[[7, 19], [1, 7]]",8,1,10,7,"1,7;10,16;10",0,0,,"[[6, 20], [8, 14]]",0,[],0,,,"[[4, 16], [1, 7]]",1,[],0,,,"[[4, 16], [1, 7]]",1,[],0,,0,0,0,1,0,0,0
+070-0,70,sum+difference,"Mark and Dean were born 12 years apart.
+Ivy and Sara were born 2 years apart.
+Mark and Sara were born 3 years apart.
+Ivy and Dean were born 7 years apart.
+How many years apart were Sara and Dean born? Reply with only the number.",9,"[[9, 15], [5, 9]]",5,1,7,9,"12,12;5,9;7",0,0,,"[[3, 15], [2, 12]]",0,[],0,,9,"[[9, 15], [5, 9]]",2,[9],1,070-0-oracle,9,"[[9, 15], [5, 9]]",2,[9],1,070-0-oracle,0,0,0,1,0,1,1
+070-1,70,sum+difference,"Sara and Ivy were born 12 years apart.
+Dean and Mark were born 2 years apart.
+Mark and Sara were born 3 years apart.
+Ivy and Dean were born 7 years apart.
+How many years apart were Sara and Dean born? Reply with only the number.",5,"[[1, 5], [5, 19]]",2,3,4,5,"12,12;4,10;4",0,0,7,"[[3, 7], [7, 21]]",0,[7],0,070-1-fulljoin,5,"[[1, 5], [5, 19]]",2,[5],1,070-1-oracle,5,"[[1, 5], [5, 19]]",2,[5],1,070-1-oracle,0,0,0,1,0,1,1
+070-2,70,sum+difference,"Sara and Mark were born 12 years apart.
+Dean and Mark were born 2 years apart.
+Dean and Ivy were born 3 years apart.
+Sara and Ivy were born 7 years apart.
+How many years apart were Sara and Dean born? Reply with only the number.",10,"[[10, 14], [4, 10]]",2,1,4,10,"12,12;4,10;4",0,0,,"[[1, 3], [4, 10]]",1,[],0,,10,"[[10, 14], [4, 10]]",2,[10],1,070-2-oracle,10,"[[10, 14], [4, 10]]",2,[10],1,070-2-oracle,0,0,0,1,0,1,1
+071-0,71,difference+difference,"Peter and Simon were born 5 years apart.
+Adam and Simon were born 20 years apart.
+Peter and Owen were born 9 years apart.
+Owen and Adam were born 16 years apart.
+How many years apart were Simon and Owen born? Reply with only the number.",4,"[[4, 14], [4, 36]]",4,7,5,4,"1,9;4,36;5",0,0,,"[[7, 11], [16, 24]]",0,[],0,,4,"[[4, 14], [4, 36]]",2,[4],1,071-0-oracle,4,"[[4, 14], [4, 36]]",2,[4],1,071-0-oracle,1,0,0,1,0,1,1
+071-1,71,difference+difference,"Owen and Peter were born 5 years apart.
+Adam and Simon were born 20 years apart.
+Adam and Owen were born 9 years apart.
+Peter and Simon were born 16 years apart.
+How many years apart were Simon and Owen born? Reply with only the number.",11,"[[11, 21], [11, 29]]",3,7,11,11,"1,11;7,25;11",0,0,,"[[16, 26], [9, 29]]",0,[],0,,11,"[[11, 21], [11, 29]]",2,[11],1,071-1-oracle,,"[[9, 21], [11, 29]]",1,[],0,,0,0,1,1,0,1,0
+071-2,71,sum+sum,"Peter and Simon were born 5 years apart.
+Owen and Peter were born 20 years apart.
+Simon and Adam were born 9 years apart.
+Owen and Adam were born 16 years apart.
+How many years apart were Simon and Owen born? Reply with only the number.",25,"[[15, 25], [7, 25]]",11,3,4,25,"1,9;4,12;4",0,0,,"[[7, 33], [9, 25]]",0,[],0,,25,"[[5, 25], [4, 25]]",0,[25],1,071-2-generated,25,"[[15, 25], [7, 25]]",2,[25],1,071-2-oracle,0,0,0,1,0,1,1
+072-0,72,difference+difference,"Rose and George were born 3 years apart.
+Blake and Sofia were born 14 years apart.
+George and Sofia were born 2 years apart.
+Blake and Rose were born 15 years apart.
+How many years apart were Rose and Sofia born? Reply with only the number.",1,"[[1, 29], [1, 5]]",9,3,1,1,"1,5;1,5;1",0,0,,"[[15, 19], [2, 6]]",0,[],0,,1,"[[1, 29], [1, 5]]",2,[1],1,072-0-oracle,1,"[[1, 29], [1, 5]]",2,[1],1,072-0-oracle,0,0,1,1,0,1,1
+072-1,72,difference+difference,"Rose and Blake were born 3 years apart.
+Rose and George were born 14 years apart.
+George and Sofia were born 2 years apart.
+Sofia and Blake were born 15 years apart.
+How many years apart were Rose and Sofia born? Reply with only the number.",12,"[[12, 18], [12, 16]]",11,3,12,12,"1,5;12,16;12",0,0,,"[[3, 31], [4, 16]]",0,[],0,,12,"[[12, 18], [12, 16]]",2,[12],1,072-1-oracle,,"[[12, 18], [4, 16]]",1,[],0,,0,0,1,1,0,1,0
+072-2,72,sum+sum,"George and Sofia were born 3 years apart.
+Rose and George were born 14 years apart.
+Blake and Sofia were born 2 years apart.
+Blake and Rose were born 15 years apart.
+How many years apart were Rose and Sofia born? Reply with only the number.",17,"[[13, 17], [11, 17]]",3,3,12,17,"1,5;11,17;12",0,0,7,"[[7, 11], [7, 21]]",0,[7],0,072-2-fulljoin,17,"[[13, 17], [11, 17]]",2,[17],1,072-2-oracle,17,"[[13, 17], [11, 17]]",2,[17],1,072-2-oracle,0,0,0,1,0,1,1
+073-0,73,sum+difference,"George and Kara were born 11 years apart.
+Sam and Helen were born 2 years apart.
+Helen and George were born 18 years apart.
+Kara and Sam were born 5 years apart.
+How many years apart were Helen and Kara born? Reply with only the number.",7,"[[7, 29], [3, 7]]",12,7,7,7,"11,29;3,7;7",0,0,,"[[18, 22], [8, 12]]",0,[],0,,7,"[[7, 29], [3, 7]]",2,[7],1,073-0-oracle,,"[[11, 29], [3, 7]]",1,[],0,,0,1,1,1,0,1,0
+073-1,73,sum+difference,"Helen and Sam were born 11 years apart.
+Kara and George were born 2 years apart.
+Helen and George were born 18 years apart.
+Kara and Sam were born 5 years apart.
+How many years apart were Helen and Kara born? Reply with only the number.",16,"[[16, 20], [6, 16]]",7,3,11,16,"11,7;13,23;11",0,0,,"[[18, 22], [11, 15]]",0,[],0,,16,"[[16, 20], [6, 16]]",2,[16],1,073-1-oracle,,"[[8, 20], [6, 16]]",1,[],0,,0,0,0,1,0,1,0
+073-2,73,sum+difference,"George and Kara were born 11 years apart.
+George and Helen were born 2 years apart.
+Helen and Sam were born 18 years apart.
+Kara and Sam were born 5 years apart.
+How many years apart were Helen and Kara born? Reply with only the number.",13,"[[9, 13], [13, 23]]",11,3,13,13,"11,13;13,23;13",0,0,11,"[[11, 15], [11, 13]]",0,[11],0,073-2-fulljoin,,"[[9, 13], [7, 23]]",1,[],0,,13,"[[9, 13], [13, 23]]",2,[13],1,073-2-oracle,0,0,1,1,0,0,1
+074-0,74,sum+sum,"Amy and Liam were born 11 years apart.
+Emily and Kara were born 13 years apart.
+Liam and Emily were born 9 years apart.
+Amy and Kara were born 7 years apart.
+How many years apart were Emily and Amy born? Reply with only the number.",20,"[[6, 20], [2, 20]]",2,2,11,20,"11,15;2,20;11",0,0,,"[[7, 19], [9, 11]]",0,[],0,,20,"[[6, 20], [2, 20]]",2,[20],1,074-0-oracle,20,"[[6, 20], [2, 20]]",2,[20],1,074-0-oracle,0,0,0,1,0,1,1
+074-1,74,difference+difference,"Kara and Emily were born 11 years apart.
+Liam and Amy were born 13 years apart.
+Liam and Emily were born 9 years apart.
+Amy and Kara were born 7 years apart.
+How many years apart were Emily and Amy born? Reply with only the number.",4,"[[4, 18], [4, 22]]",3,2,11,4,"11,11;4,22;11",0,0,,"[[7, 11], [9, 13]]",0,[],0,,4,"[[4, 18], [4, 22]]",2,[4],1,074-1-oracle,4,"[[4, 18], [4, 22]]",2,[4],1,074-1-oracle,0,0,0,1,0,1,1
+074-2,74,difference+difference,"Amy and Kara were born 11 years apart.
+Emily and Kara were born 13 years apart.
+Liam and Emily were born 9 years apart.
+Amy and Liam were born 7 years apart.
+How many years apart were Emily and Amy born? Reply with only the number.",2,"[[2, 24], [2, 16]]",2,2,2,2,"11,24;2,16;2",0,0,,"[[11, 15], [9, 23]]",0,[],0,,,"[[2, 24], [4, 16]]",1,[],0,,2,"[[2, 24], [2, 16]]",2,[2],1,074-2-oracle,1,1,1,1,0,0,1
+075-0,75,sum+difference,"Owen and Wendy were born 13 years apart.
+Tom and Paul were born 19 years apart.
+Owen and Paul were born 2 years apart.
+Tom and Wendy were born 4 years apart.
+How many years apart were Tom and Owen born? Reply with only the number.",17,"[[9, 17], [17, 21]]",6,6,15,17,"13,15;17,21;15",0,0,,"[[4, 8], [4, 8]]",0,"[4, 8]",0,,,"[[9, 17], [4, 16]]",1,[],0,,,"[[8, 18], [17, 21]]",1,[],0,,0,0,0,1,0,0,0
+075-1,75,sum+difference,"Owen and Paul were born 13 years apart.
+Tom and Paul were born 19 years apart.
+Owen and Wendy were born 2 years apart.
+Tom and Wendy were born 4 years apart.
+How many years apart were Tom and Owen born? Reply with only the number.",6,"[[2, 6], [6, 32]]",12,6,13,6,"13,17;6,32;13",0,0,4,"[[4, 8], [4, 32]]",0,[4],0,075-1-fulljoin,6,"[[2, 6], [6, 32]]",2,[6],1,075-1-oracle,6,"[[2, 6], [6, 32]]",2,[6],1,075-1-oracle,0,1,0,1,0,1,1
+075-2,75,sum+difference,"Owen and Wendy were born 13 years apart.
+Paul and Owen were born 19 years apart.
+Wendy and Tom were born 2 years apart.
+Tom and Paul were born 4 years apart.
+How many years apart were Tom and Owen born? Reply with only the number.",15,"[[11, 15], [15, 23]]",12,6,13,15,"13,13;15,23;13",0,0,8,"[[4, 8], [8, 12]]",0,[8],0,075-2-fulljoin,,"[[4, 16], [8, 30]]",0,[],0,,,"[[4, 16], [8, 30]]",0,[],0,,0,0,0,1,0,0,0
+076-0,76,difference+difference,"Nora and Iris were born 8 years apart.
+Isaac and Amy were born 20 years apart.
+Nora and Isaac were born 11 years apart.
+Iris and Amy were born 17 years apart.
+How many years apart were Amy and Nora born? Reply with only the number.",9,"[[9, 31], [9, 25]]",6,3,14,9,"1,19;3,25;14",0,0,,"[[11, 29], [17, 21]]",0,[],0,,,"[[4, 42], [9, 25]]",1,[],0,,,"[[4, 32], [9, 25]]",1,[],0,,0,0,0,1,0,0,0
+076-1,76,sum+sum,"Nora and Isaac were born 8 years apart.
+Isaac and Amy were born 20 years apart.
+Iris and Amy were born 11 years apart.
+Nora and Iris were born 17 years apart.
+How many years apart were Amy and Nora born? Reply with only the number.",28,"[[12, 28], [6, 28]]",9,3,6,28,"1,27;6,28;6",0,0,,"[[20, 36], [11, 17]]",0,[],0,,28,"[[12, 28], [4, 28]]",1,[28],1,076-1-generated,4,"[[4, 36], [4, 28]]",0,[4],0,076-1-matchedjoin,0,0,0,1,0,1,0
+076-2,76,difference+difference,"Isaac and Amy were born 8 years apart.
+Nora and Iris were born 20 years apart.
+Nora and Isaac were born 11 years apart.
+Iris and Amy were born 17 years apart.
+How many years apart were Amy and Nora born? Reply with only the number.",3,"[[3, 19], [3, 37]]",12,3,3,3,"1,15;3,37;3",0,0,,"[[11, 27], [17, 23]]",0,[],0,,3,"[[3, 19], [3, 37]]",2,[3],1,076-2-oracle,3,"[[3, 19], [3, 37]]",2,[3],1,076-2-oracle,0,1,1,1,0,1,1
+077-0,77,sum+difference,"Tom and Julia were born 10 years apart.
+Abby and Julia were born 20 years apart.
+Abby and Henry were born 8 years apart.
+Tom and Henry were born 2 years apart.
+How many years apart were Julia and Henry born? Reply with only the number.",12,"[[8, 12], [12, 28]]",12,12,12,12,"10,30;12,28;12",0,0,,"[[4, 16], [12, 28]]",1,[],0,,12,"[[8, 12], [12, 28]]",2,[12],1,077-0-oracle,12,"[[8, 12], [4, 12]]",1,[12],1,077-0-matchedjoin,1,1,1,1,0,1,1
+077-1,77,sum+difference,"Tom and Julia were born 10 years apart.
+Henry and Tom were born 20 years apart.
+Abby and Henry were born 8 years apart.
+Julia and Abby were born 2 years apart.
+How many years apart were Julia and Henry born? Reply with only the number.",10,"[[10, 30], [6, 10]]",14,12,10,10,"10,30;6,10;10",1,1,,"[[10, 30], [8, 12]]",1,[],0,,10,"[[10, 30], [6, 10]]",2,[10],1,077-1-oracle,10,"[[10, 30], [6, 10]]",2,[10],1,077-1-oracle,0,0,1,1,0,1,1
+077-2,77,sum+difference,"Henry and Tom were born 10 years apart.
+Henry and Abby were born 20 years apart.
+Julia and Tom were born 8 years apart.
+Julia and Abby were born 2 years apart.
+How many years apart were Julia and Henry born? Reply with only the number.",18,"[[2, 18], [18, 22]]",12,12,12,18,"10,30;18,22;12",0,0,,"[[12, 28], [12, 28]]",0,"[12, 28]",0,,18,"[[2, 18], [18, 22]]",2,[18],1,077-2-oracle,18,"[[2, 18], [18, 22]]",2,[18],1,077-2-oracle,0,0,0,1,0,1,1
+078-0,78,difference+difference,"Colin and Vera were born 3 years apart.
+Vera and Tess were born 10 years apart.
+Helen and Colin were born 18 years apart.
+Helen and Tess were born 11 years apart.
+How many years apart were Colin and Tess born? Reply with only the number.",7,"[[7, 29], [7, 13]]",7,1,7,7,"1,5;7,13;7",0,0,7,"[[7, 29], [7, 13]]",2,[7],1,078-0-oracle,7,"[[7, 29], [7, 13]]",2,[7],1,078-0-oracle,7,"[[7, 29], [7, 13]]",2,[7],1,078-0-oracle,1,0,1,1,1,1,1
+078-1,78,sum+sum,"Vera and Tess were born 3 years apart.
+Helen and Tess were born 10 years apart.
+Vera and Colin were born 18 years apart.
+Colin and Helen were born 11 years apart.
+How many years apart were Colin and Tess born? Reply with only the number.",21,"[[1, 21], [15, 21]]",3,3,7,21,"1,7;7,29;7",0,0,,"[[11, 29], [3, 39]]",0,[],0,,21,"[[1, 21], [15, 21]]",2,[21],1,078-1-oracle,21,"[[1, 21], [15, 21]]",2,[21],1,078-1-oracle,0,0,0,1,0,1,1
+078-2,78,difference+difference,"Helen and Tess were born 3 years apart.
+Colin and Vera were born 10 years apart.
+Tess and Vera were born 18 years apart.
+Colin and Helen were born 11 years apart.
+How many years apart were Colin and Tess born? Reply with only the number.",8,"[[8, 14], [8, 28]]",7,1,7,8,"1,5;7,29;7",0,0,,"[[11, 15], [10, 28]]",0,[],0,,,"[[8, 14], [4, 28]]",1,[],0,,,"[[4, 14], [8, 28]]",1,[],0,,0,0,0,1,0,0,0
+079-0,79,sum+difference,"Dean and Nora were born 3 years apart.
+Nora and Victor were born 15 years apart.
+Dean and Jack were born 10 years apart.
+Jack and Victor were born 2 years apart.
+How many years apart were Victor and Dean born? Reply with only the number.",12,"[[8, 12], [12, 18]]",12,5,12,12,"1,13;5,25;12",0,0,,"[[8, 12], [7, 13]]",1,[],0,,12,"[[8, 12], [12, 18]]",2,[12],1,079-0-oracle,,"[[4, 8], [12, 18]]",1,[],0,,1,0,1,1,0,1,0
+079-1,79,sum+difference,"Nora and Victor were born 3 years apart.
+Dean and Jack were born 15 years apart.
+Jack and Victor were born 10 years apart.
+Dean and Nora were born 2 years apart.
+How many years apart were Victor and Dean born? Reply with only the number.",5,"[[5, 25], [1, 5]]",3,3,4,5,"1,5;1,5;4",0,0,,"[[10, 20], [2, 8]]",0,[],0,,5,"[[5, 25], [1, 5]]",2,[5],1,079-1-oracle,,"[[10, 20], [1, 5]]",1,[],0,,0,0,0,1,0,1,0
+079-2,79,sum+difference,"Dean and Jack were born 3 years apart.
+Nora and Victor were born 15 years apart.
+Jack and Victor were born 10 years apart.
+Dean and Nora were born 2 years apart.
+How many years apart were Victor and Dean born? Reply with only the number.",13,"[[7, 13], [13, 17]]",5,3,8,13,"1,5;8,12;8",0,0,,"[[10, 20], [4, 16]]",0,[],0,,,"[[7, 13], [4, 32]]",1,[],0,,,"[[2, 16], [4, 32]]",0,[],0,,0,0,0,1,0,0,0
+080-0,80,sum+difference,"Felix and Leo were born 20 years apart.
+Alex and Theo were born 6 years apart.
+Theo and Leo were born 9 years apart.
+Alex and Felix were born 5 years apart.
+How many years apart were Theo and Felix born? Reply with only the number.",11,"[[1, 11], [11, 29]]",4,3,9,11,"1,11;4,14;9",0,0,,"[[4, 14], [9, 19]]",0,[],0,,,"[[1, 11], [4, 34]]",1,[],0,,,"[[1, 11], [4, 34]]",1,[],0,,0,0,0,1,0,0,0
+080-1,80,sum+difference,"Alex and Theo were born 20 years apart.
+Felix and Alex were born 6 years apart.
+Leo and Felix were born 9 years apart.
+Theo and Leo were born 5 years apart.
+How many years apart were Theo and Felix born? Reply with only the number.",14,"[[14, 26], [4, 14]]",10,3,4,14,"20,26;4,14;4",0,0,4,"[[4, 16], [4, 14]]",1,[4],0,080-1-generated,4,"[[4, 16], [4, 14]]",1,[4],0,080-1-generated,,"[[12, 24], [2, 14]]",0,[],0,,0,0,0,1,0,0,0
+080-2,80,sum+difference,"Felix and Alex were born 20 years apart.
+Felix and Leo were born 6 years apart.
+Theo and Leo were born 9 years apart.
+Theo and Alex were born 5 years apart.
+How many years apart were Theo and Felix born? Reply with only the number.",15,"[[15, 25], [3, 15]]",2,2,12,15,"1,29;3,15;12",0,0,20,"[[8, 20], [2, 20]]",0,[20],0,080-2-fulljoin,3,"[[3, 25], [3, 15]]",1,[3],0,080-2-generated,,"[[12, 28], [3, 15]]",1,[],0,,0,0,0,1,0,0,0
+081-0,81,sum+difference,"Kate and Beth were born 17 years apart.
+Blake and Owen were born 2 years apart.
+Kate and Blake were born 7 years apart.
+Beth and Owen were born 8 years apart.
+How many years apart were Beth and Blake born? Reply with only the number.",10,"[[6, 10], [10, 24]]",9,1,8,10,"17,7;15,1;8",0,0,,"[[8, 12], [7, 27]]",0,[],0,,10,"[[6, 10], [10, 24]]",2,[10],1,081-0-oracle,,"[[2, 10], [7, 27]]",0,[],0,,0,0,0,1,0,1,0
+081-1,81,sum+difference,"Kate and Beth were born 17 years apart.
+Owen and Beth were born 2 years apart.
+Owen and Blake were born 7 years apart.
+Kate and Blake were born 8 years apart.
+How many years apart were Beth and Blake born? Reply with only the number.",9,"[[5, 9], [9, 25]]",1,3,1,9,"1,5;1,15;1",0,0,,"[[2, 12], [8, 10]]",0,[],0,,9,"[[5, 9], [9, 25]]",2,[9],1,081-1-oracle,9,"[[5, 9], [9, 25]]",2,[9],1,081-1-oracle,0,0,0,1,0,1,1
+081-2,81,sum+difference,"Kate and Beth were born 17 years apart.
+Blake and Kate were born 2 years apart.
+Owen and Blake were born 7 years apart.
+Beth and Owen were born 8 years apart.
+How many years apart were Beth and Blake born? Reply with only the number.",15,"[[1, 15], [15, 19]]",3,3,9,15,"17,17;9,9;9",0,0,,"[[8, 22], [4, 12]]",0,[],0,,,"[[1, 15], [4, 20]]",1,[],0,,,"[[2, 14], [4, 20]]",0,[],0,,0,0,0,1,0,0,0
+082-0,82,sum+difference,"Emily and Frank were born 8 years apart.
+John and Oscar were born 6 years apart.
+Oscar and Emily were born 17 years apart.
+Frank and John were born 3 years apart.
+How many years apart were Oscar and Frank born? Reply with only the number.",9,"[[9, 25], [3, 9]]",8,3,9,9,"1,15;3,9;9",0,0,,"[[17, 23], [6, 12]]",0,[],0,,,"[[8, 26], [3, 9]]",1,[],0,,9,"[[9, 25], [3, 9]]",2,[9],1,082-0-oracle,0,0,1,1,0,0,1
+082-1,82,sum+difference,"Oscar and Emily were born 8 years apart.
+Frank and John were born 6 years apart.
+Oscar and John were born 17 years apart.
+Frank and Emily were born 3 years apart.
+How many years apart were Oscar and Frank born? Reply with only the number.",11,"[[5, 11], [11, 23]]",8,3,11,11,"1,11;11,23;11",0,0,,"[[8, 14], [17, 23]]",0,[],0,,,"[[5, 11], [4, 28]]",1,[],0,,11,"[[5, 11], [11, 23]]",2,[11],1,082-1-oracle,0,0,1,1,0,0,1
+082-2,82,sum+difference,"Oscar and Emily were born 8 years apart.
+Frank and Emily were born 6 years apart.
+John and Frank were born 17 years apart.
+John and Oscar were born 3 years apart.
+How many years apart were Oscar and Frank born? Reply with only the number.",14,"[[2, 14], [14, 20]]",8,2,14,14,"1,15;14,20;14",0,0,,"[[8, 14], [8, 14]]",0,"[8, 14]",0,,14,"[[2, 14], [14, 20]]",2,[14],1,082-2-oracle,14,"[[2, 14], [14, 20]]",2,[14],1,082-2-oracle,0,0,1,1,0,1,1
+083-0,83,sum+difference,"Stella and Owen were born 13 years apart.
+Eric and Jack were born 8 years apart.
+Owen and Eric were born 2 years apart.
+Stella and Jack were born 3 years apart.
+How many years apart were Eric and Stella born? Reply with only the number.",11,"[[11, 15], [5, 11]]",3,1,1,11,"13,15;1,5;1",0,0,,"[[2, 6], [4, 12]]",0,[],0,,,"[[11, 15], [4, 12]]",1,[],0,,,"[[2, 6], [4, 12]]",0,[],0,,0,0,0,1,0,0,0
+083-1,83,sum+difference,"Stella and Owen were born 13 years apart.
+Eric and Owen were born 8 years apart.
+Stella and Jack were born 2 years apart.
+Jack and Eric were born 3 years apart.
+How many years apart were Eric and Stella born? Reply with only the number.",5,"[[5, 21], [1, 5]]",3,1,5,5,"13,21;1,5;5",0,0,,"[[4, 12], [3, 7]]",0,[],0,,,"[[4, 20], [1, 5]]",1,[],0,,1,"[[1, 21], [1, 5]]",1,[1],0,083-1-matchedjoin,0,0,1,1,0,0,0
+083-2,83,sum+difference,"Jack and Eric were born 13 years apart.
+Eric and Owen were born 8 years apart.
+Stella and Owen were born 2 years apart.
+Stella and Jack were born 3 years apart.
+How many years apart were Eric and Stella born? Reply with only the number.",10,"[[6, 10], [10, 16]]",3,5,5,10,"1,5;5,11;5",0,0,,"[[8, 12], [3, 13]]",0,[],0,,4,"[[4, 12], [4, 10]]",0,[4],0,083-2-generated,4,"[[4, 12], [4, 16]]",0,[4],0,083-2-matchedjoin,0,0,0,1,0,0,0
+084-0,84,sum+difference,"Sam and John were born 6 years apart.
+Olivia and Sam were born 19 years apart.
+Tim and John were born 5 years apart.
+Tim and Olivia were born 8 years apart.
+How many years apart were Tim and Sam born? Reply with only the number.",11,"[[11, 27], [1, 11]]",3,1,1,11,"1,11;1,11;1",0,0,,"[[8, 27], [6, 16]]",0,[],0,,,"[[4, 12], [1, 11]]",1,[],0,,11,"[[11, 27], [1, 11]]",2,[11],1,084-0-oracle,0,0,0,1,0,0,1
+084-1,84,sum+difference,"Sam and John were born 6 years apart.
+Olivia and Sam were born 19 years apart.
+Tim and Olivia were born 5 years apart.
+Tim and John were born 8 years apart.
+How many years apart were Tim and Sam born? Reply with only the number.",14,"[[14, 24], [2, 14]]",13,3,3,14,"1,11;3,13;3",0,0,8,"[[8, 10], [8, 18]]",0,[8],0,084-1-fulljoin,,"[[11, 29], [2, 14]]",1,[],0,,14,"[[14, 24], [2, 14]]",2,[14],1,084-1-oracle,0,0,0,1,0,0,1
+084-2,84,sum+difference,"Olivia and Tim were born 6 years apart.
+Olivia and Sam were born 19 years apart.
+John and Sam were born 5 years apart.
+Tim and John were born 8 years apart.
+How many years apart were Tim and Sam born? Reply with only the number.",13,"[[13, 25], [3, 13]]",6,3,13,13,"1,13;3,13;13",0,0,,"[[6, 32], [8, 18]]",0,[],0,,13,"[[13, 25], [3, 13]]",2,[13],1,084-2-oracle,13,"[[13, 25], [3, 13]]",2,[13],1,084-2-oracle,0,0,1,1,0,1,1
+085-0,85,sum+sum,"Finn and Sara were born 3 years apart.
+Victor and Sara were born 9 years apart.
+Amy and Finn were born 13 years apart.
+Victor and Amy were born 7 years apart.
+How many years apart were Amy and Sara born? Reply with only the number.",16,"[[2, 16], [10, 16]]",3,4,6,16,"1,5;6,20;6",0,0,4,"[[4, 10], [4, 22]]",0,[4],0,085-0-fulljoin,16,"[[2, 16], [10, 16]]",2,[16],1,085-0-oracle,16,"[[2, 16], [10, 16]]",2,[16],1,085-0-oracle,0,0,0,1,0,1,1
+085-1,85,difference+difference,"Finn and Sara were born 3 years apart.
+Victor and Sara were born 9 years apart.
+Amy and Victor were born 13 years apart.
+Finn and Amy were born 7 years apart.
+How many years apart were Amy and Sara born? Reply with only the number.",4,"[[4, 22], [4, 10]]",4,2,6,4,"1,5;6,20;6",0,0,,"[[4, 22], [3, 17]]",1,[],0,,4,"[[4, 22], [4, 10]]",2,[4],1,085-1-oracle,4,"[[4, 22], [4, 10]]",2,[4],1,085-1-oracle,1,0,0,1,0,1,1
+085-2,85,difference+difference,"Finn and Sara were born 3 years apart.
+Amy and Finn were born 9 years apart.
+Amy and Victor were born 13 years apart.
+Sara and Victor were born 7 years apart.
+How many years apart were Amy and Sara born? Reply with only the number.",6,"[[6, 20], [6, 12]]",4,2,6,6,"1,13;6,12;6",0,0,4,"[[4, 20], [4, 12]]",0,[4],0,085-2-fulljoin,,"[[4, 20], [6, 12]]",1,[],0,,6,"[[6, 20], [6, 12]]",2,[6],1,085-2-oracle,0,0,1,1,0,0,1
+086-0,86,difference+difference,"Ruby and Sara were born 19 years apart.
+Sara and Nina were born 7 years apart.
+Henry and Ruby were born 16 years apart.
+Nina and Henry were born 4 years apart.
+How many years apart were Ruby and Nina born? Reply with only the number.",12,"[[12, 26], [12, 20]]",12,5,12,12,"1,26;12,20;12",0,0,,"[[3, 11], [8, 24]]",0,[],0,,,"[[12, 26], [8, 24]]",1,[],0,,12,"[[12, 26], [12, 20]]",2,[12],1,086-0-oracle,1,0,1,1,0,0,1
+086-1,86,sum+sum,"Ruby and Sara were born 19 years apart.
+Henry and Nina were born 7 years apart.
+Henry and Ruby were born 16 years apart.
+Nina and Sara were born 4 years apart.
+How many years apart were Ruby and Nina born? Reply with only the number.",23,"[[15, 23], [9, 23]]",12,8,23,23,"1,23;9,23;23",0,0,,"[[4, 12], [8, 24]]",0,[],0,,23,"[[1, 23], [9, 23]]",1,[23],1,086-1-generated,23,"[[15, 23], [9, 23]]",2,[23],1,086-1-oracle,0,0,1,1,0,1,1
+086-2,86,difference+difference,"Ruby and Sara were born 19 years apart.
+Henry and Nina were born 7 years apart.
+Nina and Sara were born 16 years apart.
+Henry and Ruby were born 4 years apart.
+How many years apart were Ruby and Nina born? Reply with only the number.",3,"[[3, 35], [3, 11]]",9,12,11,3,"1,35;3,11;11",0,0,,"[[16, 22], [4, 10]]",0,[],0,,,"[[4, 34], [3, 11]]",1,[],0,,3,"[[3, 35], [3, 11]]",2,[3],1,086-2-oracle,0,0,0,1,0,0,1
+087-0,87,difference+difference,"Joe and Oliver were born 14 years apart.
+Ben and Joe were born 12 years apart.
+Ben and Nora were born 4 years apart.
+Oliver and Nora were born 6 years apart.
+How many years apart were Joe and Nora born? Reply with only the number.",8,"[[8, 20], [8, 16]]",2,2,10,8,"14,26;8,16;10",0,0,,"[[6, 18], [12, 20]]",0,[],0,,8,"[[8, 20], [8, 16]]",2,[8],1,087-0-oracle,8,"[[8, 20], [8, 16]]",2,[8],1,087-0-oracle,0,0,0,1,0,1,1
+087-1,87,sum+sum,"Oliver and Nora were born 14 years apart.
+Ben and Joe were born 12 years apart.
+Joe and Oliver were born 4 years apart.
+Ben and Nora were born 6 years apart.
+How many years apart were Joe and Nora born? Reply with only the number.",18,"[[10, 18], [6, 18]]",8,2,18,18,"14,18;6,18;18",0,0,,"[[4, 12], [6, 18]]",1,[],0,,18,"[[10, 18], [6, 18]]",2,[18],1,087-1-oracle,18,"[[10, 18], [6, 18]]",2,[18],1,087-1-oracle,0,0,1,1,0,1,1
+087-2,87,difference+difference,"Joe and Oliver were born 14 years apart.
+Nora and Oliver were born 12 years apart.
+Ben and Nora were born 4 years apart.
+Joe and Ben were born 6 years apart.
+How many years apart were Joe and Nora born? Reply with only the number.",2,"[[2, 26], [2, 10]]",2,2,10,2,"14,26;2,10;10",0,0,,"[[14, 26], [6, 18]]",0,[],0,,2,"[[2, 26], [2, 10]]",2,[2],1,087-2-oracle,,"[[4, 26], [2, 10]]",1,[],0,,1,1,0,1,0,1,0
+088-0,88,sum+difference,"Jack and Theo were born 20 years apart.
+Anna and Lucy were born 2 years apart.
+Lucy and Theo were born 5 years apart.
+Jack and Anna were born 13 years apart.
+How many years apart were Theo and Anna born? Reply with only the number.",7,"[[7, 33], [3, 7]]",8,3,3,7,"1,39;3,7;3",0,0,,"[[4, 30], [5, 9]]",0,[],0,,7,"[[7, 33], [3, 7]]",2,[7],1,088-0-oracle,7,"[[7, 33], [3, 7]]",2,[7],1,088-0-oracle,0,0,0,1,0,1,1
+088-1,88,sum+difference,"Lucy and Theo were born 20 years apart.
+Anna and Lucy were born 2 years apart.
+Jack and Theo were born 5 years apart.
+Jack and Anna were born 13 years apart.
+How many years apart were Theo and Anna born? Reply with only the number.",18,"[[8, 18], [18, 22]]",8,7,17,18,"20,30;15,19;17",0,0,,"[[7, 17], [8, 12]]",0,[],0,,18,"[[8, 18], [18, 22]]",2,[18],1,088-1-oracle,,"[[8, 18], [4, 40]]",1,[],0,,0,0,0,1,0,1,0
+088-2,88,sum+difference,"Anna and Lucy were born 20 years apart.
+Jack and Theo were born 2 years apart.
+Lucy and Theo were born 5 years apart.
+Jack and Anna were born 13 years apart.
+How many years apart were Theo and Anna born? Reply with only the number.",15,"[[11, 15], [15, 25]]",8,3,8,15,"1,15;3,7;8",0,0,,"[[4, 8], [5, 15]]",0,[],0,,15,"[[11, 15], [15, 25]]",2,[15],1,088-2-oracle,15,"[[11, 15], [15, 25]]",2,[15],1,088-2-oracle,0,0,0,1,0,1,1
+089-0,89,difference+difference,"Ben and Peter were born 13 years apart.
+Theo and Ben were born 12 years apart.
+Sam and Peter were born 16 years apart.
+Theo and Sam were born 17 years apart.
+How many years apart were Peter and Theo born? Reply with only the number.",1,"[[1, 25], [1, 33]]",1,1,1,1,"13,1;1,33;1",0,0,,"[[4, 22], [8, 42]]",0,[],0,,1,"[[1, 25], [1, 33]]",2,[1],1,089-0-oracle,1,"[[1, 25], [1, 33]]",2,[1],1,089-0-oracle,1,1,1,1,0,1,1
+089-1,89,difference+difference,"Theo and Ben were born 13 years apart.
+Theo and Sam were born 12 years apart.
+Sam and Peter were born 16 years apart.
+Ben and Peter were born 17 years apart.
+How many years apart were Peter and Theo born? Reply with only the number.",4,"[[4, 30], [4, 28]]",1,1,4,4,"13,29;4,28;4",0,0,,"[[8, 42], [12, 16]]",0,[],0,,4,"[[4, 30], [4, 28]]",2,[4],1,089-1-oracle,4,"[[4, 30], [4, 28]]",2,[4],1,089-1-oracle,0,0,1,1,0,1,1
+089-2,89,sum+sum,"Ben and Peter were born 13 years apart.
+Sam and Peter were born 12 years apart.
+Theo and Ben were born 16 years apart.
+Theo and Sam were born 17 years apart.
+How many years apart were Peter and Theo born? Reply with only the number.",29,"[[3, 29], [5, 29]]",1,3,29,29,"13,29;5,29;29",0,0,,"[[8, 24], [12, 17]]",0,[],0,,,"[[3, 29], [12, 22]]",1,[],0,,29,"[[3, 29], [12, 29]]",1,[29],1,089-2-matchedjoin,0,0,1,1,0,0,1
+090-0,90,sum+difference,"Jack and Tess were born 9 years apart.
+Tess and John were born 19 years apart.
+Rose and Jack were born 7 years apart.
+John and Rose were born 3 years apart.
+How many years apart were Rose and Tess born? Reply with only the number.",16,"[[16, 22], [2, 16]]",11,12,4,16,"1,25;4,10;4",0,0,11,"[[11, 25], [7, 11]]",0,[11],0,090-0-fulljoin,,"[[4, 22], [2, 16]]",1,[],0,,,"[[11, 25], [2, 16]]",1,[],0,,0,0,0,1,0,0,0
+090-1,90,sum+difference,"Rose and John were born 9 years apart.
+Jack and Rose were born 19 years apart.
+Jack and Tess were born 7 years apart.
+Tess and John were born 3 years apart.
+How many years apart were Rose and Tess born? Reply with only the number.",12,"[[6, 12], [12, 26]]",12,2,12,12,"1,17;12,26;12",0,0,15,"[[3, 15], [11, 15]]",0,[15],0,090-1-fulljoin,12,"[[4, 12], [12, 26]]",1,[12],1,090-1-generated,12,"[[4, 12], [12, 26]]",1,[12],1,090-1-generated,1,0,1,1,0,1,1
+090-2,90,sum+difference,"John and Tess were born 9 years apart.
+John and Rose were born 19 years apart.
+Jack and Tess were born 7 years apart.
+Jack and Rose were born 3 years apart.
+How many years apart were Rose and Tess born? Reply with only the number.",10,"[[10, 28], [4, 10]]",11,12,4,10,"1,27;4,10;4",0,0,,"[[12, 26], [3, 11]]",0,[],0,,10,"[[10, 28], [4, 10]]",2,[10],1,090-2-oracle,10,"[[10, 28], [4, 10]]",2,[10],1,090-2-oracle,0,0,0,1,0,1,1
+091-0,91,sum+sum,"Iris and John were born 18 years apart.
+Carl and Gina were born 16 years apart.
+Gina and Iris were born 15 years apart.
+Carl and John were born 17 years apart.
+How many years apart were John and Gina born? Reply with only the number.",33,"[[1, 33], [3, 33]]",2,1,2,33,"1,35;2,32;2",0,0,,"[[16, 18], [15, 33]]",0,[],0,,33,"[[1, 33], [3, 33]]",2,[33],1,091-0-oracle,33,"[[1, 33], [3, 33]]",2,[33],1,091-0-oracle,0,0,0,1,0,1,1
+091-1,91,difference+difference,"Iris and John were born 18 years apart.
+Carl and Gina were born 16 years apart.
+Carl and John were born 15 years apart.
+Gina and Iris were born 17 years apart.
+How many years apart were John and Gina born? Reply with only the number.",1,"[[1, 31], [1, 35]]",2,2,1,1,"1,33;1,33;1",0,0,17,"[[15, 17], [15, 19]]",0,[15],0,091-1-fulljoin,1,"[[1, 31], [1, 35]]",2,[1],1,091-1-oracle,1,"[[1, 31], [1, 35]]",2,[1],1,091-1-oracle,0,0,1,1,0,1,1
+091-2,91,difference+difference,"Gina and Iris were born 18 years apart.
+John and Iris were born 16 years apart.
+Gina and Carl were born 15 years apart.
+Carl and John were born 17 years apart.
+How many years apart were John and Gina born? Reply with only the number.",2,"[[2, 32], [2, 34]]",2,2,2,2,"1,33;2,34;2",0,0,16,"[[16, 18], [16, 20]]",0,[16],0,091-2-fulljoin,32,"[[2, 32], [4, 32]]",1,[32],0,091-2-generated,2,"[[2, 32], [2, 34]]",2,[2],1,091-2-oracle,1,1,1,1,0,0,1
+092-0,92,difference+difference,"Abby and Sara were born 11 years apart.
+Ravi and Sara were born 9 years apart.
+Ella and Abby were born 2 years apart.
+Ravi and Ella were born 18 years apart.
+How many years apart were Ella and Sara born? Reply with only the number.",9,"[[9, 27], [9, 13]]",7,7,11,9,"11,29;9,13;11",0,0,,"[[7, 11], [2, 4]]",0,[],0,,9,"[[9, 27], [9, 13]]",2,[9],1,092-0-oracle,9,"[[9, 27], [9, 13]]",2,[9],1,092-0-oracle,0,0,0,1,0,1,1
+092-1,92,difference+difference,"Ravi and Sara were born 11 years apart.
+Ella and Abby were born 9 years apart.
+Abby and Sara were born 2 years apart.
+Ravi and Ella were born 18 years apart.
+How many years apart were Ella and Sara born? Reply with only the number.",7,"[[7, 29], [7, 11]]",7,7,11,7,"11,29;7,11;11",0,0,,"[[11, 29], [2, 16]]",0,[],0,,7,"[[7, 29], [7, 11]]",2,[7],1,092-1-oracle,7,"[[7, 29], [7, 11]]",2,[7],1,092-1-oracle,1,1,0,1,0,1,1
+092-2,92,sum+sum,"Abby and Sara were born 11 years apart.
+Ella and Abby were born 9 years apart.
+Ravi and Sara were born 2 years apart.
+Ravi and Ella were born 18 years apart.
+How many years apart were Ella and Sara born? Reply with only the number.",20,"[[16, 20], [2, 20]]",16,7,11,20,"11,15;2,20;11",0,0,,"[[12, 16], [9, 13]]",0,[],0,,20,"[[16, 20], [2, 20]]",2,[20],1,092-2-oracle,20,"[[16, 20], [2, 20]]",2,[20],1,092-2-oracle,0,0,0,1,0,1,1
+093-0,93,sum+difference,"Amy and Olivia were born 18 years apart.
+Stella and Olivia were born 2 years apart.
+Amy and John were born 6 years apart.
+Stella and John were born 10 years apart.
+How many years apart were Stella and Amy born? Reply with only the number.",16,"[[4, 16], [16, 20]]",8,4,8,16,"1,11;8,20;8",0,0,,"[[8, 12], [2, 14]]",0,[],0,,4,"[[4, 16], [4, 20]]",1,[4],0,093-0-generated,4,"[[4, 16], [4, 20]]",1,[4],0,093-0-generated,0,0,0,1,0,0,0
+093-1,93,sum+difference,"Amy and Olivia were born 18 years apart.
+Stella and John were born 2 years apart.
+Olivia and Stella were born 6 years apart.
+John and Amy were born 10 years apart.
+How many years apart were Stella and Amy born? Reply with only the number.",12,"[[8, 12], [12, 24]]",4,4,10,12,"1,19;4,16;10",0,0,,"[[4, 16], [6, 18]]",0,[],0,,12,"[[8, 12], [12, 24]]",2,[12],1,093-1-oracle,,"[[8, 12], [4, 16]]",1,[],0,,0,0,0,1,0,1,0
+093-2,93,sum+difference,"Amy and John were born 18 years apart.
+Stella and Olivia were born 2 years apart.
+Amy and Olivia were born 6 years apart.
+Stella and John were born 10 years apart.
+How many years apart were Stella and Amy born? Reply with only the number.",8,"[[8, 28], [4, 8]]",4,4,4,8,"1,35;4,8;4",0,0,,"[[10, 14], [4, 8]]",1,[],0,,8,"[[8, 28], [4, 8]]",2,[8],1,093-2-oracle,8,"[[8, 28], [4, 8]]",2,[8],1,093-2-oracle,0,0,0,1,0,1,1
+094-0,94,sum+difference,"Victor and Oscar were born 5 years apart.
+Victor and Sofia were born 4 years apart.
+Felix and Sofia were born 16 years apart.
+Oscar and Felix were born 7 years apart.
+How many years apart were Victor and Felix born? Reply with only the number.",12,"[[12, 20], [2, 12]]",3,1,7,12,"1,9;3,11;7",0,0,,"[[4, 12], [7, 17]]",0,[],0,,,"[[4, 20], [2, 12]]",1,[],0,,,"[[4, 20], [2, 12]]",1,[],0,,0,0,0,1,0,0,0
+094-1,94,sum+difference,"Oscar and Felix were born 5 years apart.
+Victor and Oscar were born 4 years apart.
+Sofia and Victor were born 16 years apart.
+Sofia and Felix were born 7 years apart.
+How many years apart were Victor and Felix born? Reply with only the number.",9,"[[9, 23], [1, 9]]",3,1,8,9,"1,9;1,9;8",0,0,,"[[7, 25], [4, 12]]",0,[],0,,9,"[[1, 23], [1, 9]]",1,[1],0,094-1-generated,9,"[[9, 23], [1, 9]]",2,[9],1,094-1-oracle,0,0,0,1,0,1,1
+094-2,94,sum+difference,"Victor and Oscar were born 5 years apart.
+Sofia and Felix were born 4 years apart.
+Felix and Oscar were born 16 years apart.
+Victor and Sofia were born 7 years apart.
+How many years apart were Victor and Felix born? Reply with only the number.",11,"[[3, 11], [11, 21]]",3,3,11,11,"1,11;9,23;11",0,0,,"[[7, 15], [8, 24]]",0,[],0,,,"[[3, 11], [4, 26]]",1,[],0,,,"[[3, 11], [5, 21]]",1,[],0,,0,0,1,1,0,0,0
+095-0,95,sum+difference,"Julia and Eric were born 9 years apart.
+Eric and Tom were born 18 years apart.
+Julia and Beth were born 3 years apart.
+Tom and Beth were born 6 years apart.
+How many years apart were Julia and Tom born? Reply with only the number.",9,"[[3, 9], [9, 27]]",9,6,9,9,"1,5;9,27;9",0,0,9,"[[3, 9], [9, 27]]",2,[9],1,095-0-oracle,9,"[[3, 9], [9, 27]]",2,[9],1,095-0-oracle,9,"[[3, 9], [9, 27]]",2,[9],1,095-0-oracle,1,0,1,1,1,1,1
+095-1,95,sum+difference,"Julia and Eric were born 9 years apart.
+Beth and Tom were born 18 years apart.
+Eric and Tom were born 3 years apart.
+Beth and Julia were born 6 years apart.
+How many years apart were Julia and Tom born? Reply with only the number.",12,"[[12, 24], [6, 12]]",9,3,9,12,"1,15;3,9;9",0,0,,"[[6, 12], [3, 9]]",0,[],0,,12,"[[12, 24], [6, 12]]",2,[12],1,095-1-oracle,12,"[[12, 24], [6, 12]]",2,[12],1,095-1-oracle,0,0,0,1,0,1,1
+095-2,95,sum+difference,"Julia and Beth were born 9 years apart.
+Eric and Tom were born 18 years apart.
+Julia and Eric were born 3 years apart.
+Tom and Beth were born 6 years apart.
+How many years apart were Julia and Tom born? Reply with only the number.",15,"[[3, 15], [15, 21]]",9,3,15,15,"1,15;15,21;15",0,0,,"[[6, 12], [18, 24]]",0,[],0,,15,"[[3, 15], [15, 21]]",2,[15],1,095-2-oracle,,"[[3, 15], [6, 12]]",1,[],0,,0,0,1,1,0,1,0
+096-0,96,difference+difference,"Maya and Simon were born 18 years apart.
+Olivia and Chloe were born 4 years apart.
+Olivia and Simon were born 8 years apart.
+Maya and Chloe were born 14 years apart.
+How many years apart were Olivia and Maya born? Reply with only the number.",10,"[[10, 26], [10, 18]]",12,4,12,10,"1,35;6,22;12",0,0,8,"[[8, 28], [8, 20]]",0,[8],0,096-0-fulljoin,,"[[10, 26], [4, 24]]",1,[],0,,,"[[8, 26], [4, 24]]",0,[],0,,0,0,0,1,0,0,0
+096-1,96,sum+sum,"Chloe and Olivia were born 18 years apart.
+Chloe and Maya were born 4 years apart.
+Olivia and Simon were born 8 years apart.
+Maya and Simon were born 14 years apart.
+How many years apart were Olivia and Maya born? Reply with only the number.",22,"[[6, 22], [14, 22]]",6,6,18,22,"1,27;4,22;18",0,0,,"[[8, 20], [4, 12]]",0,[],0,,,"[[6, 22], [2, 10]]",1,[],0,,22,"[[8, 22], [2, 22]]",0,[22],1,096-1-matchedjoin,0,0,0,1,0,0,1
+096-2,96,difference+difference,"Maya and Chloe were born 18 years apart.
+Simon and Maya were born 4 years apart.
+Olivia and Simon were born 8 years apart.
+Chloe and Olivia were born 14 years apart.
+How many years apart were Olivia and Maya born? Reply with only the number.",4,"[[4, 12], [4, 32]]",6,4,4,4,"1,7;4,32;4",0,0,,"[[8, 16], [14, 42]]",0,[],0,,4,"[[4, 12], [4, 32]]",2,[4],1,096-2-oracle,4,"[[4, 12], [4, 32]]",2,[4],1,096-2-oracle,0,1,1,1,0,1,1
+097-0,97,sum+sum,"Felix and Jane were born 5 years apart.
+Ravi and Felix were born 18 years apart.
+Jane and George were born 3 years apart.
+George and Ravi were born 20 years apart.
+How many years apart were Jane and Ravi born? Reply with only the number.",23,"[[17, 23], [13, 23]]",5,5,15,23,"1,7;15,21;15",0,0,5,"[[5, 11], [5, 31]]",0,[5],0,097-0-fulljoin,23,"[[17, 23], [13, 23]]",2,[23],1,097-0-oracle,,"[[17, 23], [5, 31]]",1,[],0,,0,0,0,1,0,1,0
+097-1,97,difference+difference,"George and Jane were born 5 years apart.
+Felix and Jane were born 18 years apart.
+George and Ravi were born 3 years apart.
+Felix and Ravi were born 20 years apart.
+How many years apart were Jane and Ravi born? Reply with only the number.",2,"[[2, 8], [2, 38]]",5,1,11,2,"1,11;2,38;11",0,0,,"[[3, 13], [18, 20]]",0,[],0,,2,"[[2, 8], [2, 38]]",2,[2],1,097-1-oracle,2,"[[2, 8], [2, 38]]",2,[2],1,097-1-oracle,0,0,0,1,0,1,1
+097-2,97,difference+difference,"Felix and Jane were born 5 years apart.
+Ravi and George were born 18 years apart.
+Jane and George were born 3 years apart.
+Felix and Ravi were born 20 years apart.
+How many years apart were Jane and Ravi born? Reply with only the number.",15,"[[15, 21], [15, 25]]",15,7,17,15,"1,7;17,23;17",0,0,,"[[3, 15], [5, 25]]",0,[],0,,,"[[6, 12], [15, 25]]",1,[],0,,,"[[8, 12], [15, 25]]",1,[],0,,1,0,0,1,0,0,0
+098-0,98,difference+difference,"Sara and Ruby were born 4 years apart.
+Sara and Simon were born 10 years apart.
+Owen and Simon were born 2 years apart.
+Owen and Ruby were born 8 years apart.
+How many years apart were Simon and Ruby born? Reply with only the number.",6,"[[6, 10], [6, 14]]",4,4,4,6,"1,3;2,6;4",0,0,,"[[2, 6], [4, 16]]",0,[],0,,6,"[[6, 10], [6, 14]]",2,[6],1,098-0-oracle,6,"[[6, 10], [6, 14]]",2,[6],1,098-0-oracle,0,0,0,1,0,1,1
+098-1,98,sum+sum,"Owen and Ruby were born 4 years apart.
+Ruby and Sara were born 10 years apart.
+Sara and Simon were born 2 years apart.
+Simon and Owen were born 8 years apart.
+How many years apart were Simon and Ruby born? Reply with only the number.",12,"[[4, 12], [8, 12]]",4,4,8,12,"1,7;8,12;8",0,0,12,"[[4, 12], [4, 16]]",1,[4],0,098-1-fulljoin,4,"[[4, 12], [4, 8]]",1,[4],0,098-1-generated,4,"[[4, 12], [4, 8]]",1,[4],0,098-1-generated,0,0,0,1,1,0,0
+098-2,98,difference+difference,"Sara and Ruby were born 4 years apart.
+Owen and Simon were born 10 years apart.
+Sara and Simon were born 2 years apart.
+Owen and Ruby were born 8 years apart.
+How many years apart were Simon and Ruby born? Reply with only the number.",2,"[[2, 18], [2, 6]]",6,4,4,2,"1,9;2,6;4",0,0,,"[[4, 16], [2, 6]]",1,[],0,,2,"[[2, 18], [2, 6]]",2,[2],1,098-2-oracle,2,"[[2, 18], [2, 6]]",2,[2],1,098-2-oracle,0,0,0,1,0,1,1
+099-0,99,sum+sum,"Anna and Gina were born 4 years apart.
+Noah and Gina were born 12 years apart.
+Ruby and Noah were born 11 years apart.
+Anna and Ruby were born 5 years apart.
+How many years apart were Noah and Anna born? Reply with only the number.",16,"[[8, 16], [6, 16]]",2,2,6,16,"1,7;1,7;6",0,0,,"[[4, 20], [11, 21]]",0,[],0,,16,"[[8, 16], [6, 16]]",2,[16],1,099-0-oracle,16,"[[8, 16], [4, 16]]",1,[16],1,099-0-matchedjoin,0,0,0,1,0,1,1
+099-1,99,difference+difference,"Ruby and Noah were born 4 years apart.
+Gina and Anna were born 12 years apart.
+Anna and Ruby were born 11 years apart.
+Gina and Noah were born 5 years apart.
+How many years apart were Noah and Anna born? Reply with only the number.",7,"[[7, 17], [7, 15]]",1,1,1,7,"1,9;1,23;1",0,0,,"[[5, 17], [7, 15]]",1,[],0,,7,"[[7, 17], [7, 15]]",2,[7],1,099-1-oracle,,"[[7, 17], [4, 18]]",1,[],0,,0,0,0,1,0,1,0
+099-2,99,difference+difference,"Gina and Noah were born 4 years apart.
+Ruby and Anna were born 12 years apart.
+Ruby and Noah were born 11 years apart.
+Anna and Gina were born 5 years apart.
+How many years apart were Noah and Anna born? Reply with only the number.",1,"[[1, 9], [1, 23]]",6,1,1,9,"1,9;1,23;1",1,1,,"[[4, 6], [11, 13]]",0,[],0,,9,"[[1, 9], [1, 23]]",2,[1],1,099-2-oracle,9,"[[1, 9], [1, 23]]",2,[1],1,099-2-oracle,0,1,1,0,0,0,0
+100-0,100,sum+sum,"Eva and David were born 2 years apart.
+James and Sofia were born 13 years apart.
+David and James were born 3 years apart.
+Sofia and Eva were born 14 years apart.
+How many years apart were David and Sofia born? Reply with only the number.",16,"[[12, 16], [10, 16]]",6,3,11,16,"1,5;10,16;11",0,0,,"[[4, 10], [3, 23]]",0,[],0,,16,"[[4, 16], [10, 16]]",1,[16],1,100-0-generated,6,"[[6, 18], [6, 20]]",0,[6],0,100-0-matchedjoin,0,0,0,1,0,1,0
+100-1,100,difference+difference,"James and David were born 2 years apart.
+David and Eva were born 13 years apart.
+James and Sofia were born 3 years apart.
+Sofia and Eva were born 14 years apart.
+How many years apart were David and Sofia born? Reply with only the number.",1,"[[1, 27], [1, 5]]",8,1,1,1,"1,15;1,5;1",0,0,,"[[12, 16], [2, 4]]",0,[],0,,1,"[[1, 27], [1, 5]]",2,[1],1,100-1-oracle,1,"[[1, 27], [1, 5]]",2,[1],1,100-1-oracle,0,1,1,1,0,1,1
+100-2,100,difference+difference,"Eva and David were born 2 years apart.
+Eva and Sofia were born 13 years apart.
+James and Sofia were born 3 years apart.
+James and David were born 14 years apart.
+How many years apart were David and Sofia born? Reply with only the number.",11,"[[11, 15], [11, 17]]",9,5,12,11,"1,5;11,17;12",0,0,20,"[[6, 20], [8, 20]]",0,[20],0,100-2-fulljoin,,"[[1, 15], [11, 17]]",1,[],0,,11,"[[11, 15], [11, 17]]",2,[11],1,100-2-oracle,0,0,0,1,0,0,1
+101-0,101,difference+difference,"Colin and Jack were born 10 years apart.
+Jack and Paul were born 14 years apart.
+Colin and Grace were born 8 years apart.
+Paul and Grace were born 12 years apart.
+How many years apart were Paul and Colin born? Reply with only the number.",4,"[[4, 20], [4, 24]]",2,2,14,4,"10,18;4,24;14",0,0,,"[[6, 22], [6, 22]]",0,"[6, 22]",0,,4,"[[4, 20], [4, 24]]",2,[4],1,101-0-oracle,,"[[8, 20], [2, 24]]",0,[],0,,0,0,0,1,0,1,0
+101-1,101,difference+difference,"Colin and Jack were born 10 years apart.
+Colin and Grace were born 14 years apart.
+Jack and Paul were born 8 years apart.
+Paul and Grace were born 12 years apart.
+How many years apart were Paul and Colin born? Reply with only the number.",2,"[[2, 26], [2, 18]]",4,4,12,2,"10,24;2,18;12",0,0,4,"[[4, 32], [4, 20]]",0,[4],0,101-1-fulljoin,2,"[[2, 26], [2, 18]]",2,[2],1,101-1-oracle,,"[[14, 26], [2, 18]]",1,[],0,,0,0,0,1,0,1,0
+101-2,101,sum+sum,"Colin and Grace were born 10 years apart.
+Colin and Jack were born 14 years apart.
+Jack and Paul were born 8 years apart.
+Paul and Grace were born 12 years apart.
+How many years apart were Paul and Colin born? Reply with only the number.",22,"[[2, 22], [6, 22]]",4,4,10,22,"10,24;6,22;10",0,0,4,"[[4, 16], [4, 20]]",0,[4],0,101-2-fulljoin,22,"[[2, 22], [6, 22]]",2,[22],1,101-2-oracle,,"[[2, 22], [2, 22]]",1,"[2, 22]",0,,0,0,0,1,0,1,0
+102-0,102,sum+difference,"Leo and Anna were born 6 years apart.
+Anna and Beth were born 14 years apart.
+Beth and Rose were born 3 years apart.
+Rose and Leo were born 5 years apart.
+How many years apart were Rose and Anna born? Reply with only the number.",11,"[[11, 17], [1, 11]]",8,8,8,11,"1,17;2,8;8",0,0,,"[[3, 11], [8, 18]]",0,[],0,,11,"[[11, 17], [1, 11]]",2,[11],1,102-0-oracle,11,"[[11, 17], [1, 11]]",2,[11],1,102-0-oracle,0,0,0,1,0,1,1
+102-1,102,sum+difference,"Leo and Anna were born 6 years apart.
+Leo and Rose were born 14 years apart.
+Anna and Beth were born 3 years apart.
+Rose and Beth were born 5 years apart.
+How many years apart were Rose and Anna born? Reply with only the number.",8,"[[2, 8], [8, 20]]",4,3,11,8,"1,7;9,19;11",0,0,11,"[[5, 11], [11, 17]]",0,[11],0,102-1-fulljoin,8,"[[2, 8], [8, 20]]",2,[8],1,102-1-oracle,,"[[2, 8], [6, 20]]",1,[],0,,0,0,0,1,0,1,0
+102-2,102,sum+difference,"Beth and Anna were born 6 years apart.
+Anna and Leo were born 14 years apart.
+Beth and Rose were born 3 years apart.
+Rose and Leo were born 5 years apart.
+How many years apart were Rose and Anna born? Reply with only the number.",9,"[[3, 9], [9, 19]]",8,8,9,9,"1,9;9,19;9",0,0,,"[[6, 12], [8, 18]]",0,[],0,,9,"[[3, 9], [9, 19]]",2,[9],1,102-2-oracle,9,"[[3, 9], [9, 19]]",2,[9],1,102-2-oracle,0,0,1,1,0,1,1
+103-0,103,sum+sum,"Theo and Jane were born 9 years apart.
+Iris and Jane were born 14 years apart.
+Iris and Jack were born 20 years apart.
+Jack and Theo were born 3 years apart.
+How many years apart were Theo and Iris born? Reply with only the number.",23,"[[5, 23], [17, 23]]",11,5,17,23,"1,23;17,23;17",0,0,,"[[9, 19], [11, 17]]",0,[],0,,,"[[4, 23], [1, 7]]",0,[],0,,,"[[5, 23], [11, 17]]",1,[],0,,0,0,0,1,0,0,0
+103-1,103,difference+difference,"Jack and Iris were born 9 years apart.
+Iris and Jane were born 14 years apart.
+Jane and Theo were born 20 years apart.
+Jack and Theo were born 3 years apart.
+How many years apart were Theo and Iris born? Reply with only the number.",6,"[[6, 34], [6, 12]]",11,11,11,6,"1,29;11,17;11",0,0,,"[[20, 34], [11, 17]]",0,[],0,,6,"[[6, 34], [6, 12]]",2,[6],1,103-1-oracle,6,"[[6, 34], [6, 12]]",2,[6],1,103-1-oracle,0,0,0,1,0,1,1
+103-2,103,difference+difference,"Theo and Jack were born 9 years apart.
+Iris and Jane were born 14 years apart.
+Iris and Jack were born 20 years apart.
+Jane and Theo were born 3 years apart.
+How many years apart were Theo and Iris born? Reply with only the number.",11,"[[11, 17], [11, 29]]",17,7,6,11,"1,17;6,34;6",0,0,,"[[14, 20], [9, 29]]",0,[],0,,,"[[1, 17], [11, 29]]",1,[],0,,11,"[[11, 17], [11, 29]]",2,[11],1,103-2-oracle,0,0,0,1,0,0,1
+104-0,104,sum+difference,"Tom and Adam were born 10 years apart.
+Helen and Joe were born 4 years apart.
+Adam and Helen were born 6 years apart.
+Joe and Tom were born 20 years apart.
+How many years apart were Tom and Helen born? Reply with only the number.",16,"[[4, 16], [16, 24]]",8,8,14,16,"10,16;14,26;14",0,0,,"[[6, 14], [12, 28]]",0,[],0,,16,"[[4, 16], [16, 24]]",2,[16],1,104-0-oracle,16,"[[4, 16], [4, 24]]",1,[4],0,104-0-matchedjoin,0,0,0,1,0,1,1
+104-1,104,sum+difference,"Adam and Helen were born 10 years apart.
+Helen and Joe were born 4 years apart.
+Tom and Joe were born 6 years apart.
+Adam and Tom were born 20 years apart.
+How many years apart were Tom and Helen born? Reply with only the number.",10,"[[10, 30], [2, 10]]",8,2,10,10,"10,30;2,10;10",1,1,10,"[[10, 30], [2, 10]]",2,[10],1,104-1-oracle,10,"[[10, 30], [2, 10]]",2,[10],1,104-1-oracle,10,"[[10, 30], [2, 10]]",2,[10],1,104-1-oracle,0,0,1,1,1,1,1
+104-2,104,sum+difference,"Tom and Joe were born 10 years apart.
+Helen and Joe were born 4 years apart.
+Adam and Helen were born 6 years apart.
+Adam and Tom were born 20 years apart.
+How many years apart were Tom and Helen born? Reply with only the number.",14,"[[14, 26], [6, 14]]",10,6,10,14,"10,30;6,14;10",0,0,,"[[8, 12], [10, 18]]",0,[],0,,14,"[[14, 26], [6, 14]]",2,[14],1,104-2-oracle,14,"[[14, 26], [6, 14]]",2,[14],1,104-2-oracle,0,0,0,1,0,1,1
+105-0,105,difference+difference,"James and Adam were born 10 years apart.
+Liam and Ruby were born 19 years apart.
+Liam and James were born 9 years apart.
+Ruby and Adam were born 20 years apart.
+How many years apart were James and Ruby born? Reply with only the number.",10,"[[10, 28], [10, 30]]",11,9,11,10,"10,28;1,39;11",0,0,,"[[9, 29], [10, 30]]",1,[],0,,,"[[4, 28], [10, 30]]",1,[],0,,,"[[4, 28], [10, 30]]",1,[],0,,0,0,0,1,0,0,0
+105-1,105,difference+difference,"Adam and Ruby were born 10 years apart.
+James and Liam were born 19 years apart.
+Adam and James were born 9 years apart.
+Ruby and Liam were born 20 years apart.
+How many years apart were James and Ruby born? Reply with only the number.",1,"[[1, 39], [1, 19]]",1,1,11,19,"10,29;11,29;11",0,0,9,"[[9, 29], [9, 11]]",0,[9],0,105-1-fulljoin,19,"[[1, 39], [1, 19]]",2,[1],1,105-1-oracle,19,"[[1, 39], [1, 19]]",2,[1],1,105-1-oracle,1,1,0,0,0,0,0
+105-2,105,sum+sum,"James and Adam were born 10 years apart.
+Adam and Ruby were born 19 years apart.
+Ruby and Liam were born 9 years apart.
+Liam and James were born 20 years apart.
+How many years apart were James and Ruby born? Reply with only the number.",29,"[[11, 29], [9, 29]]",10,9,19,29,"10,30;9,29;19",0,0,,"[[18, 20], [18, 20]]",0,"[18, 20]",0,,29,"[[11, 29], [9, 29]]",2,[29],1,105-2-oracle,,"[[4, 34], [9, 29]]",1,[],0,,0,0,0,1,0,1,0
+106-0,106,sum+difference,"Joe and Eva were born 4 years apart.
+Eva and John were born 6 years apart.
+John and Carl were born 8 years apart.
+Joe and Carl were born 18 years apart.
+How many years apart were Carl and Eva born? Reply with only the number.",14,"[[2, 14], [14, 22]]",4,2,2,14,"1,11;2,10;2",0,0,,"[[2, 14], [4, 16]]",1,[],0,,14,"[[2, 14], [14, 22]]",2,[14],1,106-0-oracle,14,"[[2, 14], [14, 22]]",2,[14],1,106-0-oracle,0,0,0,1,0,1,1
+106-1,106,sum+difference,"Joe and Eva were born 4 years apart.
+Joe and Carl were born 6 years apart.
+Eva and John were born 8 years apart.
+John and Carl were born 18 years apart.
+How many years apart were Carl and Eva born? Reply with only the number.",10,"[[10, 26], [2, 10]]",4,2,2,10,"1,17;2,10;2",0,0,8,"[[8, 28], [4, 8]]",0,[8],0,106-1-fulljoin,,"[[6, 26], [2, 10]]",1,[],0,,10,"[[10, 26], [2, 10]]",2,[10],1,106-1-oracle,0,0,0,1,0,0,1
+106-2,106,sum+difference,"Carl and Joe were born 4 years apart.
+John and Carl were born 6 years apart.
+Eva and Joe were born 8 years apart.
+Eva and John were born 18 years apart.
+How many years apart were Carl and Eva born? Reply with only the number.",12,"[[12, 24], [4, 12]]",4,4,8,12,"1,11;4,12;8",0,0,4,"[[4, 16], [4, 12]]",1,[4],0,106-2-fulljoin,12,"[[12, 24], [2, 12]]",1,[12],1,106-2-generated,,"[[6, 30], [4, 12]]",1,[],0,,0,0,0,1,0,1,0
+107-0,107,sum+difference,"Leo and Owen were born 7 years apart.
+Helen and Leo were born 20 years apart.
+Helen and Louis were born 2 years apart.
+Louis and Owen were born 11 years apart.
+How many years apart were Helen and Owen born? Reply with only the number.",13,"[[9, 13], [13, 27]]",9,4,9,13,"1,9;9,31;9",0,0,4,"[[0, 4], [4, 36]]",0,[4],0,107-0-fulljoin,13,"[[9, 13], [13, 27]]",2,[13],1,107-0-oracle,,"[[4, 16], [13, 27]]",1,[],0,,0,0,0,1,0,1,0
+107-1,107,sum+difference,"Helen and Louis were born 7 years apart.
+Leo and Owen were born 20 years apart.
+Helen and Leo were born 2 years apart.
+Louis and Owen were born 11 years apart.
+How many years apart were Helen and Owen born? Reply with only the number.",18,"[[4, 18], [18, 22]]",9,9,11,18,"1,15;9,13;11",0,0,,"[[11, 15], [8, 12]]",0,[],0,,4,"[[4, 18], [4, 24]]",1,[4],0,107-1-generated,4,"[[4, 18], [4, 24]]",1,[4],0,107-1-generated,0,0,0,1,0,0,0
+107-2,107,sum+difference,"Louis and Owen were born 7 years apart.
+Leo and Owen were born 20 years apart.
+Helen and Louis were born 2 years apart.
+Helen and Leo were born 11 years apart.
+How many years apart were Helen and Owen born? Reply with only the number.",9,"[[5, 9], [9, 31]]",9,9,11,9,"1,13;9,31;11",0,0,,"[[7, 11], [9, 13]]",0,[],0,,9,"[[5, 9], [9, 31]]",2,[9],1,107-2-oracle,,"[[4, 10], [1, 31]]",0,[],0,,1,1,0,1,0,1,0
+108-0,108,difference+difference,"Victor and Jane were born 11 years apart.
+Gina and Rachel were born 17 years apart.
+Rachel and Jane were born 9 years apart.
+Victor and Gina were born 19 years apart.
+How many years apart were Rachel and Victor born? Reply with only the number.",2,"[[2, 36], [2, 20]]",3,8,10,2,"11,27;10,28;10",0,0,,"[[11, 27], [9, 13]]",0,[],0,,2,"[[2, 36], [2, 20]]",2,[2],1,108-0-oracle,,"[[11, 36], [4, 20]]",0,[],0,,0,0,0,1,0,1,0
+108-1,108,sum+sum,"Jane and Rachel were born 11 years apart.
+Victor and Jane were born 17 years apart.
+Rachel and Gina were born 9 years apart.
+Victor and Gina were born 19 years apart.
+How many years apart were Rachel and Victor born? Reply with only the number.",28,"[[10, 28], [6, 28]]",8,8,8,28,"11,17;8,26;8",0,0,8,"[[8, 26], [8, 28]]",0,[8],0,108-1-fulljoin,28,"[[10, 28], [6, 28]]",2,[28],1,108-1-oracle,,"[[9, 29], [4, 28]]",0,[],0,,0,0,0,1,0,1,0
+108-2,108,difference+difference,"Victor and Gina were born 11 years apart.
+Victor and Jane were born 17 years apart.
+Rachel and Jane were born 9 years apart.
+Gina and Rachel were born 19 years apart.
+How many years apart were Rachel and Victor born? Reply with only the number.",8,"[[8, 30], [8, 26]]",3,8,8,8,"11,27;8,26;8",0,0,11,"[[11, 27], [11, 17]]",0,[11],0,108-2-fulljoin,,"[[8, 30], [4, 26]]",1,[],0,,8,"[[8, 30], [8, 26]]",2,[8],1,108-2-oracle,0,1,1,1,0,0,1
+109-0,109,sum+difference,"Emma and Brian were born 16 years apart.
+Kara and Brian were born 10 years apart.
+Will and Kara were born 2 years apart.
+Emma and Will were born 4 years apart.
+How many years apart were Brian and Will born? Reply with only the number.",12,"[[8, 12], [12, 20]]",8,6,10,12,"16,26;6,14;10",0,0,,"[[10, 14], [4, 12]]",0,[],0,,12,"[[8, 12], [12, 20]]",2,[12],1,109-0-oracle,,"[[4, 8], [12, 20]]",1,[],0,,0,0,0,1,0,1,0
+109-1,109,sum+difference,"Kara and Brian were born 16 years apart.
+Will and Kara were born 10 years apart.
+Will and Emma were born 2 years apart.
+Brian and Emma were born 4 years apart.
+How many years apart were Brian and Will born? Reply with only the number.",6,"[[6, 26], [2, 6]]",12,6,6,6,"16,26;2,6;6",0,0,8,"[[8, 12], [4, 8]]",0,[8],0,109-1-fulljoin,,"[[4, 26], [2, 6]]",1,[],0,,,"[[4, 26], [2, 6]]",1,[],0,,0,1,1,1,0,0,0
+109-2,109,sum+difference,"Kara and Brian were born 16 years apart.
+Will and Emma were born 10 years apart.
+Will and Kara were born 2 years apart.
+Brian and Emma were born 4 years apart.
+How many years apart were Brian and Will born? Reply with only the number.",14,"[[14, 18], [6, 14]]",8,2,6,14,"16,20;6,14;6",0,0,4,"[[4, 8], [4, 16]]",0,[4],0,109-2-fulljoin,,"[[4, 20], [6, 14]]",1,[],0,,,"[[4, 20], [6, 14]]",1,[],0,,0,0,0,1,0,0,0
+110-0,110,sum+sum,"Leo and Tess were born 7 years apart.
+Mia and Leo were born 19 years apart.
+Mia and James were born 6 years apart.
+James and Tess were born 18 years apart.
+How many years apart were James and Leo born? Reply with only the number.",25,"[[13, 25], [11, 25]]",12,6,12,25,"1,13;11,25;12",0,0,24,"[[12, 24], [18, 24]]",0,[24],0,110-0-fulljoin,,"[[8, 24], [11, 25]]",1,[],0,,,"[[8, 24], [11, 25]]",1,[],0,,0,0,0,1,0,0,0
+110-1,110,difference+difference,"Leo and Tess were born 7 years apart.
+James and Tess were born 19 years apart.
+Mia and James were born 6 years apart.
+Mia and Leo were born 18 years apart.
+How many years apart were James and Leo born? Reply with only the number.",12,"[[12, 24], [12, 26]]",12,4,13,12,"1,13;12,26;13",0,0,,"[[6, 30], [11, 25]]",0,[],0,,12,"[[12, 24], [12, 26]]",2,[12],1,110-1-oracle,,"[[6, 30], [12, 26]]",1,[],0,,1,0,0,1,0,1,0
+110-2,110,difference+difference,"Leo and Tess were born 7 years apart.
+James and Mia were born 19 years apart.
+Tess and James were born 6 years apart.
+Mia and Leo were born 18 years apart.
+How many years apart were James and Leo born? Reply with only the number.",1,"[[1, 37], [1, 13]]",7,2,12,1,"1,13;12,24;12",0,0,,"[[8, 30], [6, 18]]",0,[],0,,,"[[11, 37], [1, 13]]",1,[],0,,1,"[[1, 37], [1, 13]]",2,[1],1,110-2-oracle,0,0,0,1,0,0,1
+111-0,111,sum+difference,"Kate and Nina were born 10 years apart.
+Tim and Paul were born 5 years apart.
+Tim and Kate were born 2 years apart.
+Paul and Nina were born 17 years apart.
+How many years apart were Nina and Tim born? Reply with only the number.",12,"[[8, 12], [12, 22]]",12,7,10,12,"10,10;10,10;10",0,0,,"[[8, 12], [7, 27]]",1,[],0,,12,"[[8, 12], [12, 22]]",2,[12],1,111-0-oracle,12,"[[8, 12], [12, 22]]",2,[12],1,111-0-oracle,1,0,0,1,0,1,1
+111-1,111,sum+difference,"Kate and Nina were born 10 years apart.
+Tim and Kate were born 5 years apart.
+Paul and Nina were born 2 years apart.
+Tim and Paul were born 17 years apart.
+How many years apart were Nina and Tim born? Reply with only the number.",15,"[[5, 15], [15, 19]]",7,7,15,15,"10,10;15,19;15",0,0,7,"[[7, 17], [7, 13]]",0,[7],0,111-1-fulljoin,15,"[[5, 15], [15, 19]]",2,[15],1,111-1-oracle,15,"[[5, 15], [15, 19]]",2,[15],1,111-1-oracle,0,0,1,1,0,1,1
+111-2,111,sum+difference,"Paul and Nina were born 10 years apart.
+Tim and Kate were born 5 years apart.
+Kate and Nina were born 2 years apart.
+Tim and Paul were born 17 years apart.
+How many years apart were Nina and Tim born? Reply with only the number.",7,"[[3, 7], [7, 27]]",12,7,17,7,"10,14;15,19;17",0,0,12,"[[2, 12], [8, 12]]",0,[12],0,111-2-fulljoin,7,"[[3, 7], [7, 27]]",2,[7],1,111-2-oracle,7,"[[3, 7], [7, 27]]",2,[7],1,111-2-oracle,0,1,0,1,0,1,1
+112-0,112,difference+difference,"Rachel and Ben were born 12 years apart.
+Ben and Maya were born 7 years apart.
+Maya and Zoe were born 8 years apart.
+Zoe and Rachel were born 13 years apart.
+How many years apart were Maya and Rachel born? Reply with only the number.",5,"[[5, 19], [5, 21]]",7,1,5,5,"12,5;21,5;5",0,0,,"[[7, 21], [1, 15]]",0,[],0,,5,"[[5, 19], [5, 21]]",2,[5],1,112-0-oracle,,"[[1, 19], [8, 18]]",0,[],0,,0,0,1,1,0,1,0
+112-1,112,sum+sum,"Ben and Maya were born 12 years apart.
+Rachel and Zoe were born 7 years apart.
+Ben and Rachel were born 8 years apart.
+Maya and Zoe were born 13 years apart.
+How many years apart were Maya and Rachel born? Reply with only the number.",20,"[[4, 20], [6, 20]]",1,1,20,20,"12,20;6,20;20",0,0,8,"[[8, 16], [8, 18]]",0,[8],0,112-1-fulljoin,20,"[[4, 20], [6, 20]]",2,[20],1,112-1-oracle,20,"[[4, 20], [6, 20]]",2,[20],1,112-1-oracle,0,0,1,1,0,1,1
+112-2,112,difference+difference,"Ben and Maya were born 12 years apart.
+Rachel and Zoe were born 7 years apart.
+Maya and Zoe were born 8 years apart.
+Ben and Rachel were born 13 years apart.
+How many years apart were Maya and Rachel born? Reply with only the number.",1,"[[1, 25], [1, 15]]",3,1,1,1,"12,12;1,15;1",0,0,8,"[[8, 18], [8, 22]]",0,[8],0,112-2-fulljoin,1,"[[1, 25], [1, 15]]",2,[1],1,112-2-oracle,1,"[[1, 25], [1, 15]]",2,[1],1,112-2-oracle,0,1,1,1,0,1,1
+113-0,113,difference+difference,"Carl and Brian were born 10 years apart.
+Brian and Will were born 11 years apart.
+Will and Daniel were born 4 years apart.
+Carl and Daniel were born 5 years apart.
+How many years apart were Will and Carl born? Reply with only the number.",1,"[[1, 21], [1, 9]]",1,1,9,1,"10,21;1,9;9",0,0,,"[[7, 15], [5, 13]]",0,[],0,,1,"[[1, 21], [1, 9]]",2,[1],1,113-0-oracle,1,"[[1, 21], [1, 9]]",2,[1],1,113-0-oracle,1,1,0,1,0,1,1
+113-1,113,difference+difference,"Carl and Brian were born 10 years apart.
+Carl and Daniel were born 11 years apart.
+Will and Brian were born 4 years apart.
+Daniel and Will were born 5 years apart.
+How many years apart were Will and Carl born? Reply with only the number.",6,"[[6, 14], [6, 16]]",2,1,10,6,"1,21;6,16;10",0,0,6,"[[4, 6], [6, 16]]",1,[6],1,113-1-fulljoin,6,"[[6, 14], [6, 16]]",2,[6],1,113-1-oracle,6,"[[6, 14], [6, 16]]",2,[6],1,113-1-oracle,0,0,0,1,1,1,1
+113-2,113,sum+sum,"Brian and Will were born 10 years apart.
+Carl and Daniel were born 11 years apart.
+Will and Daniel were born 4 years apart.
+Carl and Brian were born 5 years apart.
+How many years apart were Will and Carl born? Reply with only the number.",15,"[[5, 15], [7, 15]]",2,1,10,15,"10,10;4,4;10",0,0,4,"[[4, 14], [4, 15]]",0,[4],0,113-2-fulljoin,15,"[[5, 15], [7, 15]]",2,[15],1,113-2-oracle,15,"[[5, 15], [7, 15]]",2,[15],1,113-2-oracle,0,0,0,1,0,1,1
+114-0,114,sum+difference,"Sofia and Laura were born 2 years apart.
+Sofia and Joe were born 14 years apart.
+Joe and Iris were born 5 years apart.
+Laura and Iris were born 7 years apart.
+How many years apart were Laura and Joe born? Reply with only the number.",12,"[[12, 16], [2, 12]]",7,3,2,12,"1,3;2,12;2",0,0,7,"[[7, 11], [7, 17]]",0,[7],0,114-0-fulljoin,12,"[[12, 16], [2, 12]]",2,[12],1,114-0-oracle,12,"[[12, 16], [2, 12]]",2,[12],1,114-0-oracle,0,0,0,1,0,1,1
+114-1,114,sum+difference,"Joe and Iris were born 2 years apart.
+Laura and Sofia were born 14 years apart.
+Joe and Sofia were born 5 years apart.
+Laura and Iris were born 7 years apart.
+How many years apart were Laura and Joe born? Reply with only the number.",9,"[[9, 19], [5, 9]]",2,3,3,9,"1,9;2,12;3",0,0,,"[[4, 10], [7, 17]]",0,[],0,,9,"[[9, 19], [5, 9]]",2,[9],1,114-1-oracle,9,"[[9, 19], [5, 9]]",2,[9],1,114-1-oracle,0,0,0,1,0,1,1
+114-2,114,sum+difference,"Joe and Sofia were born 2 years apart.
+Iris and Joe were born 14 years apart.
+Sofia and Laura were born 5 years apart.
+Laura and Iris were born 7 years apart.
+How many years apart were Laura and Joe born? Reply with only the number.",7,"[[3, 7], [7, 21]]",12,3,10,7,"1,3;7,21;10",0,0,,"[[2, 12], [7, 21]]",1,[],0,,7,"[[3, 7], [7, 21]]",2,[7],1,114-2-oracle,7,"[[3, 7], [7, 21]]",2,[7],1,114-2-oracle,0,0,0,1,0,1,1
+115-0,115,sum+difference,"Kate and Anna were born 2 years apart.
+Victor and Anna were born 16 years apart.
+Colin and Kate were born 9 years apart.
+Victor and Colin were born 5 years apart.
+How many years apart were Anna and Colin born? Reply with only the number.",11,"[[11, 21], [7, 11]]",7,2,5,11,"1,3;4,14;5",0,0,16,"[[16, 26], [2, 16]]",0,[16],0,115-0-fulljoin,,"[[11, 21], [3, 7]]",1,[],0,,11,"[[11, 21], [7, 11]]",2,[11],1,115-0-oracle,0,0,0,1,0,0,1
+115-1,115,sum+difference,"Kate and Anna were born 2 years apart.
+Colin and Kate were born 16 years apart.
+Colin and Victor were born 9 years apart.
+Anna and Victor were born 5 years apart.
+How many years apart were Anna and Colin born? Reply with only the number.",14,"[[4, 14], [14, 18]]",9,7,8,14,"1,3;7,9;8",0,0,,"[[9, 19], [8, 12]]",0,[],0,,4,"[[4, 14], [4, 20]]",1,[4],0,115-1-generated,4,"[[4, 14], [4, 20]]",1,[4],0,115-1-generated,0,0,0,1,0,0,0
+115-2,115,sum+difference,"Colin and Kate were born 2 years apart.
+Victor and Anna were born 16 years apart.
+Colin and Victor were born 9 years apart.
+Anna and Kate were born 5 years apart.
+How many years apart were Anna and Colin born? Reply with only the number.",7,"[[7, 25], [3, 7]]",4,3,9,7,"1,19;4,14;9",0,0,,"[[8, 24], [5, 15]]",0,[],0,,,"[[4, 34], [3, 7]]",1,[],0,,,"[[4, 34], [2, 7]]",0,[],0,,0,0,0,1,0,0,0
+116-0,116,difference+difference,"Mark and Ella were born 14 years apart.
+Abby and Felix were born 9 years apart.
+Abby and Mark were born 15 years apart.
+Felix and Ella were born 8 years apart.
+How many years apart were Ella and Abby born? Reply with only the number.",1,"[[1, 17], [1, 29]]",3,7,7,17,"14,22;7,23;7",0,0,,"[[8, 10], [14, 16]]",0,[],0,,,"[[1, 17], [4, 29]]",1,[],0,,,"[[1, 17], [14, 29]]",1,[],0,,0,0,0,0,0,0,0
+116-1,116,sum+sum,"Mark and Ella were born 14 years apart.
+Abby and Mark were born 9 years apart.
+Abby and Felix were born 15 years apart.
+Felix and Ella were born 8 years apart.
+How many years apart were Ella and Abby born? Reply with only the number.",23,"[[7, 23], [5, 23]]",6,6,6,23,"14,22;6,24;6",0,0,,"[[8, 22], [4, 14]]",0,[],0,,,"[[7, 23], [4, 32]]",1,[],0,,,"[[8, 23], [4, 22]]",0,[],0,,0,0,0,1,0,0,0
+116-2,116,difference+difference,"Abby and Felix were born 14 years apart.
+Mark and Ella were born 9 years apart.
+Abby and Mark were born 15 years apart.
+Felix and Ella were born 8 years apart.
+How many years apart were Ella and Abby born? Reply with only the number.",6,"[[6, 22], [6, 24]]",1,1,7,6,"14,22;7,23;7",0,0,,"[[8, 22], [9, 21]]",0,[],0,,,"[[6, 22], [4, 34]]",1,[],0,,6,"[[6, 22], [6, 24]]",2,[6],1,116-2-oracle,0,0,0,1,0,0,1
+117-0,117,sum+difference,"John and Beth were born 3 years apart.
+Olivia and Zoe were born 16 years apart.
+Beth and Zoe were born 7 years apart.
+Olivia and John were born 6 years apart.
+How many years apart were Olivia and Beth born? Reply with only the number.",9,"[[3, 9], [9, 23]]",3,1,9,9,"1,5;9,23;9",0,0,,"[[6, 12], [8, 22]]",0,[],0,,,"[[3, 9], [1, 23]]",1,[],0,,9,"[[3, 9], [9, 23]]",2,[9],1,117-0-oracle,0,0,1,1,0,0,1
+117-1,117,sum+difference,"Olivia and John were born 3 years apart.
+John and Beth were born 16 years apart.
+Zoe and Olivia were born 7 years apart.
+Zoe and Beth were born 6 years apart.
+How many years apart were Olivia and Beth born? Reply with only the number.",13,"[[13, 19], [1, 13]]",9,3,1,13,"1,5;1,13;1",0,0,,"[[12, 22], [7, 19]]",0,[],0,,,"[[4, 19], [1, 13]]",1,[],0,,,"[[8, 22], [1, 13]]",1,[],0,,0,0,0,1,0,0,0
+117-2,117,sum+difference,"Olivia and John were born 3 years apart.
+Zoe and Beth were born 16 years apart.
+Beth and John were born 7 years apart.
+Olivia and Zoe were born 6 years apart.
+How many years apart were Olivia and Beth born? Reply with only the number.",10,"[[4, 10], [10, 22]]",9,3,1,10,"1,7;1,13;1",0,0,,"[[7, 13], [8, 20]]",0,[],0,,10,"[[4, 10], [10, 22]]",2,[10],1,117-2-oracle,10,"[[4, 10], [10, 22]]",2,[10],1,117-2-oracle,0,0,0,1,0,1,1
+118-0,118,sum+sum,"Max and Emma were born 6 years apart.
+Victor and Emma were born 10 years apart.
+Julia and Max were born 20 years apart.
+Julia and Victor were born 16 years apart.
+How many years apart were Julia and Emma born? Reply with only the number.",26,"[[14, 26], [6, 26]]",6,4,10,26,"1,11;6,26;10",0,0,6,"[[6, 14], [6, 26]]",1,[6],0,118-0-fulljoin,26,"[[14, 26], [6, 26]]",2,[26],1,118-0-oracle,,"[[4, 16], [6, 26]]",1,[],0,,0,0,0,1,0,1,0
+118-1,118,difference+difference,"Victor and Emma were born 6 years apart.
+Julia and Victor were born 10 years apart.
+Max and Emma were born 20 years apart.
+Julia and Max were born 16 years apart.
+How many years apart were Julia and Emma born? Reply with only the number.",4,"[[4, 36], [4, 16]]",4,4,10,16,"1,11;4,16;10",0,0,16,"[[16, 24], [4, 16]]",1,[16],0,118-1-fulljoin,16,"[[4, 36], [4, 16]]",2,[4],1,118-1-oracle,16,"[[4, 36], [4, 16]]",2,[4],1,118-1-oracle,1,1,0,0,0,0,0
+118-2,118,difference+difference,"Julia and Max were born 6 years apart.
+Victor and Emma were born 10 years apart.
+Julia and Victor were born 20 years apart.
+Max and Emma were born 16 years apart.
+How many years apart were Julia and Emma born? Reply with only the number.",10,"[[10, 22], [10, 30]]",4,6,15,10,"1,11;4,36;15",0,0,,"[[6, 26], [10, 30]]",1,[],0,,10,"[[10, 22], [10, 30]]",2,[10],1,118-2-oracle,10,"[[10, 22], [10, 30]]",2,[10],1,118-2-oracle,0,0,0,1,0,1,1
+119-0,119,sum+difference,"Chloe and Maya were born 19 years apart.
+Isaac and Daniel were born 2 years apart.
+Daniel and Maya were born 7 years apart.
+Isaac and Chloe were born 10 years apart.
+How many years apart were Maya and Isaac born? Reply with only the number.",9,"[[5, 9], [9, 29]]",5,3,9,9,"1,15;9,29;9",0,0,11,"[[7, 11], [11, 15]]",0,[11],0,119-0-fulljoin,9,"[[5, 9], [9, 29]]",2,[9],1,119-0-oracle,,"[[1, 11], [9, 29]]",1,[],0,,0,0,1,1,0,1,0
+119-1,119,sum+difference,"Isaac and Daniel were born 19 years apart.
+Isaac and Chloe were born 2 years apart.
+Daniel and Maya were born 7 years apart.
+Chloe and Maya were born 10 years apart.
+How many years apart were Maya and Isaac born? Reply with only the number.",12,"[[12, 26], [8, 12]]",8,5,8,12,"1,37;8,12;8",0,0,,"[[7, 11], [8, 12]]",1,[],0,,,"[[4, 26], [8, 12]]",1,[],0,,,"[[12, 26], [2, 18]]",1,[],0,,0,0,0,1,0,0,0
+119-2,119,sum+difference,"Chloe and Maya were born 19 years apart.
+Isaac and Chloe were born 2 years apart.
+Daniel and Maya were born 7 years apart.
+Isaac and Daniel were born 10 years apart.
+How many years apart were Maya and Isaac born? Reply with only the number.",17,"[[3, 17], [17, 21]]",9,3,8,17,"1,17;8,12;8",0,0,,"[[7, 27], [11, 15]]",0,[],0,,17,"[[3, 17], [17, 21]]",2,[17],1,119-2-oracle,,"[[3, 17], [11, 15]]",1,[],0,,0,0,0,1,0,1,0

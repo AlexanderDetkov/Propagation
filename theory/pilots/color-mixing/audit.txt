@@ -1,0 +1,17 @@
+DeepSeek original by written count [(1, np.float64(31.0)), (2, np.float64(34.0)), (3, np.float64(31.4)), (4, np.float64(33.7))]
+Qwen original by written count [(1, np.float64(72.0)), (2, np.float64(37.5)), (3, np.float64(34.4)), (4, np.float64(36.4))]
+Kimi original by written count [(1, np.float64(37.0)), (2, np.float64(30.5)), (3, np.float64(34.0)), (4, np.float64(31.6))]
+[80 97 98] 0.9166666666666666
+[33 58 59] 0.5
+[27 86 20] 0.44333333333333336
+[48 97 39] 0.6133333333333333
+paired pp and bootstrap interval 41.66666666666667 [34.66666667 48.33333333]
+paired pp and bootstrap interval 17.0 [12. 22.]
+matched demos [77 95 96] [33 61 53]
+paired pp and bootstrap interval 40.33333333333333 [33.33333333 47.        ]
+paired pp and bootstrap interval -1.0 [-6.33333333  4.        ]
+main accuracy 0.33690476190476193
+ordinary two-operation non-repeated compared with cancellation
+effect [points, lower, upper] [[ 4.  -7.8 15.8]
+ [18.   3.4 32.6]
+ [19.   5.4 32.6]]

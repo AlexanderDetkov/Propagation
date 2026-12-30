@@ -1,0 +1,44 @@
+
+deepseek: 38400 answers, 400 worlds, reasoning tokens 0, input tokens 11599402, cached 5396200
+  Strict order      1 facts   94.8  [93, 96]  age 96  height 95  arrival 93   picks first-named 52%
+  Strict order      2 facts   81.5  [79, 84]  age 83  height 82  arrival 79   picks first-named 56%
+  Strict order      3 facts   62.8  [60, 66]  age 65  height 64  arrival 60   picks first-named 65%
+  Strict order      4 facts   52.3  [49, 55]  age 54  height 52  arrival 51   picks first-named 70%
+  Strict order      5 facts   50.8  [48, 54]  age 52  height 50  arrival 50   picks first-named 71%
+  Strict order      7 facts   48.9  [46, 52]  age 50  height 49  arrival 48   picks first-named 71%
+  Equivalence       1 facts   99.4  [99, 100]  class 100  team 99  bus 99   picks first-named 50%
+  Equivalence       2 facts   90.1  [88, 92]  class 92  team 88  bus 90   picks first-named 56%
+  Equivalence       3 facts   67.7  [64, 71]  class 69  team 66  bus 68   picks first-named 63%
+  Equivalence       4 facts   55.2  [52, 59]  class 55  team 55  bus 56   picks first-named 65%
+  Equivalence       5 facts   49.8  [46, 53]  class 49  team 50  bus 51   picks first-named 65%
+  Equivalence       7 facts   50.9  [47, 54]  class 51  team 50  bus 51   picks first-named 64%
+  Spatial alignment 1 facts  100.0  [100, 100]  seats 100  homes 100  lockers 100   picks first-named 50%
+  Spatial alignment 3 facts   50.2  [47, 54]  seats 49  homes 51  lockers 51   picks first-named 56%
+  Spatial alignment 5 facts   51.3  [48, 55]  seats 53  homes 52  lockers 50   picks first-named 51%
+  Spatial alignment 7 facts   47.9  [45, 51]  seats 46  homes 49  lockers 49   picks first-named 52%
+  Strict order minus Equivalence: 1 facts -5 [-6, -3], 2 facts -9 [-12, -5], 3 facts -5 [-9, -1], 4 facts -3 [-7, 2], 5 facts +1 [-4, 6], 7 facts -2 [-7, 3]
+  Strict order minus Spatial alignment: 1 facts -5 [-7, -4], 3 facts +13 [8, 17], 5 facts -1 [-5, 4], 7 facts +1 [-3, 5]
+  Equivalence minus Spatial alignment: 1 facts -1 [-1, -0], 3 facts +18 [13, 22], 5 facts -1 [-6, 4], 7 facts +3 [-2, 7]
+  average gap in points at (1, 3, 5, 7) facts: between constraints [np.float64(3.5), np.float64(11.7), np.float64(1.0), np.float64(2.0)] | between wordings of one constraint [np.float64(0.8), np.float64(2.3), np.float64(1.6), np.float64(1.5)]
+
+kimi: 19200 answers, 200 worlds, reasoning tokens 0, input tokens 6125582, cached 0
+  Strict order      1 facts   93.8  [92, 96]  age 92  height 90  arrival 99   picks first-named 54%
+  Strict order      2 facts   79.9  [76, 84]  age 78  height 76  arrival 85   picks first-named 52%
+  Strict order      3 facts   65.9  [61, 70]  age 65  height 66  arrival 67   picks first-named 48%
+  Strict order      4 facts   54.0  [49, 59]  age 54  height 56  arrival 52   picks first-named 46%
+  Strict order      5 facts   55.1  [50, 60]  age 55  height 58  arrival 52   picks first-named 45%
+  Strict order      7 facts   55.6  [51, 60]  age 57  height 57  arrival 53   picks first-named 46%
+  Equivalence       1 facts   99.8  [100, 100]  class 100  team 100  bus 100   picks first-named 50%
+  Equivalence       2 facts   98.9  [98, 100]  class 100  team 99  bus 98   picks first-named 51%
+  Equivalence       3 facts   89.2  [86, 92]  class 92  team 90  bus 85   picks first-named 58%
+  Equivalence       4 facts   74.6  [70, 79]  class 77  team 76  bus 70   picks first-named 64%
+  Equivalence       5 facts   60.4  [56, 65]  class 63  team 63  bus 55   picks first-named 66%
+  Equivalence       7 facts   51.8  [47, 57]  class 52  team 54  bus 50   picks first-named 63%
+  Spatial alignment 1 facts  100.0  [100, 100]  seats 100  homes 100  lockers 100   picks first-named 50%
+  Spatial alignment 3 facts   52.2  [50, 55]  seats 54  homes 51  lockers 52   picks first-named 88%
+  Spatial alignment 5 facts   50.2  [48, 53]  seats 49  homes 50  lockers 51   picks first-named 89%
+  Spatial alignment 7 facts   46.9  [44, 50]  seats 47  homes 47  lockers 47   picks first-named 89%
+  Strict order minus Equivalence: 1 facts -6 [-8, -4], 2 facts -19 [-23, -15], 3 facts -23 [-28, -18], 4 facts -21 [-27, -15], 5 facts -5 [-12, 2], 7 facts +4 [-3, 11]
+  Strict order minus Spatial alignment: 1 facts -6 [-8, -4], 3 facts +14 [8, 19], 5 facts +5 [-1, 10], 7 facts +9 [3, 14]
+  Equivalence minus Spatial alignment: 1 facts -0 [-0, 0], 3 facts +37 [33, 41], 5 facts +10 [5, 16], 7 facts +5 [-1, 10]
+  average gap in points at (1, 3, 5, 7) facts: between constraints [np.float64(4.2), np.float64(24.6), np.float64(6.8), np.float64(5.8)] | between wordings of one constraint [np.float64(2.0), np.float64(2.5), np.float64(3.6), np.float64(1.7)]

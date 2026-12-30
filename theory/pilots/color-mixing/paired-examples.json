@@ -1,0 +1,50 @@
+[
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nP = L * D\nE = green\nK = E * S\nF = green\nY = S * F\nZ = D * S\nL = green\nD = red\nS = blue\nWhat color is Y? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "red"
+  },
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nE = green\nI = blue\nD = X * T\nW = blue\nF = I * W\nX = blue\nJ = E * W\nT = E * X\nC = red\nWhat color is D? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "green"
+  },
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nW = F * R\nS = blue\nC = green\nT = F * C\nF = red\nZ = R * C\nU = blue\nR = red\nL = F * U\nWhat color is Z? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "blue"
+  },
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nA = T * Q\nZ = A * T\nV = green\nO = T * V\nP = F * Q\nX = blue\nT = green\nQ = red\nF = green\nWhat color is Z? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "red"
+  },
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nC = Y * O\nL = blue\nP = green\nY = blue\nW = O * P\nO = blue\nG = R * P\nR = red\nS = R * O\nWhat color is S? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "green"
+  },
+  {
+    "role": "user",
+    "content": "Each letter is a color. The symbol * mixes two colors. Identical colors give that same color. Different colors give the third color. The order of the two colors does not matter.\nred * green = blue\nred * blue = green\ngreen * blue = red\n\nFacts in random order:\nR = Q * M\nE = red\nG = C * T\nF = R * M\nS = C * Q\nM = green\nT = red\nQ = blue\nC = red\nWhat color is F? Answer with only red, green or blue."
+  },
+  {
+    "role": "assistant",
+    "content": "blue"
+  }
+]

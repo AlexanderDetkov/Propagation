@@ -1,0 +1,98 @@
+
+direct 2976
+  by size: 1: 99% [97%,100%]  2: 76% [71%,81%]  3: 27% [22%,31%]  4: 13% [10%,17%]  5: 11% [8%,14%]  7: 4% [2%,7%]  15: 5% [2%,8%]
+  tree minus line: 3: 5% [-2%,12%]  4: -5% [-10%,0%]  5: 0% [-5%,5%]  7: -2% [-8%,4%]  15: 6% [2%,11%]
+  pooled sizes 3-5: -0% [-3%,3%]
+
+shots 2976
+  by size: 1: 100% [100%,100%]  2: 94% [91%,97%]  3: 65% [60%,69%]  4: 23% [20%,27%]  5: 16% [13%,19%]  7: 5% [3%,8%]  15: 4% [2%,7%]
+  tree minus line: 3: 4% [-4%,12%]  4: 4% [-2%,12%]  5: -3% [-10%,3%]  7: 0% [-5%,5%]  15: -4% [-9%,0%]
+  pooled sizes 3-5: 2% [-2%,6%]
+
+sorted 2976
+  by size: 1: 100% [100%,100%]  2: 99% [98%,100%]  3: 92% [89%,95%]  4: 56% [51%,60%]  5: 30% [27%,34%]  7: 9% [6%,13%]  15: 5% [2%,7%]
+  tree minus line: 3: 12% [7%,16%]  4: 15% [7%,24%]  5: 16% [8%,23%]  7: -7% [-15%,0%]  15: -4% [-11%,2%]
+  pooled sizes 3-5: 14% [10%,18%]
+
+reversed 2976
+  by size: 1: 100% [100%,100%]  2: 98% [97%,100%]  3: 63% [58%,68%]  4: 24% [19%,28%]  5: 11% [9%,14%]  7: 3% [1%,5%]  15: 7% [3%,11%]
+  tree minus line: 3: 11% [4%,18%]  4: 14% [7%,20%]  5: 2% [-2%,8%]  7: 5% [1%,9%]  15: -2% [-7%,3%]
+  pooled sizes 3-5: 9% [5%,13%]
+
+long lists, r equations left
+  list of 15 lines: r=1: 100% [100%,100%]  r=2: 95% [91%,99%]  r=3: 71% [65%,77%]  r=4: 27% [21%,32%]  r=5: 11% [7%,16%]
+     shallow/deep r=3: 74%/69%  r=4: 38%/16%  r=5: 10%/11%
+  list of 31 lines: r=1: 100% [100%,100%]  r=2: 98% [95%,100%]  r=3: 66% [59%,71%]  r=4: 25% [19%,31%]  r=5: 10% [6%,14%]
+     shallow/deep r=3: 71%/60%  r=4: 35%/15%  r=5: 10%/9%
+
+change one number: moved exactly right | moved right way minus wrong way | answer changed at all
+  size 3 height 2 distance 2 n=361: 59% [51%,66%] | +0.77 [+0.68,+0.84] | 97%
+  size 3 height 3 distance 1 n= 96: 67% [57%,76%] | +0.78 [+0.66,+0.89] | 95%
+  size 3 height 3 distance 2 n= 88: 58% [48%,69%] | +0.72 [+0.58,+0.84] | 94%
+  size 3 height 3 distance 3 n=164: 58% [49%,67%] | +0.82 [+0.72,+0.90] | 95%
+  size 5 height 3 distance 2 n=171: 18% [12%,24%] | +0.44 [+0.32,+0.54] | 67%
+  size 5 height 3 distance 3 n=331: 15% [10%,19%] | +0.34 [+0.24,+0.43] | 63%
+  size 5 height 5 distance 1 n= 93: 18% [12%,27%] | +0.58 [+0.45,+0.71] | 75%
+  size 5 height 5 distance 2 n= 91: 15% [9%,23%] | +0.47 [+0.34,+0.59] | 60%
+  size 5 height 5 distance 3 n= 85: 18% [11%,26%] | +0.42 [+0.29,+0.56] | 59%
+  size 5 height 5 distance 4 n= 75: 7% [1%,13%] | +0.17 [+0.01,+0.33] | 55%
+  size 5 height 5 distance 5 n=132: 13% [7%,20%] | +0.17 [+0.05,+0.30] | 54%
+  size 7 height 3 distance 3 n=654: 7% [5%,10%] | +0.16 [+0.09,+0.22] | 42%
+  size 7 height 7 distance 1 n= 92: 15% [9%,23%] | +0.54 [+0.42,+0.65] | 61%
+  size 7 height 7 distance 2 n= 91: 12% [5%,19%] | +0.33 [+0.21,+0.45] | 44%
+  size 7 height 7 distance 3 n= 86: 8% [3%,14%] | +0.27 [+0.16,+0.37] | 34%
+  size 7 height 7 distance 4 n= 84: 4% [0%,8%] | +0.13 [+0.02,+0.25] | 35%
+  size 7 height 7 distance 5 n= 78: 4% [0%,9%] | +0.04 [-0.10,+0.17] | 37%
+  size 7 height 7 distance 6 n= 74: 7% [1%,14%] | +0.09 [-0.04,+0.23] | 39%
+  size 7 height 7 distance 7 n=149: 3% [1%,7%] | +0.03 [-0.08,+0.15] | 38%
+A. filled: shallow minus deep
+  r=3 list 7: 5% [-6%,19%]  r=3 list 15: 10% [-5%,25%]  r=3 list None: 8% [-1%,18%]
+  r=4 list 7: 22% [9%,35%]  r=4 list 15: 21% [9%,33%]  r=4 list None: 21% [12%,30%]
+  r=5 list 7: -1% [-10%,8%]  r=5 list 15: 1% [-8%,10%]  r=5 list None: 0% [-6%,6%]
+B. same depth 3, more equations / same equations, more depth
+  shots     depth 3 with 3,4,5,7 equations: 63% 25% 14% 4% | 5 equations depth 3,4,5: 14% 18% 17% | 4 eq: 25% 21%
+  sorted    depth 3 with 3,4,5,7 equations: 86% 63% 39% 6% | 5 equations depth 3,4,5: 39% 28% 23% | 4 eq: 63% 48%
+  reversed  depth 3 with 3,4,5,7 equations: 57% 30% 12% 5% | 5 equations depth 3,4,5: 12% 12% 9% | 4 eq: 30% 17%
+   logistic fit sizes 3-5, change in log-odds per unit [95% family bootstrap]
+   shots     per equation -1.07 [-1.26,-0.87]   per depth -0.12 [-0.28,+0.05]
+   sorted    per equation -1.14 [-1.33,-0.96]   per depth -0.57 [-0.72,-0.43]
+   reversed  per equation -1.04 [-1.22,-0.84]   per depth -0.42 [-0.59,-0.24]
+C. size 4 height 3 by shape (shots): wide at the top vs wide at the bottom
+   shots {'top': '30% [22%,37%]', 'bottom': '20% [12%,28%]'}
+   sorted {'bottom': '47% [36%,56%]', 'top': '76% [69%,83%]'}
+   reversed {'top': '37% [28%,45%]', 'bottom': '22% [14%,30%]'}
+D. nudge by whether the number enters the answer with + or -; way score
+  size 3 height 2 sign +1: d2:+0.77(242)
+  size 3 height 2 sign -1: d2:+0.76(119)
+  size 3 height 3 sign +1: d1:+0.85(68)  d2:+0.72(71)  d3:+0.84(98)
+  size 3 height 3 sign -1: d1:+0.61(28)  d2:+0.71(17)  d3:+0.79(66)
+  size 5 height 3 sign +1: d2:+0.48(109)  d3:+0.37(211)
+  size 5 height 3 sign -1: d2:+0.39(62)  d3:+0.28(120)
+  size 5 height 5 sign +1: d1:+0.64(58)  d2:+0.55(65)  d3:+0.53(53)  d4:+0.16(44)  d5:+0.33(88)
+  size 5 height 5 sign -1: d1:+0.49(35)  d2:+0.27(26)  d3:+0.25(32)  d4:+0.19(31)  d5:-0.14(44)
+  size 7 height 3 sign +1: d3:+0.21(403)
+  size 7 height 3 sign -1: d3:+0.07(251)
+  size 7 height 7 sign +1: d1:+0.66(58)  d2:+0.49(55)  d3:+0.33(49)  d4:+0.18(50)  d5:+0.10(50)  d6:+0.18(49)  d7:+0.04(94)
+  size 7 height 7 sign -1: d1:+0.35(34)  d2:+0.08(36)  d3:+0.19(37)  d4:+0.06(34)  d5:-0.07(28)  d6:-0.08(25)  d7:+0.02(55)
+   mean over all inputs: 3/2:+0.77  3/3:+0.78  5/3:+0.37  5/5:+0.36  7/3:+0.16  7/7:+0.20
+
+{'in order': 13504, 'not stated: other': 89, 'input not found': 26, 'not stated: asked one': 9, 'out of order': 4} of 13632
+in order among checkable: 99.97%
+iterate 912 by size {2: '62% [48%,75%]', 3: '47% [38%,56%]', 4: '38% [27%,48%]', 5: '24% [17%,32%]', 7: '9% [5%,13%]', 15: '7% [2%,12%]'}
+   7 equations by depth 3..7: ['15%', '10%', '4%', '12%', '4%'] tree minus line 10% [0%,21%]
+    3 eq: picks a solvable one 88.9% (random 52%); calculates right 83.5%; first mistake in failures {'miscalculated': 38, 'chose too early': 7, 'chose too early (the asked one)': 6}
+    5 eq: picks a solvable one 60.7% (random 44%); calculates right 92.4%; first mistake in failures {'chose too early': 75, 'miscalculated': 14, 'chose too early (the asked one)': 21}
+    7 eq: picks a solvable one 45.8% (random 40%); calculates right 93.3%; first mistake in failures {'chose too early (the asked one)': 52, 'chose too early': 153, 'miscalculated': 13}
+   15 eq: picks a solvable one 17.3% (random 32%); calculates right 100.0%; first mistake in failures {'chose too early (the asked one)': 178, 'chose too early': 45}
+iterate8 912 by size {2: '100% [100%,100%]', 3: '100% [100%,100%]', 4: '100% [100%,100%]', 5: '97% [94%,99%]', 7: '70% [64%,76%]', 15: '8% [5%,12%]'}
+   7 equations by depth 3..7: ['96%', '81%', '62%', '62%', '48%'] tree minus line 48% [33%,65%]
+    3 eq: picks a solvable one 100.0% (random 50%); calculates right 100.0%; first mistake in failures {}
+    5 eq: picks a solvable one 96.7% (random 44%); calculates right 100.0%; first mistake in failures {'chose too early': 5}
+    7 eq: picks a solvable one 83.7% (random 46%); calculates right 99.8%; first mistake in failures {'chose too early': 69, 'chose too early (the asked one)': 1, 'miscalculated': 2}
+   15 eq: picks a solvable one 51.2% (random 33%); calculates right 99.7%; first mistake in failures {'chose too early': 213, 'chose too early (the asked one)': 6, 'miscalculated': 1}
+guided 912 by size {2: '100% [100%,100%]', 3: '100% [100%,100%]', 4: '100% [100%,100%]', 5: '100% [100%,100%]', 7: '97% [95%,99%]', 15: '70% [65%,76%]'}
+   7 equations by depth 3..7: ['98%', '92%', '100%', '98%', '98%'] tree minus line 0% [-6%,6%]
+    3 eq: picks a solvable one 100.0% (random 50%); calculates right 100.0%; first mistake in failures {}
+    5 eq: picks a solvable one 100.0% (random 42%); calculates right 100.0%; first mistake in failures {}
+    7 eq: picks a solvable one 100.0% (random 38%); calculates right 99.6%; first mistake in failures {'miscalculated': 7}
+   15 eq: picks a solvable one 100.0% (random 29%); calculates right 97.7%; first mistake in failures {'miscalculated': 71}

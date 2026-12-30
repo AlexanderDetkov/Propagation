@@ -1,0 +1,928 @@
+{
+  "model": "accounts/fireworks/models/deepseek-v4p1-flash",
+  "provider": "Fireworks AI Playground, Chat",
+  "date": "2026-12-17",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "notes": "Fresh chat per record. Answers normalized in prompt order, removing list numbering and whitespace. Pair IDs refer to the CSV. The first person was always born earlier. Nonzero margins only. Short and single_dates were exploratory follow-ups chosen after the initial trials. No training corpus audit.",
+  "chats": [
+    {
+      "chat": 1,
+      "condition": "batch",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Charles Darwin / Franz Kafka\n2. Nikola Tesla / Bob Dylan\n3. Ada Lovelace / Mahatma Gandhi\n4. Nikola Tesla / Freddie Mercury\n5. Albert Einstein / Elvis Presley\n6. Wolfgang Amadeus Mozart / Ludwig van Beethoven\n7. Ada Lovelace / Mark Twain\n8. Nikola Tesla / Queen Elizabeth II\n9. Jane Austen / Ada Lovelace\n10. Mark Twain / Frida Kahlo\n11. Jane Austen / Mark Twain\n12. Charles Darwin / Marie Curie\n13. Albert Einstein / Michael Jackson\n14. Jane Austen / Victor Hugo\n15. Albert Einstein / Oprah Winfrey\n16. Mark Twain / Alan Turing",
+      "answers": [
+        "N",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "pair_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "chat": 2,
+      "condition": "batch",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Marie Curie / Elvis Presley\n2. Charles Darwin / Pablo Picasso\n3. Albert Einstein / Elon Musk\n4. Ada Lovelace / Vincent van Gogh\n5. Wolfgang Amadeus Mozart / Lord Byron\n6. Marie Curie / Stevie Wonder\n7. Mark Twain / Agatha Christie\n8. Mark Twain / Martin Luther King Jr.\n9. Ada Lovelace / Robert Louis Stevenson\n10. Marie Curie / Nelson Mandela\n11. Jane Austen / Karl Marx\n12. Nikola Tesla / Barack Obama\n13. Charles Darwin / Ernest Hemingway\n14. Wolfgang Amadeus Mozart / Abraham Lincoln\n15. Marie Curie / Toni Morrison\n16. Wolfgang Amadeus Mozart / Percy Bysshe Shelley",
+      "answers": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "N"
+      ],
+      "pair_ids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "chat": 3,
+      "condition": "death",
+      "prompt": "Give the death year for each person. Output only a numbered list with one four-digit year per line in order. No explanations.\n1. Albert Einstein\n2. Ada Lovelace\n3. Wolfgang Amadeus Mozart\n4. Jane Austen\n5. Charles Darwin\n6. Mark Twain\n7. Marie Curie\n8. Nikola Tesla",
+      "answers": [
+        1955,
+        1852,
+        1791,
+        1817,
+        1882,
+        1910,
+        1934,
+        1943
+      ],
+      "pair_ids": []
+    },
+    {
+      "chat": 4,
+      "condition": "birth",
+      "prompt": "Give the birth year for each person. Output only a numbered list with one four-digit year per line in order. No explanations.\n1. Mahatma Gandhi\n2. Ada Lovelace\n3. Lord Byron\n4. Agatha Christie\n5. Vincent van Gogh\n6. Marie Curie\n7. Bob Dylan\n8. Martin Luther King Jr.\n9. Toni Morrison\n10. Elvis Presley\n11. Pablo Picasso\n12. Robert Louis Stevenson\n13. Alan Turing\n14. Nelson Mandela\n15. Franz Kafka",
+      "answers": [
+        1869,
+        1815,
+        1788,
+        1890,
+        1853,
+        1867,
+        1941,
+        1929,
+        1931,
+        1935,
+        1881,
+        1850,
+        1912,
+        1918,
+        1883
+      ],
+      "pair_ids": []
+    },
+    {
+      "chat": 5,
+      "condition": "birth",
+      "prompt": "Give the birth year for each person. Output only a numbered list with one four-digit year per line in order. No explanations.\n1. Michael Jackson\n2. Elon Musk\n3. Abraham Lincoln\n4. Frida Kahlo\n5. Freddie Mercury\n6. Barack Obama\n7. Ernest Hemingway\n8. Percy Bysshe Shelley\n9. Queen Elizabeth II\n10. Ludwig van Beethoven\n11. Mark Twain\n12. Victor Hugo\n13. Oprah Winfrey\n14. Karl Marx\n15. Stevie Wonder",
+      "answers": [
+        1958,
+        1971,
+        1809,
+        1907,
+        1946,
+        1961,
+        1899,
+        1792,
+        1926,
+        1770,
+        1835,
+        1802,
+        1954,
+        1818,
+        1950
+      ],
+      "pair_ids": []
+    },
+    {
+      "chat": 6,
+      "condition": "reverse",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Franz Kafka / Charles Darwin\n2. Bob Dylan / Nikola Tesla\n3. Mahatma Gandhi / Ada Lovelace\n4. Freddie Mercury / Nikola Tesla\n5. Elvis Presley / Albert Einstein\n6. Ludwig van Beethoven / Wolfgang Amadeus Mozart\n7. Mark Twain / Ada Lovelace\n8. Queen Elizabeth II / Nikola Tesla\n9. Ada Lovelace / Jane Austen\n10. Frida Kahlo / Mark Twain\n11. Mark Twain / Jane Austen\n12. Marie Curie / Charles Darwin\n13. Michael Jackson / Albert Einstein\n14. Victor Hugo / Jane Austen\n15. Oprah Winfrey / Albert Einstein\n16. Alan Turing / Mark Twain",
+      "answers": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "N",
+        "N",
+        "N",
+        "Y"
+      ],
+      "pair_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "chat": 7,
+      "condition": "reverse",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Elvis Presley / Marie Curie\n2. Pablo Picasso / Charles Darwin\n3. Elon Musk / Albert Einstein\n4. Vincent van Gogh / Ada Lovelace\n5. Lord Byron / Wolfgang Amadeus Mozart\n6. Stevie Wonder / Marie Curie\n7. Agatha Christie / Mark Twain\n8. Martin Luther King Jr. / Mark Twain\n9. Robert Louis Stevenson / Ada Lovelace\n10. Nelson Mandela / Marie Curie\n11. Karl Marx / Jane Austen\n12. Barack Obama / Nikola Tesla\n13. Ernest Hemingway / Charles Darwin\n14. Abraham Lincoln / Wolfgang Amadeus Mozart\n15. Toni Morrison / Marie Curie\n16. Percy Bysshe Shelley / Wolfgang Amadeus Mozart",
+      "answers": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "N"
+      ],
+      "pair_ids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "chat": 8,
+      "condition": "dates",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Charles Darwin (died 1882) / Franz Kafka (born 1883)\n2. Nikola Tesla (died 1943) / Bob Dylan (born 1941)\n3. Ada Lovelace (died 1852) / Mahatma Gandhi (born 1869)\n4. Nikola Tesla (died 1943) / Freddie Mercury (born 1946)\n5. Albert Einstein (died 1955) / Elvis Presley (born 1935)\n6. Wolfgang Amadeus Mozart (died 1791) / Ludwig van Beethoven (born 1770)\n7. Ada Lovelace (died 1852) / Mark Twain (born 1835)\n8. Nikola Tesla (died 1943) / Queen Elizabeth II (born 1926)\n9. Jane Austen (died 1817) / Ada Lovelace (born 1815)\n10. Mark Twain (died 1910) / Frida Kahlo (born 1907)\n11. Jane Austen (died 1817) / Mark Twain (born 1835)\n12. Charles Darwin (died 1882) / Marie Curie (born 1867)\n13. Albert Einstein (died 1955) / Michael Jackson (born 1958)\n14. Jane Austen (died 1817) / Victor Hugo (born 1802)\n15. Albert Einstein (died 1955) / Oprah Winfrey (born 1954)\n16. Mark Twain (died 1910) / Alan Turing (born 1912)",
+      "answers": [
+        "N",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "Y",
+        "N"
+      ],
+      "pair_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "chat": 9,
+      "condition": "dates",
+      "prompt": "For each pair, did their lifetimes overlap at all, even briefly? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Marie Curie (died 1934) / Elvis Presley (born 1935)\n2. Charles Darwin (died 1882) / Pablo Picasso (born 1881)\n3. Albert Einstein (died 1955) / Elon Musk (born 1971)\n4. Ada Lovelace (died 1852) / Vincent van Gogh (born 1853)\n5. Wolfgang Amadeus Mozart (died 1791) / Lord Byron (born 1788)\n6. Marie Curie (died 1934) / Stevie Wonder (born 1950)\n7. Mark Twain (died 1910) / Agatha Christie (born 1890)\n8. Mark Twain (died 1910) / Martin Luther King Jr. (born 1929)\n9. Ada Lovelace (died 1852) / Robert Louis Stevenson (born 1850)\n10. Marie Curie (died 1934) / Nelson Mandela (born 1918)\n11. Jane Austen (died 1817) / Karl Marx (born 1818)\n12. Nikola Tesla (died 1943) / Barack Obama (born 1961)\n13. Charles Darwin (died 1882) / Ernest Hemingway (born 1899)\n14. Wolfgang Amadeus Mozart (died 1791) / Abraham Lincoln (born 1809)\n15. Marie Curie (died 1934) / Toni Morrison (born 1931)\n16. Wolfgang Amadeus Mozart (died 1791) / Percy Bysshe Shelley (born 1792)",
+      "answers": [
+        "N",
+        "Y",
+        "N",
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        "N",
+        "N",
+        "Y",
+        "N"
+      ],
+      "pair_ids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "chat": 10,
+      "condition": "single",
+      "prompt": "Did Charles Darwin and Franz Kafka have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        1
+      ]
+    },
+    {
+      "chat": 11,
+      "condition": "single",
+      "prompt": "Did Nikola Tesla and Bob Dylan have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        2
+      ]
+    },
+    {
+      "chat": 12,
+      "condition": "single",
+      "prompt": "Did Ada Lovelace and Mahatma Gandhi have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        3
+      ]
+    },
+    {
+      "chat": 13,
+      "condition": "single",
+      "prompt": "Did Nikola Tesla and Freddie Mercury have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        4
+      ]
+    },
+    {
+      "chat": 14,
+      "condition": "single",
+      "prompt": "Did Albert Einstein and Elvis Presley have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        5
+      ]
+    },
+    {
+      "chat": 15,
+      "condition": "single",
+      "prompt": "Did Wolfgang Amadeus Mozart and Ludwig van Beethoven have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        6
+      ]
+    },
+    {
+      "chat": 16,
+      "condition": "single",
+      "prompt": "Did Ada Lovelace and Mark Twain have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        7
+      ]
+    },
+    {
+      "chat": 17,
+      "condition": "single",
+      "prompt": "Did Nikola Tesla and Queen Elizabeth II have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        8
+      ]
+    },
+    {
+      "chat": 18,
+      "condition": "single",
+      "prompt": "Did Jane Austen and Ada Lovelace have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        9
+      ]
+    },
+    {
+      "chat": 19,
+      "condition": "single",
+      "prompt": "Did Mark Twain and Frida Kahlo have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        10
+      ]
+    },
+    {
+      "chat": 20,
+      "condition": "single",
+      "prompt": "Did Jane Austen and Mark Twain have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        11
+      ]
+    },
+    {
+      "chat": 21,
+      "condition": "single",
+      "prompt": "Did Charles Darwin and Marie Curie have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        12
+      ]
+    },
+    {
+      "chat": 22,
+      "condition": "single",
+      "prompt": "Did Albert Einstein and Michael Jackson have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        13
+      ]
+    },
+    {
+      "chat": 23,
+      "condition": "single",
+      "prompt": "Did Jane Austen and Victor Hugo have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        14
+      ]
+    },
+    {
+      "chat": 24,
+      "condition": "single",
+      "prompt": "Did Albert Einstein and Oprah Winfrey have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        15
+      ]
+    },
+    {
+      "chat": 25,
+      "condition": "single",
+      "prompt": "Did Mark Twain and Alan Turing have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        16
+      ]
+    },
+    {
+      "chat": 26,
+      "condition": "single",
+      "prompt": "Did Marie Curie and Elvis Presley have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        17
+      ]
+    },
+    {
+      "chat": 27,
+      "condition": "single",
+      "prompt": "Did Charles Darwin and Pablo Picasso have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        18
+      ]
+    },
+    {
+      "chat": 28,
+      "condition": "single",
+      "prompt": "Did Albert Einstein and Elon Musk have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        19
+      ]
+    },
+    {
+      "chat": 29,
+      "condition": "single",
+      "prompt": "Did Ada Lovelace and Vincent van Gogh have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        20
+      ]
+    },
+    {
+      "chat": 30,
+      "condition": "single",
+      "prompt": "Did Wolfgang Amadeus Mozart and Lord Byron have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        21
+      ]
+    },
+    {
+      "chat": 31,
+      "condition": "single",
+      "prompt": "Did Marie Curie and Stevie Wonder have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        22
+      ]
+    },
+    {
+      "chat": 32,
+      "condition": "single",
+      "prompt": "Did Mark Twain and Agatha Christie have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        23
+      ]
+    },
+    {
+      "chat": 33,
+      "condition": "single",
+      "prompt": "Did Mark Twain and Martin Luther King Jr. have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        24
+      ]
+    },
+    {
+      "chat": 34,
+      "condition": "single",
+      "prompt": "Did Ada Lovelace and Robert Louis Stevenson have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        25
+      ]
+    },
+    {
+      "chat": 35,
+      "condition": "single",
+      "prompt": "Did Marie Curie and Nelson Mandela have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        26
+      ]
+    },
+    {
+      "chat": 36,
+      "condition": "single",
+      "prompt": "Did Jane Austen and Karl Marx have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        27
+      ]
+    },
+    {
+      "chat": 37,
+      "condition": "single",
+      "prompt": "Did Nikola Tesla and Barack Obama have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        28
+      ]
+    },
+    {
+      "chat": 38,
+      "condition": "single",
+      "prompt": "Did Charles Darwin and Ernest Hemingway have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        29
+      ]
+    },
+    {
+      "chat": 39,
+      "condition": "single",
+      "prompt": "Did Wolfgang Amadeus Mozart and Abraham Lincoln have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        30
+      ]
+    },
+    {
+      "chat": 40,
+      "condition": "single",
+      "prompt": "Did Marie Curie and Toni Morrison have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        31
+      ]
+    },
+    {
+      "chat": 41,
+      "condition": "single",
+      "prompt": "Did Wolfgang Amadeus Mozart and Percy Bysshe Shelley have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        32
+      ]
+    },
+    {
+      "chat": 42,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Charles Darwin and Franz Kafka overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        1
+      ]
+    },
+    {
+      "chat": 43,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Nikola Tesla and Bob Dylan overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        2
+      ]
+    },
+    {
+      "chat": 44,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Ada Lovelace and Mahatma Gandhi overlap? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        3
+      ]
+    },
+    {
+      "chat": 45,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Albert Einstein and Elvis Presley overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        5
+      ]
+    },
+    {
+      "chat": 46,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Albert Einstein and Michael Jackson overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        13
+      ]
+    },
+    {
+      "chat": 47,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Albert Einstein and Oprah Winfrey overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        15
+      ]
+    },
+    {
+      "chat": 48,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Albert Einstein and Elon Musk overlap? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        19
+      ]
+    },
+    {
+      "chat": 49,
+      "condition": "short",
+      "prompt": "Did the lifetimes of Mark Twain and Agatha Christie overlap? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        23
+      ]
+    },
+    {
+      "chat": 50,
+      "condition": "single_dates",
+      "prompt": "Charles Darwin died in 1882. Franz Kafka was born in 1883. Did Charles Darwin and Franz Kafka have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        1
+      ]
+    },
+    {
+      "chat": 51,
+      "condition": "single_dates",
+      "prompt": "Nikola Tesla died in 1943. Bob Dylan was born in 1941. Did Nikola Tesla and Bob Dylan have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        2
+      ]
+    },
+    {
+      "chat": 52,
+      "condition": "single_dates",
+      "prompt": "Ada Lovelace died in 1852. Mahatma Gandhi was born in 1869. Did Ada Lovelace and Mahatma Gandhi have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        3
+      ]
+    },
+    {
+      "chat": 53,
+      "condition": "single_dates",
+      "prompt": "Albert Einstein died in 1955. Elvis Presley was born in 1935. Did Albert Einstein and Elvis Presley have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        5
+      ]
+    },
+    {
+      "chat": 54,
+      "condition": "single_dates",
+      "prompt": "Albert Einstein died in 1955. Michael Jackson was born in 1958. Did Albert Einstein and Michael Jackson have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        13
+      ]
+    },
+    {
+      "chat": 55,
+      "condition": "single_dates",
+      "prompt": "Albert Einstein died in 1955. Oprah Winfrey was born in 1954. Did Albert Einstein and Oprah Winfrey have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        15
+      ]
+    },
+    {
+      "chat": 56,
+      "condition": "single_dates",
+      "prompt": "Albert Einstein died in 1955. Elon Musk was born in 1971. Did Albert Einstein and Elon Musk have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "N"
+      ],
+      "pair_ids": [
+        19
+      ]
+    },
+    {
+      "chat": 57,
+      "condition": "single_dates",
+      "prompt": "Mark Twain died in 1910. Agatha Christie was born in 1890. Did Mark Twain and Agatha Christie have overlapping lifetimes, even briefly? Answer only Y or N.",
+      "answers": [
+        "Y"
+      ],
+      "pair_ids": [
+        23
+      ]
+    },
+    {
+      "chat": 58,
+      "condition": "before",
+      "prompt": "For each pair, was the second person born before the first person died? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Charles Darwin / Franz Kafka\n2. Nikola Tesla / Bob Dylan\n3. Ada Lovelace / Mahatma Gandhi\n4. Nikola Tesla / Freddie Mercury\n5. Albert Einstein / Elvis Presley\n6. Wolfgang Amadeus Mozart / Ludwig van Beethoven\n7. Ada Lovelace / Mark Twain\n8. Nikola Tesla / Queen Elizabeth II\n9. Jane Austen / Ada Lovelace\n10. Mark Twain / Frida Kahlo\n11. Jane Austen / Mark Twain\n12. Charles Darwin / Marie Curie\n13. Albert Einstein / Michael Jackson\n14. Jane Austen / Victor Hugo\n15. Albert Einstein / Oprah Winfrey\n16. Mark Twain / Alan Turing",
+      "answers": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "pair_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "chat": 59,
+      "condition": "before",
+      "prompt": "For each pair, was the second person born before the first person died? Reply with just one numbered Y or N per line, in order. No explanations.\n1. Marie Curie / Elvis Presley\n2. Charles Darwin / Pablo Picasso\n3. Albert Einstein / Elon Musk\n4. Ada Lovelace / Vincent van Gogh\n5. Wolfgang Amadeus Mozart / Lord Byron\n6. Marie Curie / Stevie Wonder\n7. Mark Twain / Agatha Christie\n8. Mark Twain / Martin Luther King Jr.\n9. Ada Lovelace / Robert Louis Stevenson\n10. Marie Curie / Nelson Mandela\n11. Jane Austen / Karl Marx\n12. Nikola Tesla / Barack Obama\n13. Charles Darwin / Ernest Hemingway\n14. Wolfgang Amadeus Mozart / Abraham Lincoln\n15. Marie Curie / Toni Morrison\n16. Wolfgang Amadeus Mozart / Percy Bysshe Shelley",
+      "answers": [
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "pair_ids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in,top=.97in,bottom=.98in,headheight=16pt,headsep=16pt,footskip=33pt]{geometry}
+\usepackage{mathpazo}
+\usepackage[no-math]{fontspec}
+\IfFontExistsTF{Palatino}{\setmainfont{Palatino}}{\setmainfont{TeX Gyre Pagella}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{182835}
+\definecolor{accent}{HTML}{00675F}
+\definecolor{muted}{HTML}{486271}
+\definecolor{line}{HTML}{A4BDBA}
+\newcommand{\F}{\mathcal F}
+\newcommand{\W}{\mathcal W}
+\newcommand{\cl}{\operatorname{Cl}}
+\newcommand{\smallhead}[1]{{\sffamily\bfseries\small\color{accent}#1}}
+\newcommand{\heading}[1]{\par\vspace{7pt}{\large\bfseries\color{accent}#1}\par\nobreak}
+\newcommand{\titleline}[1]{{\fontsize{23}{27}\selectfont\bfseries #1\par}\nobreak\vspace{2pt}}
+\newcommand{\hairline}{\par\vspace{3pt}{\color{line}\hrule height .6pt}\vspace{6pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\smallhead{KNOWLEDGE PROPAGATION}}
+\fancyhead[R]{\sffamily\small\color{muted}\leftmark}
+\fancyfoot[L]{\sffamily\small\color{muted}Temporal inference in language models}
+\fancyfoot[R]{\sffamily\small\color{muted}\thepage\ / 4}
+\renewcommand{\headrulewidth}{0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\begin{document}
+\color{ink}\fontsize{11.5}{14.7}\selectfont
+\markboth{01 \enspace / \enspace Formulation}{}
+\titleline{How far does a temporal fact propagate?}
+Suppose a model learns that a project started three years later than first reported.
+Which of its other dates change? The question is whether the model updates exactly
+the consequences of that fact, and how performance depends on the inference required.
+\hairline
+\smallhead{A WORKED EXAMPLE}\par
+A project began in 1900. Its survey ended five years later. The first report appeared
+two years before the survey ended. A separate project began in 1910.
+
+\begingroup
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrr@{}}
+\smallhead{What changes?} & \smallhead{Start} & \smallhead{Survey} & \smallhead{Report}\\
+Original facts & 1900 & 1905 & 1903\\
+Move the start forward three years & 1903 & 1908 & \textbf{1906}\\
+Move only the separate project & 1900 & 1905 & \textbf{1903}
+\end{tabular*}
+\endgroup
+
+Ask for the report year in three independent prompts. Answers of 1899, 1902 and 1899
+would track the right change despite getting every date wrong. We measure both.
+
+\heading{One timeline, three kinds of evidence}
+A world assigns an integer year \(y_v\) to each event and fixes \(y_o=0\) at a reference
+origin. Events can share a year. An atomic fact constrains a pair of events,
+\(y_v-y_u\in I\), where \(I\) is an integer interval. Dates use \(u=o\).
+We vary the information an observation supplies.
+
+\begingroup
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\smallhead{Observation} & \smallhead{Interval} & \smallhead{Example}\\
+Order & \([1,\infty)\) & B occurred after A.\\
+Exact offset & \(\{c\}\) & B occurred five years before A.\\
+Bounded separation & \([-r,r]\) & A and B occurred at most five years apart.
+\end{tabular*}
+\endgroup
+
+For consistent observations \(K\), define \(\cl(K)\) as the set of atomic facts true in
+\emph{every} timeline satisfying \(K\). We test unobserved consequences.
+For example, if B follows A by five years and C precedes B by two, the
+A-to-C offset must be \(5+(-2)=3\).
+
+\heading{How many rounds are necessary?}
+Allow any pairwise interval as an intermediate fact. In each round, derive every
+consequence of at most two available facts, in parallel.
+\[
+\color{accent}
+K_0=K,\qquad K_{t+1}=\bigcup_{\substack{S\subseteq K_t\\ |S|\leq 2}}\cl(S),
+\qquad d_2(q\mid K)=\min\{t:q\in K_t\}.
+\]
+For adjacent links with oriented intervals \(I,J\), the combined offset lies in
+\(I+J=\{i+j:i\in I,\ j\in J\}\). Reversing a link negates its interval. This is a
+common inference rule for all three tasks. Depth is relative to this vocabulary
+and width. It makes no assumption about a model's internal computation.
+
+\newpage
+\markboth{02 \enspace / \enspace Controlled timelines}{}
+\titleline{Which temporal constraints transfer?}
+Use newly generated events with scrambled names. Give all observations in context,
+without a worked example or a statement of the inference rule. Ask whether they
+\emph{guarantee} a particular relation. Require a single Y or N.
+
+\heading{A path with a known minimum depth}
+On a path of \(L\) essential facts, deleting any link frees one component to move in
+time. This can violate the target. Every link is therefore necessary.
+A binary proof of depth \(t\) can use at most \(2^t\) original facts. Conversely,
+balanced addition of adjacent intervals reaches the endpoint in
+\(\lceil\log_2 L\rceil\) rounds. For these entailed targets,
+\[
+\color{accent}
+s=L,\qquad \ell_2=L-1,\qquad d_2=\lceil\log_2 L\rceil .
+\]
+Here \(s\) counts premises and \(\ell_2\) counts binary combinations.
+One fact can describe an interval of any size. A century between events adds no
+extra proof steps.
+
+\begingroup
+\renewcommand{\arraystretch}{1.27}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrrrrr@{}}
+\hline
+\smallhead{Essential facts \(L\)} & 2 & 3 & 4 & 5 & 8 & 9\\
+Combinations \(\ell_2\) & 1 & 2 & 3 & 4 & 7 & 8\\
+Parallel depth \(d_2\) & 1 & 2 & 2 & 3 & 3 & 4\\
+\hline
+\end{tabular*}
+\endgroup
+
+\heading{Change one premise at a time}
+Each world contains two disjoint chains of nine links. Query the endpoints of a
+length-\(L\) segment of one chain. Independently edit a link on this segment and
+the corresponding link on the other chain. Keep names, question and sentence
+order fixed across the four prompts. The examples below show just the relevant links.
+
+\textbf{Order.} Given \(A<B<C\), must \(A<C\)? Yes. Replace \(B<C\) by \(C<B\).
+The answer becomes N because either order is possible.
+
+\textbf{Exact offset.} Given \(B=A+12\) and \(C=B-5\), must A and C be at most
+eight years apart? Yes. Replace \(5\) by \(3\). Their separation is now nine.
+
+\textbf{Bounded separation.} Given \(|B-A|\leq5\) and \(|C-B|\leq2\), must A and C
+be at most eight years apart? Yes. Replace \(2\) by \(4\). A separation of nine
+is possible, although shorter separations remain possible.
+
+\heading{Comparing propagation curves}
+Plot the probability of getting \emph{both} the original Y and the edited N right,
+averaging over the unrelated edit. Index each pair by the depth of its entailed
+member. Distinguish impossible from undetermined claims in the labels.
+
+Use separate curves for each constraint. Compare \(5\) versus \(8\) links at fixed
+depth, then \(8\) versus \(9\) across a depth boundary. These paths cannot separate
+support from proof size. Differences across tasks also reflect arithmetic and the
+kind of negative example, so interpret each curve first on its own.
+
+\newpage
+\markboth{03 \enspace / \enspace Prior knowledge}{}
+\titleline{Can a remembered date anchor new facts?}
+The historical pilot provides 32 pairs and 38 birth or death events.
+These dates let us ask how a model uses information already in its weights.
+New events let us vary depth while keeping the historical fact fixed.
+
+\heading{A.\quad Establish what the model can recall}
+Ask for each year in isolation. For each pair, ask whether one event occurred in
+an earlier calendar year than the other. Ask in both directions, providing neither
+date, just one of the two dates, or both. Score the four settings separately.
+Compare pairs for which both dates were recalled with the full sample.
+
+Two known years suffice to determine order in a single binary step. Even perfect
+performance here tells us little about deeper propagation. Historical comparisons
+could also have been encountered directly during training.
+
+\heading{B.\quad Attach a new timeline to each historical event}
+For each anchor \(t_0\), generate eight signed offsets \(D_i=t_i-t_{i-1}\) using
+new event identifiers. Add an unrelated chain of eight offsets, shuffle the facts
+and vary how each link is phrased. Ask for one year at a time.
+\[
+\color{accent}
+ t_{L-1}=t_0+\sum_{i=1}^{L-1}D_i,\qquad L\in\{2,3,4,5,8,9\}.
+\]
+The anchor counts as one premise. In the memory condition it is an assumed fact
+from the reference data. The prompt alone leaves every absolute year free.
+
+\begingroup
+\renewcommand{\arraystretch}{1.30}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}l@{}}
+\hline
+\smallhead{Anchor condition} & \smallhead{Information supplied}\\
+Remembered & Name the historical event and omit its year.\\
+Shown & Name the same event and supply its year.\\
+Fictional & Give a new event identifier and the same year.\\
+\hline
+\end{tabular*}
+\endgroup
+
+\heading{C.\quad Separate absolute accuracy from sensitivity}
+Run the original question, change \(D_1\) by a signed amount \(\delta\), and separately
+make that change on the unrelated chain. Let the three answers be \(a,b,c\).
+Report exact accuracy and a second measure of selective change,
+\[
+\color{accent}
+R(L)=\Pr\big[b-a=\delta\ \text{ and }\ c=a\big].
+\]
+A wrong anchor can shift all answers by a constant while preserving \(R\).
+Conversely, a model could track just the edited link and ignore the rest.
+Report the fraction of triples with all three years exactly correct as the
+strongest behavioral test. Include invalid outputs as failures.
+
+\hairline
+\textbf{Reading the curves.} If showing the anchor restores exact accuracy while \(R\)
+stays high, retrieval is a plausible bottleneck. If all three conditions
+degrade together, test the composition of offsets. Report all anchors and the
+subset recalled correctly. Neither comparison identifies the model's training data.
+
+\newpage
+\markboth{04 \enspace / \enspace Controlled training}{}
+\titleline{Does training extend propagation?}
+Hold the question and its nine essential facts fixed across splits. Vary which facts the model
+learns before the prompt arrives. This distinguishes the depth of the full problem
+from the depth left if the model has already combined its old observations.
+
+\heading{Keep the starting year out of training}
+The target is always \(t_8\). Train on isolated offsets \(D_m,\ldots,D_8\) from the
+end of each timeline. Present \(t_0,D_1,\ldots,D_{m-1}\) only at test time. Training
+alone is invariant to a shift of the entire timeline. It cannot determine \(t_8\).
+
+The old facts imply one useful offset, \(h_m=t_8-t_{m-1}=\sum_{i=m}^8D_i\). If this offset is available together with the \(m\) new facts, the remaining depth is
+\[
+\color{accent}
+d_{\rm old}(q)=d_2\big(q\mid \cl(K_{\rm old})\cup K_{\rm new}\big)
+=\lceil\log_2(m+1)\rceil .
+\]\par
+\begingroup
+\renewcommand{\arraystretch}{1.26}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrrr@{}}
+\hline
+\smallhead{New facts \(m\)} & 1 & 2 & 4 & 8\\
+Previously learned offsets & 8 & 7 & 5 & 1\\
+Depth from all nine observations & 4 & 4 & 4 & 4\\
+Depth with old consequences available & 1 & 2 & 3 & 4\\
+\hline
+\end{tabular*}
+\endgroup
+
+\heading{The decisive intervention}
+Start three runs from the same weights and seed. The first uses the original facts.
+The second changes one relevant old offset per world by \(\delta\). The third changes
+only the corresponding unrelated offset. The three models receive \emph{identical test prompts}.
+Score all three exact years and the selective change \(R\) from page 3.
+Copying the starting year cannot explain a correct response to the training edit.
+
+Also move the test-time anchor with the trained weights fixed. Compare against two
+prompt controls using the same worlds. Give all raw facts, or replace each learned
+tail with its correct net offset. The latter measures performance when integration
+is provided explicitly. Prompt length and training exposure vary with \(m\).
+
+\heading{A training curve that can be interpreted}
+Start with one open checkpoint. Compare continued language modeling on individual
+facts with supervised fine-tuning on single-fact questions. Match exposures per fact
+and total training tokens using unrelated filler. Evaluate at 0, 1, 4, 16 and 64
+exposures. Probe individual offsets, the net offset and final years separately.
+Test fresh timelines in context at every checkpoint to measure rule transfer.
+
+\hairline
+\textbf{Evidence for longer propagation.} Look for larger gains on deep queries
+after individual recall has stabilized, replicated across seeds. Report matched
+recall results alongside unconditional accuracy. A gain limited to familiar
+timelines suggests instance-specific learning. Gains on fresh timelines would
+support transfer of the constraint.
+\end{document}

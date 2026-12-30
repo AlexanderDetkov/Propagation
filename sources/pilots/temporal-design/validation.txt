@@ -1,0 +1,6 @@
+Paired training interventions: 384
+Counter({'core': 2304, 'anchor': 2052, 'history': 256, 'recall': 38}) 4650 384
+PASS 384 training-edit records, 12 separate training corpora.
+PASS {'core': 2304, 'recall': 38, 'history': 256, 'anchor': 2052, 'late': 384} 1260 prompt groups, 128 late groups, 96 distinct raw late prompts.
+PASS 950 pilot prompts, 4800 training diagnostics, 12 matched SFT corpora.
+PASS all five oracle and invalid-response checks, paired contrasts and controls.

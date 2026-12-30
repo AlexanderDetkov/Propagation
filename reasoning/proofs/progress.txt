@@ -1,0 +1,18 @@
+20 03-3/open E37 < E05
+E05 < E03
+E05 < 1949 stop
+40 19-3/rule E06 < E41
+E06 < E04
+E06 < 1256 stop
+60 24-3/rule E13 < E28
+E13 < E15
+E13 < 1164 stop
+80 10-4/rule E59 < E04
+E59 < E60
+E59 < 1402 stop
+100 05-3/open E45 < E27
+E27 < E40
+E40 < 1684 stop
+120 19-4/rule E34 < E18
+E34 < E54
+E34 < 1412 stop
